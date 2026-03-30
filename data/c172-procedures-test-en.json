@@ -1,0 +1,693 @@
+{
+  "meta": {
+    "title": "C172 - Training and Emergency Procedures Test",
+    "aircraft": "C172",
+    "language": "en",
+    "question_count": 62,
+    "description": "This resource consists of a multiple-choice exam or test that assesses flight and emergency procedures for a Cessna 172 (C172) aircraft. The questions cover basic training topics for student pilots, such as wind limits and required materials. It also focuses on the operational aspects of the aircraft, including engine start sequences, taxi maneuvers, and magneto checks. The test also includes important performance data like takeoff and landing speeds, flap settings, and navigation rules. The resource also contains detailed checklist steps for various emergency scenarios, such as engine failures, wing and cabin fires, icing, and electrical power failures. Finally, general aviation knowledge, such as VFR conditions, CAVOK conditions, and transponder codes, is also included among the questions."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "What are the wind limits for a student in the initial solo flight training phase?",
+      "options": {
+        "A": "Crosswind 7 kt Headwind limit 10 kt",
+        "B": "Crosswind 5 kt Headwind limit 12 kt",
+        "C": "Crosswind 5 kt Headwind limit 10 kt",
+        "D": "Crosswind 15 kt Headwind limit 25 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 2,
+      "text": "What are the wind limits for students who will fly solo after their first solo?",
+      "options": {
+        "A": "Crosswind 7 kt Headwind limit 14 kt",
+        "B": "Crosswind 5 kt Headwind limit 10 kt",
+        "C": "Crosswind 9 kt Headwind limit 13 kt",
+        "D": "Crosswind 7 kt Headwind limit 12 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 3,
+      "text": "What materials must students flying solo after their first solo flight carry with them?",
+      "options": {
+        "A": "Checklist, Logbook, Pen",
+        "B": "Map, Plotter, Pen, Checklist, Licenses, Logbook",
+        "C": "Map, Plotter, Pen, Logbook, Licenses",
+        "D": "Map, Checklist, Licenses"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 4,
+      "text": "The engine must not be started under any circumstances without seeing that there is a .................. at the aircraft.",
+      "options": {
+        "A": "Flight instructor",
+        "B": "Technician",
+        "C": "Fire Extinguisher",
+        "D": "Technician and fire extinguisher"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 5,
+      "text": "After the engine is started, the engine speed is quickly set to ....................",
+      "options": {
+        "A": "1500 RPM",
+        "B": "800 RPM",
+        "C": "1000 RPM",
+        "D": "1800 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 6,
+      "text": "The first thing to do after starting the engine is to check the .................",
+      "options": {
+        "A": "Wheels",
+        "B": "Fuel Quantity",
+        "C": "Oil temperature",
+        "D": "Oil Pressure"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 7,
+      "text": "If there is no increase in oil pressure within ........ seconds after starting the engine, or if it does not enter the green range, the engine is stopped immediately.",
+      "options": {
+        "A": "30",
+        "B": "75",
+        "C": "90",
+        "D": "5"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 8,
+      "text": "What are the Tuzköy Approach Frequency and Atis Frequency?",
+      "options": {
+        "A": "Approach 119.375, Atis 199.250",
+        "B": "Approach 119.250, Atis 119.375",
+        "C": "Approach 121.500, Atis 136.950",
+        "D": "Approach 119.250, Atis 136.950"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 9,
+      "text": "What is the maximum angle the aircraft can be turned during taxi with and without brakes?",
+      "options": {
+        "A": "With brakes 5 degrees, Without brakes 10 degrees",
+        "B": "With brakes 8 degrees, Without brakes 30 degrees",
+        "C": "With brakes 10 degrees, Without brakes 30 degrees",
+        "D": "With brakes 30 degrees, Without brakes 10 degrees"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 10,
+      "text": "When the aircraft is stopped, the engine power should be in the 1000-1200 RPM range. What is the primary reason for this?",
+      "options": {
+        "A": "Fuel Savings",
+        "B": "To increase oil pressure",
+        "C": "To decrease oil temperature",
+        "D": "For the alternator to charge the aircraft's electrical systems and to ensure engine lubrication"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 11,
+      "text": "What are the PRIMARY CONTROLS of the aircraft?",
+      "options": {
+        "A": "Throttle, Trim, Flap",
+        "B": "Throttle, Flap, Aileron",
+        "C": "Throttle, Aileron, Elevator",
+        "D": "Rudder, Aileron, Elevator"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 12,
+      "text": "What are the secondary controls of the aircraft?",
+      "options": {
+        "A": "Throttle, Trim, Flap",
+        "B": "Rudder, Aileron, Elevator",
+        "C": "Throttle, Flap, Brakes",
+        "D": "Flap, Rudder, Throttle"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 13,
+      "text": "When the throttle is fully opened in the air or on the ground, the nose of the aircraft yaws to the left. When the throttle is fully retarded, the nose yaws to the right. What is this effect called?",
+      "options": {
+        "A": "G-factor",
+        "B": "Slipstream",
+        "C": "Adverse Yaw",
+        "D": "Stall"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 14,
+      "text": "At what RPM is the engine power set for magneto checks on a C172S aircraft?",
+      "options": {
+        "A": "1700",
+        "B": "1800",
+        "C": "1500",
+        "D": "2000"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 15,
+      "text": "At what RPM is the engine power set for magneto checks on a C172P aircraft?",
+      "options": {
+        "A": "1800",
+        "B": "1700",
+        "C": "2000",
+        "D": "1600"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 16,
+      "text": "According to the SOP, for a C172S aircraft, what is the maximum RPM drop on a single magneto, and what is the maximum difference between the two magnetos?",
+      "options": {
+        "A": "Single magneto 150 RPM, Difference 30 RPM",
+        "B": "Single magneto 135 RPM, Difference 50 RPM",
+        "C": "Single magneto 175 RPM, Difference 50 RPM",
+        "D": "Single magneto 200 RPM, Difference 35 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 17,
+      "text": "What is the rotate speed for the C172S and C172P?",
+      "options": {
+        "A": "50 kt",
+        "B": "60 kt",
+        "C": "40 kt",
+        "D": "55 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 18,
+      "text": "According to the SOP, flaps are retracted at ........ feet AGL after takeoff.",
+      "options": {
+        "A": "600 feet",
+        "B": "800 feet",
+        "C": "300 feet",
+        "D": "400 feet"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 19,
+      "text": "For every 9kt of headwind, by what percentage does the takeoff distance decrease?",
+      "options": {
+        "A": "5%",
+        "B": "15%",
+        "C": "7%",
+        "D": "10%"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 20,
+      "text": "For every 2 kt of tailwind, by what percentage does the takeoff distance increase?",
+      "options": {
+        "A": "10%",
+        "B": "5%",
+        "C": "15%",
+        "D": "7%"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 21,
+      "text": "According to the SOP, what is the minimum altitude for a C172 in the traffic pattern?",
+      "options": {
+        "A": "AGL + 1500",
+        "B": "AGL + 1000",
+        "C": "AGL + 400",
+        "D": "AGL + 700"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 22,
+      "text": "Forced landing practice should ONLY be performed in dual flights and should not descend below ........ft AGL. In solo flights, maneuvers like steep turns and stalls must be completed by ........ft AGL.",
+      "options": {
+        "A": "750 ft - 500 ft",
+        "B": "200 ft - 1000 ft",
+        "C": "500 ft - 1500 ft",
+        "D": "1000 ft - 2500 ft"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 23,
+      "text": "What is the approach speed for a C172 with 10 degrees of flaps?",
+      "options": {
+        "A": "85kt-90kt",
+        "B": "70kt-75kt",
+        "C": "75kt-80kt",
+        "D": "60kt-65kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 24,
+      "text": "What is the approach speed for a C172 with 20 degrees of flaps?",
+      "options": {
+        "A": "65kt-70kt",
+        "B": "60kt-65kt",
+        "C": "70kt-75kt",
+        "D": "80kt-85kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 25,
+      "text": "What is the approach speed for a C172 with 30 degrees of flaps?",
+      "options": {
+        "A": "60kt-65kt",
+        "B": "70kt-75kt",
+        "C": "65kt-70kt",
+        "D": "80kt-85kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 26,
+      "text": "What is the best glide speed for a C172?",
+      "options": {
+        "A": "73 kt",
+        "B": "61 kt",
+        "C": "71 kt",
+        "D": "68 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 27,
+      "text": "What is the emergency frequency and emergency transponder code?",
+      "options": {
+        "A": "119.250, 7500",
+        "B": "121.500, 7700",
+        "C": "119.375, 7600",
+        "D": "136.959, 7800"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 28,
+      "text": "For C172 aircraft, the standard RPM value in level flight should be ................. RPM and the level flight speed should be .......kt.",
+      "options": {
+        "A": "2100-2300 RPM 90kt",
+        "B": "1900-2000 RPM 80 kt",
+        "C": "1500-1700 RPM 80 kt",
+        "D": "2400-2500 RPM 95 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 29,
+      "text": "In a steep turn practice, altitude deviation should not exceed ......ft, speed deviation between entry and exit should not exceed ....... kt, and heading deviation upon rollout should not exceed ............ degrees.",
+      "options": {
+        "A": "200 ft, 20kt, 20 degrees",
+        "B": "100 ft, 10 kt, 10 degrees",
+        "C": "300 ft, 30kt, 30 degrees",
+        "D": "150 ft, 15 kt, 15 degrees"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 30,
+      "text": "In Power-On Stall practice, the engine speed is........RPM, climb angle is ......... degrees, bank angle is ............ degrees, and maximum dive angle is ................. degrees.",
+      "options": {
+        "A": "1500, 15, 20, 10",
+        "B": "1700, 20, 0, 10",
+        "C": "1300, 30, 10, 10",
+        "D": "1800, 10, 0, 15"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 31,
+      "text": "In Approach Stalls (Clean, wings level), engine speed is............ RPM, climb angle is ............ degrees, bank angle is ................., and maximum dive angle is ................... degrees.",
+      "options": {
+        "A": "idle RPM, 15, 0, 10",
+        "B": "idle RPM, 15, 20, 10",
+        "C": "idle RPM, 10, 5, 10",
+        "D": "full RPM, 15, 0, 10"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 32,
+      "text": "In a turning Approach Stall (Clean), the engine speed is ............ RPM, climb angle is ............ degrees, bank angle is ................., and maximum dive angle is ................... degrees.",
+      "options": {
+        "A": "idle RPM, 15, 0, 10",
+        "B": "idle RPM, 15, 20, 10",
+        "C": "idle RPM, 10, 5, 10",
+        "D": "full RPM, 15, 0, 10"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 33,
+      "text": "What is the 5T rule in order during the navigation phase?",
+      "options": {
+        "A": "Talk, Time, Turn, Twist",
+        "B": "Time, Touch, Turn, Throttle, Talk",
+        "C": "Twist, Turn, Time, Throttle, Talk",
+        "D": "Turn, Time, Twist, Throttle, Talk"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 34,
+      "text": "According to the emergency checklist for a C172, what is the first thing to do in case of an engine failure during the takeoff roll?",
+      "options": {
+        "A": "Mixture Idle Cut Off",
+        "B": "Fuel Shutoff Valve Off",
+        "C": "Throttle idle, Brake apply as needed",
+        "D": "Wing Flap Retract"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 35,
+      "text": "According to the emergency checklist for a C172, after pulling the throttle back and applying brakes during an engine failure on takeoff roll, which systems should be shut down?",
+      "options": {
+        "A": "The oil system should be cooled.",
+        "B": "Only the ignition should be turned off.",
+        "C": "The electrical system and ignition system should be turned off.",
+        "D": "Flaps should be retracted, then the fuel system turned off, followed by the ignition system, and finally the electrical system."
+      },
+      "correct": "D"
+    },
+    {
+      "id": 36,
+      "text": "According to the emergency checklist for a C172, which systems should be turned off first in case of a wing fire?",
+      "options": {
+        "A": "Electrical System should be turned off.",
+        "B": "Fuel System should be turned off.",
+        "C": "Lighting systems on the wing and Pitot Heat should be turned off.",
+        "D": "Ignition and Fuel Systems should be turned off."
+      },
+      "correct": "C"
+    },
+    {
+      "id": 37,
+      "text": "According to the emergency checklist for a C172, in case of a wing fire during flight, why should a sideslip be performed after turning off the electrically powered equipment on the wing?",
+      "options": {
+        "A": "To land more quickly",
+        "B": "To run out of fuel faster",
+        "C": "To see the fire more easily",
+        "D": "To prevent the fire from reaching the fuel tank and fuselage, and also to not reduce visibility"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 38,
+      "text": "According to the C172 emergency checklist, what is the first action to take when encountering icing during flight?",
+      "options": {
+        "A": "Plan an immediate landing",
+        "B": "Continue through the cloud and wait to exit",
+        "C": "Turn on Pitot Heat and turn back or change altitude, then turn on cabin heat",
+        "D": "Inform the tower immediately"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 39,
+      "text": "According to the C172 emergency checklist, which system should be shut down first in the event of a cabin fire?",
+      "options": {
+        "A": "Ignition System",
+        "B": "Fuel System",
+        "C": "Lubrication System",
+        "D": "Electrical System"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 40,
+      "text": "According to the emergency checklist for a C172, what are the first steps to take in case of a cabin fire?",
+      "options": {
+        "A": "Mixture Idle Cut off, Fuel Shutoff Valve off",
+        "B": "Fire extinguisher Activate, Master Switch Off",
+        "C": "Master Switch Off, Vent/Cabin Air/Heat Off, Fire Extinguisher Activate",
+        "D": "Master Switch Off, Mixture Idle Cut Off"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 41,
+      "text": "In case of any emergency after takeoff, a return to the field is not planned below ........ feet AGL.",
+      "options": {
+        "A": "400 feet",
+        "B": "1500 feet",
+        "C": "1000 feet",
+        "D": "2000 feet"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 42,
+      "text": "According to the emergency checklist for a C172, in case of an engine failure after takeoff, what are the initial airspeeds to be maintained?",
+      "options": {
+        "A": "Flaps up 80kt, Flaps down 65kt",
+        "B": "Flaps up 65kt, Flaps down 60kt",
+        "C": "Flaps up 75kt, Flaps down 70kt",
+        "D": "Flaps up 70kt, Flaps down 65kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 43,
+      "text": "According to the C172 emergency checklist, in case of engine failure after takeoff, in what order should the systems be shut down after maintaining airspeed?",
+      "options": {
+        "A": "Electrical, Fuel, Ignition",
+        "B": "Fuel, Ignition, Electrical",
+        "C": "Ignition, Fuel, Electrical",
+        "D": "Braking, Lubrication, Heating"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 44,
+      "text": "According to the C172 emergency checklist, what is the recommended flap setting for a powerless emergency landing once the landing is assured?",
+      "options": {
+        "A": "Flaps Up",
+        "B": "10 degrees",
+        "C": "20 degrees",
+        "D": "30 degrees"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 45,
+      "text": "According to the SOP, in a C172, if an engine failure occurs during flight, an engine restart is not attempted below ............. feet AGL.",
+      "options": {
+        "A": "1000 feet",
+        "B": "2000 feet",
+        "C": "400 feet",
+        "D": "1500 feet"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 46,
+      "text": "In which emergency during flight is the engine not restarted?",
+      "options": {
+        "A": "High voltage",
+        "B": "Low voltage",
+        "C": "Electrical Fire",
+        "D": "Engine Fire"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 47,
+      "text": "According to the C172 emergency checklist, what are the memory items for an engine fire in order?",
+      "options": {
+        "A": "Flaps retract, Master Switch off, Airspeed 100kt, Mixture Idle Cut Off",
+        "B": "Master Switch Off, Ignition Off, Airspeed 100kt, Fuel Pump Off",
+        "C": "Mixture Idle Cut Off, Fuel Shutoff Valve Off, Fuel Pump Off, Master Switch Off",
+        "D": "Master Switch Off, Cabin Head and Air Off, Airspeed 100kt, Force Landing Execute"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 48,
+      "text": "According to the C172 emergency checklist, if an emergency landing with engine power is to be made, the airspeed should be ............ kt, fly over the landing area with ............ degrees of flap, then when the landing is assured, extend ............ degrees of flap and the airspeed should be ...........kt.",
+      "options": {
+        "A": "75kt, 10 degrees, 20 degrees, 70kt",
+        "B": "80kt, 0 degrees, 10 degrees, 75kt",
+        "C": "60kt, 20 degrees, 30 degrees, 53kt",
+        "D": "65kt, 20 degrees, 30 degrees, 65kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 49,
+      "text": "According to the C172 emergency checklist, what are the memory items in order for an electrical fire during flight?",
+      "options": {
+        "A": "Master Switch Off, Cabin Vents Closed, Fire Extinguisher Activate",
+        "B": "Fire Extinguisher Activate, Master Switch Off, Cabin Vents Open",
+        "C": "Mixture Idle Cut Off, Fuel Shutoff Off, Fuel Pump Off, Ignition Off",
+        "D": "Master Switch Off, Cabin Vents Open, Fire Extinguisher Activate"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 50,
+      "text": "According to the C172 emergency checklist, what should be done when a Low voltage warning is received?",
+      "options": {
+        "A": "Turn off radios and land",
+        "B": "Check circuit breakers, then turn off radios and continue flight",
+        "C": "Turn off radios, check circuit breakers, cycle master switch, if warning persists, turn off alternator, then turn off non-essential equipment and plan to land",
+        "D": "Turn off alternator, then turn off radios and inform the tower"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 51,
+      "text": "When the aircraft turns left, the Heading ............; when it turns right, the Heading .............",
+      "options": {
+        "A": "Increases, Decreases",
+        "B": "Stays constant, Increases",
+        "C": "Decreases, Increases",
+        "D": "Stays constant, Stays constant"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 52,
+      "text": "What are VFR (Visual Flight Rules) conditions?",
+      "options": {
+        "A": "Below 10,000 feet, visibility 8 km, 1000 feet horizontally and 1500 meters vertically clear of clouds",
+        "B": "Below 5000 feet, visibility 3 km, 1750 feet horizontally and 2000 meters vertically clear of clouds",
+        "C": "Below 10,000 feet, visibility 5 km, 1500 meters horizontally and 1000 feet vertically clear of clouds",
+        "D": "Below 10,000 feet, visibility 1500 meters, 5 km horizontally and 1000 feet vertically clear of clouds"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 53,
+      "text": "What are CAVOK (Ceiling and Visibility OK) conditions?",
+      "options": {
+        "A": "Visibility 20 km",
+        "B": "No cloud formation above the airfield, visibility 8 km",
+        "C": "No cloud formation below 5000 feet, visibility 10 km, no significant weather phenomena in the vicinity of the aerodrome",
+        "D": "Visibility 5 km, 1500 meters horizontally, 1000 feet vertically"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 54,
+      "text": "1 meter equals ........... feet.",
+      "options": {
+        "A": "1.9",
+        "B": "2.872",
+        "C": "1842",
+        "D": "3.28"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 55,
+      "text": "1 Nautical Mile equals ........... meters.",
+      "options": {
+        "A": "3.261",
+        "B": "1852",
+        "C": "3.8",
+        "D": "30"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 56,
+      "text": "What are the instruments connected to the static port?",
+      "options": {
+        "A": "Vertical Speed",
+        "B": "Airspeed",
+        "C": "Altimeter",
+        "D": "Airspeed, Altimeter, VSI"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 57,
+      "text": "According to the POH, how many miles and how many hours can a C172 fly at 8500 feet with 75% Power and 53 Gallons of fuel?",
+      "options": {
+        "A": "676 miles / 3 hours 45 minutes",
+        "B": "400 miles / 6 hours 30 minutes",
+        "C": "518 miles / 4 hours 26 minutes",
+        "D": "500 miles / 5 hours 50 minutes"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 58,
+      "text": "During cranking in a C172, a maximum of ......... attempts of ......... seconds of cranking followed by ......... seconds of cooling should be applied.",
+      "options": {
+        "A": "5, 30, 40",
+        "B": "2, 5, 7",
+        "C": "3, 10, 20",
+        "D": "4, 15, 10"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 59,
+      "text": "The emergency Transponder codes are ............ HIJACK ............ RADIO FAILURE ............ EMERGENCY respectively.",
+      "options": {
+        "A": "7700-7500-7600",
+        "B": "7600-7700-7500",
+        "C": "6666-7200-7100",
+        "D": "7500-7600-7700"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 60,
+      "text": "What is the takeoff distance for a C172 under standard conditions in feet?",
+      "options": {
+        "A": "560 ft",
+        "B": "1500 ft",
+        "C": "600 ft",
+        "D": "960 ft"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 61,
+      "text": "What is the landing distance for a C172 under standard conditions in feet?",
+      "options": {
+        "A": "960 ft",
+        "B": "575 ft",
+        "C": "1300 ft",
+        "D": "200 ft"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 62,
+      "text": "In the Northern Hemisphere, the compass moves ............ during turns to the North, and ............ during turns to the South. Rollout command should be given ............ degrees before turning to the North and ............ degrees after turning to the South.",
+      "options": {
+        "A": "Stays constant, Stays constant, 5, 10",
+        "B": "Fast, Slow, 15, 20",
+        "C": "Slow, Fast, 30, 20",
+        "D": "Slow, Slow, 10, 10"
+      },
+      "correct": "C"
+    }
+  ]
+}

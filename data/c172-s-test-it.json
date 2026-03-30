@@ -1,0 +1,627 @@
+{
+  "meta": {
+    "title": "C172S - Test di Limiti e Procedure",
+    "aircraft": "C172S",
+    "language": "it",
+    "question_count": 56,
+    "description": "Questa risorsa è un test di conoscenza preparato specificamente per un aereo Cessna 172S. Il test include domande sui valori degli indicatori come EGT, CHT, temperatura e pressione dell'olio, che fanno parte dei limiti del motore e del sistema dell'aereo. Interroga anche informazioni su argomenti come le velocità di prestazione di volo (Vx, Vy, Vfe, velocità di stallo, velocità di planata), i limiti di peso e bilanciamento e le procedure di emergenza. Altre domande relative all'aviazione includono le pressioni dei pneumatici, gli avvisi del sistema elettrico e gli intervalli degli strumenti di cabina. In generale, questo test valuta le conoscenze tecniche e operative di base necessarie per un uso sicuro ed efficace del modello di aereo C172S."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "Quali sono i valori dell'arco verde dell'EGT?",
+      "options": {
+        "A": "1250-1650 F",
+        "B": "200-500 F",
+        "C": "100-245 F",
+        "D": "50-90 F"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 2,
+      "text": "Quali sono i valori dell'arco verde del CHT?",
+      "options": {
+        "A": "1250-1650 F",
+        "B": "200-500 F",
+        "C": "100-245 F",
+        "D": "50-90 F"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 3,
+      "text": "Quali sono i valori dell'arco verde della temperatura dell'olio?",
+      "options": {
+        "A": "1250-1650 F",
+        "B": "200-500 F",
+        "C": "100-245 F",
+        "D": "50-90 F"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 4,
+      "text": "Quali sono i valori dell'arco verde della pressione dell'olio?",
+      "options": {
+        "A": "1250-1650 Psi",
+        "B": "200-500 Psi",
+        "C": "100-245 Psi",
+        "D": "50-90 Psi"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 5,
+      "text": "Quali sono i valori dell'arco verde della pressione del carburante?",
+      "options": {
+        "A": "0.2-0.6 Psi",
+        "B": "0.1-1.2 Psi",
+        "C": "0.5-0.8 Psi",
+        "D": "1.2-2.4 Psi"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 6,
+      "text": "A LTAZ, qual è la distanza della pista in metri dalla taxiway bravo per la pista 11?",
+      "options": {
+        "A": "1680 m",
+        "B": "2480 m",
+        "C": "2280 m",
+        "D": "3000 m"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 7,
+      "text": "Quali sono i limiti di cg anteriore e posteriore nella categoria normale?",
+      "options": {
+        "A": "41-47.3 pollici",
+        "B": "40.3-42 pollici",
+        "C": "39.2-40.5 pollici",
+        "D": "37.5-40.5 pollici"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 8,
+      "text": "Quali sono i limiti di cg anteriore e posteriore nella categoria utility?",
+      "options": {
+        "A": "41-47.3 pollici",
+        "B": "40.3-42 pollici",
+        "C": "39.2-40.5 pollici",
+        "D": "37.5-40.5 pollici"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 9,
+      "text": "Qual è la larghezza della pista a LTAZ?",
+      "options": {
+        "A": "30 m",
+        "B": "25 m",
+        "C": "45 m",
+        "D": "40 m"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 10,
+      "text": "Qual è il limite G dell'aereo C172 con i flap completi?",
+      "options": {
+        "A": "2.2",
+        "B": "2.5",
+        "C": "3",
+        "D": "3.7"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 11,
+      "text": "Qual è la velocità Vx?",
+      "options": {
+        "A": "67",
+        "B": "65",
+        "C": "62",
+        "D": "70"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 12,
+      "text": "Qual è la velocità Vy?",
+      "options": {
+        "A": "75",
+        "B": "71",
+        "C": "74",
+        "D": "72"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 13,
+      "text": "Qual è la velocità Vfe per 10 gradi di flap?",
+      "options": {
+        "A": "85",
+        "B": "110",
+        "C": "95",
+        "D": "129"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 14,
+      "text": "Qual è la velocità Vfe per 20-30 gradi di flap?",
+      "options": {
+        "A": "85",
+        "B": "110",
+        "C": "95",
+        "D": "129"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 15,
+      "text": "Qual è la migliore velocità di planata?",
+      "options": {
+        "A": "62",
+        "B": "74",
+        "C": "68",
+        "D": "90"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 16,
+      "text": "La velocità di avvicinamento con 10 flap è di....",
+      "options": {
+        "A": "75-80",
+        "B": "70-75",
+        "C": "60-65",
+        "D": "65-70"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 17,
+      "text": "La velocità di avvicinamento con 20 flap è di....",
+      "options": {
+        "A": "75-80",
+        "B": "70-75",
+        "C": "60-65",
+        "D": "65-70"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 18,
+      "text": "La velocità di avvicinamento con 30 flap è di....",
+      "options": {
+        "A": "75-80",
+        "B": "70-75",
+        "C": "60-65",
+        "D": "65-70"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 19,
+      "text": "Che tipo di carburante viene utilizzato per l'aereo C172?",
+      "options": {
+        "A": "jet a1",
+        "B": "avgas 100ll",
+        "C": "mogas",
+        "D": "diesel"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 20,
+      "text": "Qual è la pressione del pneumatico della ruota anteriore?",
+      "options": {
+        "A": "38 psi",
+        "B": "36 psi",
+        "C": "40 psi",
+        "D": "45 psi"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 21,
+      "text": "Qual è la pressione del pneumatico del carrello di atterraggio principale in psi?",
+      "options": {
+        "A": "45 psi",
+        "B": "42 psi",
+        "C": "38 psi",
+        "D": "36 psi"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 22,
+      "text": "Qual è la differenza massima di RPM consentita tra i due magneti durante un controllo dei magneti?",
+      "options": {
+        "A": "25 RPM",
+        "B": "40 RPM",
+        "C": "50 RPM",
+        "D": "60 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 23,
+      "text": "Il volo livellato dovrebbe essere iniziato al 10% della velocità verticale. A una salita di 500 fpm, qual è questo valore in piedi?",
+      "options": {
+        "A": "25 ft",
+        "B": "50 ft",
+        "C": "75 ft",
+        "D": "100 ft"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 24,
+      "text": "L'angolo di deflessione dell'alettone è il seguente:",
+      "options": {
+        "A": "Su 20°, giù 15°",
+        "B": "Su 25°, giù 15°",
+        "C": "Su 20°, giù 10°",
+        "D": "Su 30°, giù 15°"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 25,
+      "text": "Quale dovrebbe essere la configurazione dei flap in un atterraggio di emergenza?",
+      "options": {
+        "A": "Flap retratti",
+        "B": "Flap 10°",
+        "C": "Flap come richiesto (completo consigliato)",
+        "D": "Flap 20°"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 26,
+      "text": "Qual è il miglior angolo di salita (Vx) a 10.000 piedi di altitudine?",
+      "options": {
+        "A": "62 kt",
+        "B": "65 kt",
+        "C": "67 kt",
+        "D": "68 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 27,
+      "text": "Qual è la migliore velocità di salita (Vy) a 10.000 piedi di altitudine?",
+      "options": {
+        "A": "74 kt",
+        "B": "70 kt",
+        "C": "72 kt",
+        "D": "75 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 28,
+      "text": "Sopra quale valore appare l'avviso HIGH VOLTS?",
+      "options": {
+        "A": "30.5 V",
+        "B": "31 V",
+        "C": "31.75 V",
+        "D": "32 V"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 29,
+      "text": "Quando il sistema elettrico dà un avviso di LOW VOLTS?",
+      "options": {
+        "A": "Sotto 25.5 V",
+        "B": "Sotto 26 V",
+        "C": "Sotto 24.5 V",
+        "D": "Sotto 23 V"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 30,
+      "text": "A quale RPM il valore sull'indicatore RPM entra nell'intervallo rosso?",
+      "options": {
+        "A": "2700",
+        "B": "2780",
+        "C": "2800",
+        "D": "2900"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 31,
+      "text": "A quale temperatura approssimativa arriva il riscaldamento del pitot?",
+      "options": {
+        "A": "200 °C",
+        "B": "270 °C",
+        "C": "250 °C",
+        "D": "220 °C"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 32,
+      "text": "Cosa succede quando la batteria STBY scende sotto i 20V?",
+      "options": {
+        "A": "Dà un avviso di LOW FUEL",
+        "B": "Il livello di CO aumenta",
+        "C": "Dà un avviso di STBY BATT",
+        "D": "Il sistema di controllo del volo è disattivato"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 33,
+      "text": "Qual è il rapporto di planata (POH 3-26)?",
+      "options": {
+        "A": "1 NM / 1000 ft",
+        "B": "1.7 NM / 1000 ft",
+        "C": "1.3 NM / 1000 ft",
+        "D": "2.0 NM / 1000 ft"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 34,
+      "text": "Qual è la velocità di atterraggio su campo corto?",
+      "options": {
+        "A": "65 kt",
+        "B": "61 kt",
+        "C": "68 kt",
+        "D": "60 kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 35,
+      "text": "Qual è la velocità di decollo da campo corto (flap 10°, 50 piedi)?",
+      "options": {
+        "A": "51 kt",
+        "B": "56 kt",
+        "C": "60 kt",
+        "D": "65 kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 36,
+      "text": "Qual è il peso massimo al decollo (MTOM) dell'aereo?",
+      "options": {
+        "A": "2200 lbs",
+        "B": "2550 lbs",
+        "C": "2580 lbs",
+        "D": "2750 lbs"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 37,
+      "text": "A quale PPM appare l'avviso CO LVL HIGH?",
+      "options": {
+        "A": "25 PPM",
+        "B": "30 PPM",
+        "C": "40 PPM",
+        "D": "50 PPM"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 38,
+      "text": "Quando l'indicatore del carburante mostra 0 galloni (vuoto)?",
+      "options": {
+        "A": "1.0 gallone",
+        "B": "2.0 galloni",
+        "C": "1.5 galloni",
+        "D": "0.5 galloni"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 39,
+      "text": "Qual è la prima azione da intraprendere in caso di guasto dell'alternatore?",
+      "options": {
+        "A": "Interrompere immediatamente il volo",
+        "B": "Spegnere l'Avionics Bus 1",
+        "C": "Riavviare il circuito dell'alternatore",
+        "D": "Accendere il circuito della batteria"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 40,
+      "text": "Qual è la fonte di alimentazione per il motore dei flap?",
+      "options": {
+        "A": "Bus CC",
+        "B": "Bus avionica",
+        "C": "Bus batteria",
+        "D": "Bus essenziale"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 41,
+      "text": "Qual è la tensione e il valore di amperaggio della batteria?",
+      "options": {
+        "A": "24 V, 12 Ah",
+        "B": "24 V, 24 Ah",
+        "C": "28 V, 12 Ah",
+        "D": "12 V, 24 Ah"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 42,
+      "text": "Qual è la capacità dell'alternatore?",
+      "options": {
+        "A": "60 amp",
+        "B": "28 volt / 60 amp",
+        "C": "28 volt / 75 amp",
+        "D": "24 volt / 60 amp"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 43,
+      "text": "Qual è il limite massimo di temperatura dell'olio?",
+      "options": {
+        "A": "245 °F",
+        "B": "225 °F",
+        "C": "200 °F",
+        "D": "240 °F"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 44,
+      "text": "Cos'è l'arco bianco (intervallo di funzionamento dei flap)?",
+      "options": {
+        "A": "40–85 kt",
+        "B": "40–110 kt",
+        "C": "42–91 kt",
+        "D": "35–85 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 45,
+      "text": "Cos'è l'arco verde (intervallo di funzionamento normale)?",
+      "options": {
+        "A": "50–110 kt",
+        "B": "48–129 kt",
+        "C": "55–120 kt",
+        "D": "50–125 kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 46,
+      "text": "Qual è l'intervallo di velocità dell'arco rosso?",
+      "options": {
+        "A": "130–160 kt",
+        "B": "129–163 kt",
+        "C": "135–155 kt",
+        "D": "125–163 kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 47,
+      "text": "Qual è la velocità da non superare mai (Vne)?",
+      "options": {
+        "A": "155 kt",
+        "B": "160 kt",
+        "C": "163 kt",
+        "D": "170 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 48,
+      "text": "Qual è la velocità massima di crociera strutturale (Vno)?",
+      "options": {
+        "A": "129 kt",
+        "B": "135 kt",
+        "C": "120 kt",
+        "D": "140 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 49,
+      "text": "Quanti nodi prima di uno stallo si attiva il sistema di avviso di stallo?",
+      "options": {
+        "A": "1-2 kt",
+        "B": "3-4 kt",
+        "C": "5-10 kt",
+        "D": "10-15 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 50,
+      "text": "Qual è la velocità di manovra (Va) a 2550 lbs di peso?",
+      "options": {
+        "A": "99 kt",
+        "B": "105 kt",
+        "C": "113 kt",
+        "D": "122 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 51,
+      "text": "Qual è la velocità massima dei flap (Vfe) per i flap completi (10°–30°)?",
+      "options": {
+        "A": "85 kt",
+        "B": "100 kt",
+        "C": "110 kt",
+        "D": "91 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 52,
+      "text": "Qual è la velocità massima con flap estesi (Vfe) per 10° di flap?",
+      "options": {
+        "A": "85 kt",
+        "B": "90 kt",
+        "C": "110 kt",
+        "D": "100 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 53,
+      "text": "Qual è la migliore velocità di planata?",
+      "options": {
+        "A": "68 kt",
+        "B": "74 kt",
+        "C": "60 kt",
+        "D": "76 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 54,
+      "text": "Qual è la migliore velocità di salita (Vy)?",
+      "options": {
+        "A": "79 kt",
+        "B": "74 kt",
+        "C": "82 kt",
+        "D": "77 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 55,
+      "text": "Qual è la migliore velocità per l'angolo di salita (Vx)?",
+      "options": {
+        "A": "60 kt",
+        "B": "62 kt",
+        "C": "64 kt",
+        "D": "65 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 56,
+      "text": "Quale delle seguenti velocità è la velocità di stallo del Cessna 172S con i flap completi?",
+      "options": {
+        "A": "53 kt",
+        "B": "48 kt",
+        "C": "61 kt",
+        "D": "56 kt"
+      },
+      "correct": "B"
+    }
+  ]
+}

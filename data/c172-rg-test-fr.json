@@ -1,0 +1,814 @@
+{
+  "meta": {
+    "title": "C172 RG - Test des limitations et procédures",
+    "aircraft": "C172 RG",
+    "language": "fr",
+    "question_count": 73,
+    "description": "Cette ressource est un test de connaissances sur les limitations et les procédures d'un avion Cessna 172 RG. Il se compose de 73 questions, interrogeant des détails techniques tels que les valeurs de performance de l'avion, les limites de poids, la capacité de carburant, les spécifications du moteur et les procédures pour diverses manœuvres de vol. Les questions comprennent des informations opérationnelles critiques comme les vitesses de décollage et d'atterrissage, les vitesses de décrochage, les limites de température de l'huile et des cylindres. Ce test est conçu pour mesurer les connaissances des pilotes ou des techniciens d'aéronefs sur ce modèle d'avion spécifique."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "Quelle est la vitesse de décrochage de l'avion C172 RG avec les volets rentrés ?",
+      "options": {
+        "A": "55 Kt",
+        "B": "53 Kt",
+        "C": "42 Kt",
+        "D": "51 Kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 2,
+      "text": "Quelle est la vitesse de décrochage de l'avion C172 RG avec les volets sortis ?",
+      "options": {
+        "A": "55 Kt",
+        "B": "52 Kt",
+        "C": "42 Kt",
+        "D": "45 Kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 3,
+      "text": "Quelle est la masse maximale sur rampe de l'avion C172 RG ?",
+      "options": {
+        "A": "2550 LBS",
+        "B": "2555 LBS",
+        "C": "2650 LBS",
+        "D": "2658 LBS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 4,
+      "text": "Quel est le plafond de service de l'avion C172 RG ?",
+      "options": {
+        "A": "15.000 FT",
+        "B": "14.000 FT",
+        "C": "14.700 FT",
+        "D": "16.800 FT"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 5,
+      "text": "Quelle est la quantité de carburant utilisable de l'avion C172 RG ?",
+      "options": {
+        "A": "60 Usg",
+        "B": "62 Usg",
+        "C": "64 Usg",
+        "D": "66 Usg"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 6,
+      "text": "Quel est le diamètre maximal de l'hélice sur l'avion C172 RG ?",
+      "options": {
+        "A": "75 pouces",
+        "B": "75.5 pouces",
+        "C": "76 pouces",
+        "D": "76.5 pouces"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 7,
+      "text": "Quelle est la capacité totale de carburant de l'avion C172 RG ?",
+      "options": {
+        "A": "60 Usg",
+        "B": "61 Usg",
+        "C": "63 Usg",
+        "D": "66 Usg"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 8,
+      "text": "Quelle est la capacité totale d'huile de l'avion C172 RG ?",
+      "options": {
+        "A": "7 Quarts",
+        "B": "7.5 Quarts",
+        "C": "8 Quarts",
+        "D": "9 Quarts"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 9,
+      "text": "Quelle est la masse à vide standard de l'avion C172 RG ?",
+      "options": {
+        "A": "1450 LBS",
+        "B": "1550 LBS",
+        "C": "1558 LBS",
+        "D": "1610 LBS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 10,
+      "text": "Quelle est la vitesse 'VNE' de l'avion C172 RG ?",
+      "options": {
+        "A": "145 KIAS",
+        "B": "150 KIAS",
+        "C": "164 KIAS",
+        "D": "167 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 11,
+      "text": "Quelle est la vitesse de manœuvre de l'avion C172 RG à 2250 livres ?",
+      "options": {
+        "A": "105 KIAS",
+        "B": "100 KIAS",
+        "C": "98 KIAS",
+        "D": "95 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 12,
+      "text": "Quelle est la vitesse maximale pour sortir les volets à 30 degrés dans l'avion C172 RG ?",
+      "options": {
+        "A": "100 KIAS",
+        "B": "90 KIAS",
+        "C": "85 KIAS",
+        "D": "80 KIAS"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 13,
+      "text": "Quelle est la vitesse maximale pour sortir le train d'atterrissage dans l'avion C172 RG ?",
+      "options": {
+        "A": "130 KIAS",
+        "B": "140 KIAS",
+        "C": "145 KIAS",
+        "D": "150 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 14,
+      "text": "Quelle est la température maximale de la tête de cylindre pour l'avion C172 RG ?",
+      "options": {
+        "A": "300 °F",
+        "B": "350 °F",
+        "C": "400 °F",
+        "D": "500 °F"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 15,
+      "text": "Quel est le niveau de température d'huile maximal dans l'avion C172 RG ?",
+      "options": {
+        "A": "200 °F",
+        "B": "245 °F",
+        "C": "265 °F",
+        "D": "275 °F"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 16,
+      "text": "Quelle est la limite de G positif de l'avion C172 RG en position 'Volets rentrés' ?",
+      "options": {
+        "A": "3.8",
+        "B": "3.9",
+        "C": "4.1",
+        "D": "4.3"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 17,
+      "text": "Quelle est la limite de G de l'avion C172 RG en position 'Volets sortis' ?",
+      "options": {
+        "A": "1.7",
+        "B": "2.0",
+        "C": "2.4",
+        "D": "2.8"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 18,
+      "text": "Quelle est la meilleure vitesse de plané de l'avion C172 RG à 2250 LBS ?",
+      "options": {
+        "A": "62 KIAS",
+        "B": "65 KIAS",
+        "C": "67 KIAS",
+        "D": "73 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 19,
+      "text": "Quelle est la vitesse de décollage sur piste courte de l'avion C172 RG ?",
+      "options": {
+        "A": "50 KIAS",
+        "B": "55 KIAS",
+        "C": "63 KIAS",
+        "D": "65 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 20,
+      "text": "Quelle est la vitesse requise pour une approche sur piste courte avec 30 degrés de volets dans l'avion C172 RG ?",
+      "options": {
+        "A": "52 KIAS",
+        "B": "55 KIAS",
+        "C": "61 KIAS",
+        "D": "63 KIAS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 21,
+      "text": "Quelle est la limite de vent de travers maximale pour le décollage et l'atterrissage dans l'avion C172 RG ?",
+      "options": {
+        "A": "10 KT",
+        "B": "15 KT",
+        "C": "20 KT",
+        "D": "25 KT"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 22,
+      "text": "Dans l'avion C172 RG, où sortons-nous le train d'atterrissage et effectuons-nous la checklist avant atterrissage pendant le circuit de circulation ?",
+      "options": {
+        "A": "Début de vent arrière",
+        "B": "Fin de vent arrière",
+        "C": "Étape de base",
+        "D": "Approche finale"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 23,
+      "text": "Quel est le régime requis pour une montée en route dans l'avion C172 RG ?",
+      "options": {
+        "A": "2300 RPM",
+        "B": "2400 RPM",
+        "C": "2500 RPM",
+        "D": "2700 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 24,
+      "text": "Pendant les opérations par temps froid dans l'avion C172 RG, en dessous de quelle température est-il prévu de connecter une alimentation externe ?",
+      "options": {
+        "A": "-18",
+        "B": "-20",
+        "C": "-22",
+        "D": "-25"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 25,
+      "text": "Quel est le degré de virage maximal que l'avion C172 RG peut effectuer pendant le roulage en freinant ?",
+      "options": {
+        "A": "15°",
+        "B": "20°",
+        "C": "30°",
+        "D": "40°"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 26,
+      "text": "Quel est le régime requis pour le vol en palier dans l'avion C172 RG ?",
+      "options": {
+        "A": "2200 RPM",
+        "B": "2300 RPM",
+        "C": "2400 RPM",
+        "D": "2500 RPM"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 27,
+      "text": "Quelle est la plage de pression d'admission de l'arc vert pour l'avion C172 RG ?",
+      "options": {
+        "A": "12 à 20",
+        "B": "15 à 25",
+        "C": "13 à 20",
+        "D": "10 à 20"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 28,
+      "text": "Quelle est la pression de carburant maximale requise pour l'avion C172 RG ?",
+      "options": {
+        "A": "7 PSI",
+        "B": "8 PSI",
+        "C": "9 PSI",
+        "D": "10 PSI"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 29,
+      "text": "Quelle est la viscosité de l'huile moteur utilisée pour toutes les plages de température dans l'avion C172 RG ?",
+      "options": {
+        "A": "10W-40",
+        "B": "20W-50",
+        "C": "20W-60",
+        "D": "25W-60"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 30,
+      "text": "À quelle fréquence l'huile est-elle changée et l'entretien effectué sur l'avion C172 RG ?",
+      "options": {
+        "A": "25 heures",
+        "B": "30 heures",
+        "C": "50 heures",
+        "D": "100 heures"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 31,
+      "text": "Quelle est la fonction du COWL FLAP dans l'avion C172 RG ?",
+      "options": {
+        "A": "Pour réduire la vitesse",
+        "B": "Pour abaisser la température de l'huile",
+        "C": "Pour ajuster la température de la tête de cylindre",
+        "D": "Pour augmenter la pression d'huile du moteur"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 32,
+      "text": "À quoi sert le réchauffage carburateur dans l'avion C172 RG ?",
+      "options": {
+        "A": "Pour refroidir le moteur",
+        "B": "Pour refroidir la température des gaz d'échappement",
+        "C": "Pour assurer une combustion plus efficace du carburant",
+        "D": "Pour prévenir le givrage du carburateur"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 33,
+      "text": "Quel est le taux de montée de l'avion C172 RG au niveau de la mer ?",
+      "options": {
+        "A": "800 FPM",
+        "B": "900 FPM",
+        "C": "1000 FPM",
+        "D": "1100 FPM"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 34,
+      "text": "Quelle est la pression des pneus des roues principales sur le fuselage de l'avion C172 RG ?",
+      "options": {
+        "A": "30-40 PSI",
+        "B": "35-40 PSI",
+        "C": "40-50 PSI",
+        "D": "45-50 PSI"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 35,
+      "text": "Quelle est la pression du pneu de la roue avant de l'avion C172 RG ?",
+      "options": {
+        "A": "50-58 PSI",
+        "B": "60-68 PSI",
+        "C": "65-68 PSI",
+        "D": "65-75 PSI"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 36,
+      "text": "Quelle est la manœuvre aérienne recommandée pour commencer dans la zone d'entraînement avec l'avion C172 RG ?",
+      "options": {
+        "A": "Décrochage moteur en marche",
+        "B": "Vol lent",
+        "C": "Décrochage à l'atterrissage",
+        "D": "Virage serré"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 37,
+      "text": "À quel niveau l'hélice doit-elle être pendant les manœuvres aériennes dans l'avion C172 RG ?",
+      "options": {
+        "A": "2000 RPM",
+        "B": "Plein avant",
+        "C": "2500 RPM",
+        "D": "2600 RPM"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 38,
+      "text": "Après quelle manœuvre aérienne rentrons-nous le train d'atterrissage dans l'avion C172 RG ?",
+      "options": {
+        "A": "Décrochage moteur en marche",
+        "B": "Virage serré",
+        "C": "Décrochage à l'atterrissage",
+        "D": "Décrochage en approche"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 39,
+      "text": "Quand devrions-nous rentrer le train d'atterrissage après le décollage dans l'avion C172 RG ?",
+      "options": {
+        "A": "Quand un taux de montée positif est observé",
+        "B": "Quand la fin de la piste disparaît",
+        "C": "Après avoir rentré les volets",
+        "D": "Après avoir atteint l'altitude du circuit de circulation"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 40,
+      "text": "Quelle est la valeur de pression d'huile maximale pour l'avion C172 RG ?",
+      "options": {
+        "A": "100 PSI",
+        "B": "90 PSI",
+        "C": "80 PSI",
+        "D": "70 PSI"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 41,
+      "text": "Combien de points de vidange y a-t-il sur l'avion C172 RG ?",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 42,
+      "text": "Qu'est-ce qui est vérifié lors du contrôle du pas de l'hélice à 1800 RPM dans l'avion C172 RG ?",
+      "options": {
+        "A": "Température de la tête de cylindre",
+        "B": "Température de l'huile",
+        "C": "Pression d'huile",
+        "D": "Ampèremètre"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 43,
+      "text": "Dans quelle position le levier de pas de l'hélice doit-il être avant de démarrer le moteur dans l'avion C172 RG ?",
+      "options": {
+        "A": "Complètement en arrière",
+        "B": "Complètement en avant",
+        "C": "À moitié en avant",
+        "D": "Aucun"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 44,
+      "text": "Quelle est la vitesse 'VY' de l'avion C172 RG ?",
+      "options": {
+        "A": "67 KIAS",
+        "B": "73 KIAS",
+        "C": "80 KIAS",
+        "D": "84 KIAS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 45,
+      "text": "Quelle est la vitesse 'VX' de l'avion C172 RG ?",
+      "options": {
+        "A": "67 KIAS",
+        "B": "73 KIAS",
+        "C": "77 KIAS",
+        "D": "80 KIAS"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 46,
+      "text": "Que faut-il faire lors de l'exécution d'une procédure de remise de gaz dans l'avion C172 RG ?",
+      "options": {
+        "A": "Gaz à fond, rentrer les volets",
+        "B": "Mettre le levier d'hélice à fond vers l'avant",
+        "C": "Régler le levier d'hélice sur 2500 RPM",
+        "D": "Rentrer le train d'atterrissage lorsque les gaz sont à fond"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 47,
+      "text": "Lequel des énoncés suivants est correct lors de la pratique d'un atterrissage d'urgence dans l'avion C172 RG ?",
+      "options": {
+        "A": "Sortir le train d'atterrissage immédiatement après une panne moteur",
+        "B": "Sortir les volets immédiatement après une panne moteur",
+        "C": "Sortir les volets avant le train d'atterrissage une fois l'atterrissage assuré",
+        "D": "Sortir le train d'atterrissage avant les volets une fois l'atterrissage assuré"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 48,
+      "text": "Quelle est la plage de vitesse à maintenir lors de la descente depuis le vol en palier dans l'avion C172 RG ?",
+      "options": {
+        "A": "80-85 KIAS",
+        "B": "85-90 KIAS",
+        "C": "90-95 KIAS",
+        "D": "95-100 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 49,
+      "text": "Quelle est la vitesse attendue à atteindre avant de commencer un virage serré dans l'avion C172 RG ?",
+      "options": {
+        "A": "95 KIAS",
+        "B": "100 KIAS",
+        "C": "105 KIAS",
+        "D": "110 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 50,
+      "text": "À quelle valeur la manette des gaz est-elle réglée au début d'un exercice de décrochage avec moteur dans l'avion C172 RG ?",
+      "options": {
+        "A": "12 inHg",
+        "B": "15 inHg",
+        "C": "17 inHg",
+        "D": "19 inHg"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 51,
+      "text": "Quand le train d'atterrissage est-il rentré lors d'une récupération de décrochage à l'atterrissage dans l'avion C172 RG ?",
+      "options": {
+        "A": "Après avoir appliqué la pleine puissance pendant la récupération du décrochage",
+        "B": "Après avoir observé un taux de montée positif pendant la récupération du décrochage",
+        "C": "Après avoir rentré les volets pendant la récupération du décrochage",
+        "D": "Après avoir dépassé l'altitude de l'aérodrome +200 pieds pendant la récupération du décrochage"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 52,
+      "text": "Quelle est la vitesse attendue à maintenir en montée après avoir rentré le train d'atterrissage lors d'une récupération de décrochage à l'atterrissage dans l'avion C172 RG ?",
+      "options": {
+        "A": "70 KIAS",
+        "B": "75 KIAS",
+        "C": "80 KIAS",
+        "D": "85 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 53,
+      "text": "Quelle est la vitesse attendue à voler avec 20 degrés de volets pendant le vol lent dans l'avion C172 RG ?",
+      "options": {
+        "A": "60 KIAS",
+        "B": "65 KIAS",
+        "C": "75 KIAS",
+        "D": "80 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 54,
+      "text": "Quelle est l'autonomie de l'avion C172 RG avec un niveau de carburant utilisable plein ?",
+      "options": {
+        "A": "5 heures",
+        "B": "5.3 heures",
+        "C": "5.6 heures",
+        "D": "5.9 heures"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 55,
+      "text": "Quel est le poids de bagages utilisable dans l'avion C172 RG ?",
+      "options": {
+        "A": "100 LBS",
+        "B": "150 LBS",
+        "C": "200 LBS",
+        "D": "250 LBS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 56,
+      "text": "Quelle est la vitesse 'VNO' de l'avion C172 RG ?",
+      "options": {
+        "A": "129 KIAS",
+        "B": "135 KIAS",
+        "C": "145 KIAS",
+        "D": "150 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 57,
+      "text": "Quelle est la vitesse de manœuvre de l'avion C172 RG à 1850 livres ?",
+      "options": {
+        "A": "100 KIAS",
+        "B": "90 KIAS",
+        "C": "85 KIAS",
+        "D": "89 KIAS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 58,
+      "text": "Quelle est la vitesse de manœuvre de l'avion C172 RG à 2650 livres ?",
+      "options": {
+        "A": "125 KIAS",
+        "B": "110 KIAS",
+        "C": "106 KIAS",
+        "D": "104 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 59,
+      "text": "Quelle est la pression de carburant minimale requise pour le C172 RG ?",
+      "options": {
+        "A": "0.2 PSI",
+        "B": "0.5 PSI",
+        "C": "0.7 PSI",
+        "D": "0.9 PSI"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 60,
+      "text": "Quelle est la puissance du moteur de l'avion C172 RG ?",
+      "options": {
+        "A": "160 HP",
+        "B": "170 HP",
+        "C": "180 HP",
+        "D": "210 HP"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 61,
+      "text": "Quelle est la température minimale requise de la tête de cylindre dans l'avion C172 RG ?",
+      "options": {
+        "A": "200°F",
+        "B": "250°F",
+        "C": "300°F",
+        "D": "350°F"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 62,
+      "text": "Quelle est la température minimale de l'huile moteur dans l'avion C172 RG ?",
+      "options": {
+        "A": "90°F",
+        "B": "100°F",
+        "C": "120°F",
+        "D": "130°F"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 63,
+      "text": "Quelle est la limite de pression d'huile minimale dans l'avion C172 RG ?",
+      "options": {
+        "A": "20 PSI",
+        "B": "25 PSI",
+        "C": "30 PSI",
+        "D": "35 PSI"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 64,
+      "text": "Quelle est la limite de pression d'huile maximale dans l'avion C172 RG ?",
+      "options": {
+        "A": "70 PSI",
+        "B": "80 PSI",
+        "C": "90 PSI",
+        "D": "100 PSI"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 65,
+      "text": "Quelle devrait être la configuration des volets attendue pour le décollage à la masse maximale au décollage (2650 livres) dans l'avion C172 RG ?",
+      "options": {
+        "A": "Volets rentrés",
+        "B": "10 degrés",
+        "C": "20 degrés",
+        "D": "30 degrés"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 66,
+      "text": "Dans les limites du facteur de charge de l'avion C172 RG, quelle est la limite de G négatif dans la condition 'Volets rentrés' ?",
+      "options": {
+        "A": "-1.42g",
+        "B": "-1.48g",
+        "C": "-1.49g",
+        "D": "-1.52g"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 67,
+      "text": "Quelle devrait être la configuration des volets pour un décollage sur piste courte dans l'avion C172 RG ?",
+      "options": {
+        "A": "Volets rentrés",
+        "B": "10 degrés",
+        "C": "20 degrés",
+        "D": "30 degrés"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 68,
+      "text": "Quelle est la vitesse de décollage sur piste courte de l'avion C172 RG ?",
+      "options": {
+        "A": "60 KIAS",
+        "B": "61 KIAS",
+        "C": "62 KIAS",
+        "D": "63 KIAS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 69,
+      "text": "Quelle est la vitesse de 'Balked Landing' de l'avion C172 RG ?",
+      "options": {
+        "A": "50 KIAS",
+        "B": "55 KIAS",
+        "C": "60 KIAS",
+        "D": "65 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 70,
+      "text": "Quelle devrait être la configuration des volets lors de l'exécution d'un 'Balked Landing' dans l'avion C172 RG ?",
+      "options": {
+        "A": "Volets rentrés",
+        "B": "10 degrés",
+        "C": "20 degrés",
+        "D": "30 degrés"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 71,
+      "text": "Quelle est la vitesse requise pour un atterrissage sur piste courte avec la configuration 'Volets HAUTS' dans l'avion C172 RG ?",
+      "options": {
+        "A": "55-60 KIAS",
+        "B": "60-65 KIAS",
+        "C": "65-70 KIAS",
+        "D": "70-75 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 72,
+      "text": "Quel est le fabricant et la marque du moteur de l'avion C172 RG ?",
+      "options": {
+        "A": "Walter Mikron",
+        "B": "Avco Lycoming",
+        "C": "Allison V-1710",
+        "D": "Bristol Taurus"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 73,
+      "text": "Combien de déperditeurs statiques y a-t-il sur l'avion C172 RG ?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "11"
+      },
+      "correct": "C"
+    }
+  ]
+}

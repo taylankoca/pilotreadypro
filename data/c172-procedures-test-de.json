@@ -1,0 +1,693 @@
+{
+  "meta": {
+    "title": "C172 - Schulungs- und Notfallverfahrenstest",
+    "aircraft": "C172",
+    "language": "de",
+    "question_count": 62,
+    "description": "Diese Ressource besteht aus einer Multiple-Choice-Prüfung oder einem Test, der die Flug- und Notfallverfahren für ein Cessna 172 (C172) Flugzeug bewertet. Die Fragen decken grundlegende Schulungsthemen für Flugschüler ab, wie z.B. Windlimits und benötigte Materialien. Sie konzentriert sich auch auf die betrieblichen Aspekte des Flugzeugs, einschließlich Motorstartsequenzen, Rollmanöver und Magnetprüfungen. Der Test enthält auch wichtige Leistungsdaten wie Start- und Landegeschwindigkeiten, Klappeneinstellungen und Navigationsregeln. Die Ressource enthält außerdem detaillierte Checklisten-Schritte für verschiedene Notfallszenarien, wie z.B. Motorausfälle, Flügel- und Kabinenbrände, Vereisung und Stromausfälle. Schließlich sind auch allgemeine Luftfahrtkenntnisse, wie VFR-Bedingungen, CAVOK-Bedingungen und Transponder-Codes, in den Fragen enthalten."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "Was sind die Windlimits für einen Schüler in der anfänglichen Alleinflug-Ausbildungsphase?",
+      "options": {
+        "A": "Seitenwind 7 kt, Gegenwindlimit 10 kt",
+        "B": "Seitenwind 5 kt, Gegenwindlimit 12 kt",
+        "C": "Seitenwind 5 kt, Gegenwindlimit 10 kt",
+        "D": "Seitenwind 15 kt, Gegenwindlimit 25 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 2,
+      "text": "Was sind die Windlimits für Schüler, die nach ihrem ersten Alleinflug solo fliegen?",
+      "options": {
+        "A": "Seitenwind 7 kt, Gegenwindlimit 14 kt",
+        "B": "Seitenwind 5 kt, Gegenwindlimit 10 kt",
+        "C": "Seitenwind 9 kt, Gegenwindlimit 13 kt",
+        "D": "Seitenwind 7 kt, Gegenwindlimit 12 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 3,
+      "text": "Welche Materialien müssen Schüler, die nach ihrem ersten Alleinflug solo fliegen, mit sich führen?",
+      "options": {
+        "A": "Checkliste, Logbuch, Stift",
+        "B": "Karte, Plotter, Stift, Checkliste, Lizenzen, Logbuch",
+        "C": "Karte, Plotter, Stift, Logbuch, Lizenzen",
+        "D": "Karte, Checkliste, Lizenzen"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 4,
+      "text": "Der Motor darf unter keinen Umständen gestartet werden, ohne dass sich ein .................. am Flugzeug befindet.",
+      "options": {
+        "A": "Fluglehrer",
+        "B": "Techniker",
+        "C": "Feuerlöscher",
+        "D": "Techniker und Feuerlöscher"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 5,
+      "text": "Nach dem Motorstart wird die Motordrehzahl schnell auf .................... eingestellt.",
+      "options": {
+        "A": "1500 RPM",
+        "B": "800 RPM",
+        "C": "1000 RPM",
+        "D": "1800 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 6,
+      "text": "Das erste, was nach dem Starten des Motors zu tun ist, ist die Überprüfung des .................",
+      "options": {
+        "A": "Räder",
+        "B": "Treibstoffmenge",
+        "C": "Öltemperatur",
+        "D": "Öldruck"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 7,
+      "text": "Wenn der Öldruck nicht innerhalb von ........ Sekunden nach dem Starten des Motors ansteigt oder nicht in den grünen Bereich gelangt, wird der Motor sofort abgestellt.",
+      "options": {
+        "A": "30",
+        "B": "75",
+        "C": "90",
+        "D": "5"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 8,
+      "text": "Was sind die Frequenzen für Tuzköy Anflug und ATIS?",
+      "options": {
+        "A": "Anflug 119.375, ATIS 199.250",
+        "B": "Anflug 119.250, ATIS 119.375",
+        "C": "Anflug 121.500, ATIS 136.950",
+        "D": "Anflug 119.250, ATIS 136.950"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 9,
+      "text": "In welchem maximalen Winkel kann das Flugzeug während des Rollens mit und ohne Bremsen gedreht werden?",
+      "options": {
+        "A": "Mit Bremsen 5 Grad, ohne Bremsen 10 Grad",
+        "B": "Mit Bremsen 8 Grad, ohne Bremsen 30 Grad",
+        "C": "Mit Bremsen 10 Grad, ohne Bremsen 30 Grad",
+        "D": "Mit Bremsen 30 Grad, ohne Bremsen 10 Grad"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 10,
+      "text": "Wenn das Flugzeug angehalten wird, sollte die Motorleistung im Bereich von 1000-1200 RPM liegen. Was ist der Hauptgrund dafür?",
+      "options": {
+        "A": "Treibstoffeinsparung",
+        "B": "Um den Öldruck zu erhöhen",
+        "C": "Um die Öltemperatur zu senken",
+        "D": "Damit der Generator die elektrischen Systeme des Flugzeugs auflädt und die Motorschmierung gewährleistet ist"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 11,
+      "text": "Was sind die PRIMÄREN STEUERFLÄCHEN des Flugzeugs?",
+      "options": {
+        "A": "Gashebel, Trimmung, Klappen",
+        "B": "Gashebel, Klappen, Querruder",
+        "C": "Gashebel, Querruder, Höhenruder",
+        "D": "Seitenruder, Querruder, Höhenruder"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 12,
+      "text": "Was sind die sekundären Steuerflächen des Flugzeugs?",
+      "options": {
+        "A": "Gashebel, Trimmung, Klappen",
+        "B": "Seitenruder, Querruder, Höhenruder",
+        "C": "Gashebel, Klappen, Bremsen",
+        "D": "Klappen, Seitenruder, Gashebel"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 13,
+      "text": "Wenn der Gashebel in der Luft oder am Boden vollständig geöffnet wird, giert die Nase des Flugzeugs nach links. Wenn der Gashebel vollständig zurückgenommen wird, giert die Nase nach rechts. Wie wird dieser Effekt genannt?",
+      "options": {
+        "A": "G-Faktor",
+        "B": "Slipstream (Propellerstrahl)",
+        "C": "Adverse Yaw (Negatives Wendemoment)",
+        "D": "Stall (Strömungsabriss)"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 14,
+      "text": "Bei welcher Drehzahl wird die Motorleistung für die Magnetprüfung bei einem C172S Flugzeug eingestellt?",
+      "options": {
+        "A": "1700",
+        "B": "1800",
+        "C": "1500",
+        "D": "2000"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 15,
+      "text": "Bei welcher Drehzahl wird die Motorleistung für die Magnetprüfung bei einem C172P Flugzeug eingestellt?",
+      "options": {
+        "A": "1800",
+        "B": "1700",
+        "C": "2000",
+        "D": "1600"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 16,
+      "text": "Gemäß SOP, was ist der maximale Drehzahlabfall bei einem einzelnen Magneten und was ist der maximale Unterschied zwischen den beiden Magneten bei einer C172S?",
+      "options": {
+        "A": "Einzelner Magnet 150 RPM, Unterschied 30 RPM",
+        "B": "Einzelner Magnet 135 RPM, Unterschied 50 RPM",
+        "C": "Einzelner Magnet 175 RPM, Unterschied 50 RPM",
+        "D": "Einzelner Magnet 200 RPM, Unterschied 35 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 17,
+      "text": "Was ist die Rotationsgeschwindigkeit für die C172S und C172P?",
+      "options": {
+        "A": "50 kt",
+        "B": "60 kt",
+        "C": "40 kt",
+        "D": "55 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 18,
+      "text": "Gemäß SOP werden die Klappen bei ........ Fuß AGL nach dem Start eingefahren.",
+      "options": {
+        "A": "600 Fuß",
+        "B": "800 Fuß",
+        "C": "300 Fuß",
+        "D": "400 Fuß"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 19,
+      "text": "Um wie viel Prozent verringert sich die Startstrecke pro 9 kt Gegenwind?",
+      "options": {
+        "A": "5%",
+        "B": "15%",
+        "C": "7%",
+        "D": "10%"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 20,
+      "text": "Um wie viel Prozent erhöht sich die Startstrecke pro 2 kt Rückenwind?",
+      "options": {
+        "A": "10%",
+        "B": "5%",
+        "C": "15%",
+        "D": "7%"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 21,
+      "text": "Gemäß SOP, was ist die Mindesthöhe für eine C172 in der Platzrunde?",
+      "options": {
+        "A": "AGL + 1500",
+        "B": "AGL + 1000",
+        "C": "AGL + 400",
+        "D": "AGL + 700"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 22,
+      "text": "Notlandeübungen sollten NUR im Schulungsflug durchgeführt werden und nicht unter ........ft AGL sinken. Bei Alleinflügen müssen Manöver wie Steilkurven und Stalls bis ........ft AGL abgeschlossen sein.",
+      "options": {
+        "A": "750 ft - 500 ft",
+        "B": "200 ft - 1000 ft",
+        "C": "500 ft - 1500 ft",
+        "D": "1000 ft - 2500 ft"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 23,
+      "text": "Was ist die Anfluggeschwindigkeit für eine C172 mit 10 Grad Klappen?",
+      "options": {
+        "A": "85kt-90kt",
+        "B": "70kt-75kt",
+        "C": "75kt-80kt",
+        "D": "60kt-65kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 24,
+      "text": "Was ist die Anfluggeschwindigkeit für eine C172 mit 20 Grad Klappen?",
+      "options": {
+        "A": "65kt-70kt",
+        "B": "60kt-65kt",
+        "C": "70kt-75kt",
+        "D": "80kt-85kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 25,
+      "text": "Was ist die Anfluggeschwindigkeit für eine C172 mit 30 Grad Klappen?",
+      "options": {
+        "A": "60kt-65kt",
+        "B": "70kt-75kt",
+        "C": "65kt-70kt",
+        "D": "80kt-85kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 26,
+      "text": "Was ist die beste Gleitgeschwindigkeit für eine C172?",
+      "options": {
+        "A": "73 kt",
+        "B": "61 kt",
+        "C": "71 kt",
+        "D": "68 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 27,
+      "text": "Was ist die Notfrequenz und der Notfall-Transpondercode?",
+      "options": {
+        "A": "119.250, 7500",
+        "B": "121.500, 7700",
+        "C": "119.375, 7600",
+        "D": "136.959, 7800"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 28,
+      "text": "Für C172-Flugzeuge sollte der Standard-Drehzahlwert im Horizontalflug ................. RPM betragen und die Horizontalfluggeschwindigkeit sollte .......kt sein.",
+      "options": {
+        "A": "2100-2300 RPM 90kt",
+        "B": "1900-2000 RPM 80 kt",
+        "C": "1500-1700 RPM 80 kt",
+        "D": "2400-2500 RPM 95 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 29,
+      "text": "Bei einer Steilkurvenübung darf die Höhenabweichung ......ft nicht überschreiten, die Geschwindigkeitsabweichung zwischen Ein- und Ausflug darf ....... kt nicht überschreiten, und die Kursabweichung beim Ausrollen darf ............ Grad nicht überschreiten.",
+      "options": {
+        "A": "200 ft, 20kt, 20 Grad",
+        "B": "100 ft, 10 kt, 10 Grad",
+        "C": "300 ft, 30kt, 30 Grad",
+        "D": "150 ft, 15 kt, 15 Grad"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 30,
+      "text": "Bei der Power-On-Stall-Übung beträgt die Motordrehzahl........RPM, der Steigwinkel ......... Grad, der Querneigungswinkel ............ Grad und der maximale Sinkwinkel ................. Grad.",
+      "options": {
+        "A": "1500, 15, 20, 10",
+        "B": "1700, 20, 0, 10",
+        "C": "1300, 30, 10, 10",
+        "D": "1800, 10, 0, 15"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 31,
+      "text": "Bei Anflug-Stalls (sauber, flügelhorizontal) ist die Motordrehzahl............ RPM, der Steigwinkel ............ Grad, der Querneigungswinkel ................. und der maximale Sinkwinkel ................... Grad.",
+      "options": {
+        "A": "Leerlauf RPM, 15, 0, 10",
+        "B": "Leerlauf RPM, 15, 20, 10",
+        "C": "Leerlauf RPM, 10, 5, 10",
+        "D": "Vollgas RPM, 15, 0, 10"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 32,
+      "text": "Bei einem Anflug-Stall in der Kurve (sauber) beträgt die Motordrehzahl ............ RPM, der Steigwinkel ............ Grad, der Querneigungswinkel ................. und der maximale Sinkwinkel ................... Grad.",
+      "options": {
+        "A": "Leerlauf RPM, 15, 0, 10",
+        "B": "Leerlauf RPM, 15, 20, 10",
+        "C": "Leerlauf RPM, 10, 5, 10",
+        "D": "Vollgas RPM, 15, 0, 10"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 33,
+      "text": "Was ist die 5T-Regel in der Reihenfolge während der Navigationsphase?",
+      "options": {
+        "A": "Talk, Time, Turn, Twist (Sprechen, Zeit, Drehen, Verdrehen)",
+        "B": "Time, Touch, Turn, Throttle, Talk (Zeit, Berühren, Drehen, Gas, Sprechen)",
+        "C": "Twist, Turn, Time, Throttle, Talk (Verdrehen, Drehen, Zeit, Gas, Sprechen)",
+        "D": "Turn, Time, Twist, Throttle, Talk (Drehen, Zeit, Verdrehen, Gas, Sprechen)"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 34,
+      "text": "Gemäß der Notfall-Checkliste für eine C172, was ist das Erste, was bei einem Motorausfall während des Startlaufs zu tun ist?",
+      "options": {
+        "A": "Gemisch auf Leerlauf-Abschaltung",
+        "B": "Treibstoffabsperrventil aus",
+        "C": "Gas auf Leerlauf, Bremsen nach Bedarf betätigen",
+        "D": "Flügelklappen einfahren"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 35,
+      "text": "Gemäß der Notfall-Checkliste für eine C172, welche Systeme sollten abgeschaltet werden, nachdem der Gashebel bei einem Motorausfall während des Startlaufs zurückgezogen und die Bremsen betätigt wurden?",
+      "options": {
+        "A": "Das Ölsystem sollte gekühlt werden.",
+        "B": "Nur die Zündung sollte ausgeschaltet werden.",
+        "C": "Das elektrische System und das Zündsystem sollten ausgeschaltet werden.",
+        "D": "Die Klappen sollten eingefahren werden, dann das Kraftstoffsystem ausgeschaltet, gefolgt vom Zündsystem und schließlich dem elektrischen System."
+      },
+      "correct": "D"
+    },
+    {
+      "id": 36,
+      "text": "Gemäß der Notfall-Checkliste für eine C172, welche Systeme sollten zuerst bei einem Flügelbrand abgeschaltet werden?",
+      "options": {
+        "A": "Elektrisches System sollte abgeschaltet werden.",
+        "B": "Treibstoffsystem sollte abgeschaltet werden.",
+        "C": "Beleuchtungssysteme am Flügel und Pitotheizung sollten abgeschaltet werden.",
+        "D": "Zündungs- und Treibstoffsysteme sollten abgeschaltet werden."
+      },
+      "correct": "C"
+    },
+    {
+      "id": 37,
+      "text": "Gemäß der Notfall-Checkliste für eine C172, warum sollte bei einem Flügelbrand während des Fluges ein Seitengleitflug durchgeführt werden, nachdem die elektrisch betriebene Ausrüstung am Flügel ausgeschaltet wurde?",
+      "options": {
+        "A": "Um schneller zu landen",
+        "B": "Um den Treibstoff schneller zu verbrauchen",
+        "C": "Um das Feuer besser sehen zu können",
+        "D": "Um zu verhindern, dass das Feuer den Treibstofftank und den Rumpf erreicht, und um die Sicht nicht zu beeinträchtigen"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 38,
+      "text": "Gemäß der C172-Notfallcheckliste, was ist die erste Maßnahme, die bei Vereisung während des Fluges zu ergreifen ist?",
+      "options": {
+        "A": "Sofortige Landung planen",
+        "B": "Weiter durch die Wolke fliegen und auf den Austritt warten",
+        "C": "Pitotheizung einschalten und umkehren oder die Höhe ändern, dann die Kabinenheizung einschalten",
+        "D": "Den Tower sofort informieren"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 39,
+      "text": "Gemäß der C172-Notfallcheckliste, welches System sollte im Falle eines Kabinenbrandes zuerst abgeschaltet werden?",
+      "options": {
+        "A": "Zündanlage",
+        "B": "Treibstoffsystem",
+        "C": "Schmiersystem",
+        "D": "Elektrisches System"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 40,
+      "text": "Gemäß der Notfall-Checkliste für eine C172, was sind die ersten Schritte bei einem Kabinenbrand?",
+      "options": {
+        "A": "Gemisch auf Leerlauf-Abschaltung, Kraftstoffabsperrventil zu",
+        "B": "Feuerlöscher aktivieren, Hauptschalter aus",
+        "C": "Hauptschalter aus, Belüftung/Kabinenluft/Heizung aus, Feuerlöscher aktivieren",
+        "D": "Hauptschalter aus, Gemisch auf Leerlauf-Abschaltung"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 41,
+      "text": "Im Falle eines Notfalls nach dem Start wird eine Rückkehr zum Flugplatz unter ........ Fuß AGL nicht geplant.",
+      "options": {
+        "A": "400 Fuß",
+        "B": "1500 Fuß",
+        "C": "1000 Fuß",
+        "D": "2000 Fuß"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 42,
+      "text": "Gemäß der Notfall-Checkliste für eine C172, was sind die anfänglichen Geschwindigkeiten, die bei einem Motorausfall nach dem Start beibehalten werden müssen?",
+      "options": {
+        "A": "Klappen oben 80kt, Klappen unten 65kt",
+        "B": "Klappen oben 65kt, Klappen unten 60kt",
+        "C": "Klappen oben 75kt, Klappen unten 70kt",
+        "D": "Klappen oben 70kt, Klappen unten 65kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 43,
+      "text": "Gemäß der C172-Notfallcheckliste, in welcher Reihenfolge sollten die Systeme bei einem Motorausfall nach dem Start nach dem Halten der Geschwindigkeit abgeschaltet werden?",
+      "options": {
+        "A": "Elektrik, Kraftstoff, Zündung",
+        "B": "Kraftstoff, Zündung, Elektrik",
+        "C": "Zündung, Kraftstoff, Elektrik",
+        "D": "Bremsen, Schmierung, Heizung"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 44,
+      "text": "Gemäß der C172-Notfallcheckliste, welche Klappenstellung wird für eine Notlandung ohne Motorleistung empfohlen, sobald die Landung gesichert ist?",
+      "options": {
+        "A": "Klappen oben",
+        "B": "10 Grad",
+        "C": "20 Grad",
+        "D": "30 Grad"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 45,
+      "text": "Gemäß der SOP wird bei einer C172 bei einem Motorschaden während des Fluges ein Neustartversuch des Motors unter ............. Fuß AGL nicht unternommen.",
+      "options": {
+        "A": "1000 Fuß",
+        "B": "2000 Fuß",
+        "C": "400 Fuß",
+        "D": "1500 Fuß"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 46,
+      "text": "Bei welchem Notfall während des Fluges wird der Motor nicht neu gestartet?",
+      "options": {
+        "A": "Hohe Spannung",
+        "B": "Niedrige Spannung",
+        "C": "Elektrischer Brand",
+        "D": "Motorbrand"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 47,
+      "text": "Gemäß der C172-Notfallcheckliste, was sind die Gedächtnispunkte für einen Motorbrand in der richtigen Reihenfolge?",
+      "options": {
+        "A": "Klappen einfahren, Hauptschalter aus, Geschwindigkeit 100kt, Gemisch auf Leerlauf-Cut-Off",
+        "B": "Hauptschalter aus, Zündung aus, Geschwindigkeit 100kt, Kraftstoffpumpe aus",
+        "C": "Gemisch auf Leerlauf-Cut-Off, Kraftstoffabsperrventil aus, Kraftstoffpumpe aus, Hauptschalter aus",
+        "D": "Hauptschalter aus, Kabinenkopf und Luft aus, Geschwindigkeit 100kt, Notlandung durchführen"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 48,
+      "text": "Gemäß der C172-Notfallcheckliste sollte bei einer Notlandung mit Motorleistung die Geschwindigkeit ............ kt betragen, über den Landeplatz mit ............ Grad Klappen geflogen werden, und wenn die Landung gesichert ist, sollten ............ Grad Klappen ausgefahren und die Geschwindigkeit ...........kt sein.",
+      "options": {
+        "A": "75kt, 10 Grad, 20 Grad, 70kt",
+        "B": "80kt, 0 Grad, 10 Grad, 75kt",
+        "C": "60kt, 20 Grad, 30 Grad, 53kt",
+        "D": "65kt, 20 Grad, 30 Grad, 65kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 49,
+      "text": "Gemäß der C172-Notfallcheckliste, was sind die Gedächtnisposten in der richtigen Reihenfolge für einen elektrischen Brand während des Fluges?",
+      "options": {
+        "A": "Hauptschalter aus, Kabinenlüftungen geschlossen, Feuerlöscher aktivieren",
+        "B": "Feuerlöscher aktivieren, Hauptschalter aus, Kabinenlüftungen offen",
+        "C": "Gemisch auf Leerlauf-Abschaltung, Kraftstoffabsperrung aus, Kraftstoffpumpe aus, Zündung aus",
+        "D": "Hauptschalter aus, Kabinenlüftungen offen, Feuerlöscher aktivieren"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 50,
+      "text": "Gemäß der C172-Notfallcheckliste, was sollte getan werden, wenn eine Warnung für niedrige Spannung empfangen wird?",
+      "options": {
+        "A": "Funkgeräte ausschalten und landen",
+        "B": "Sicherungen prüfen, dann Funkgeräte ausschalten und den Flug fortsetzen",
+        "C": "Funkgeräte ausschalten, Sicherungen prüfen, Hauptschalter aus- und einschalten, wenn die Warnung bestehen bleibt, Lichtmaschine ausschalten, dann nicht wesentliche Geräte ausschalten und Landung planen",
+        "D": "Lichtmaschine ausschalten, dann Funkgeräte ausschalten und den Tower informieren"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 51,
+      "text": "Wenn das Flugzeug nach links dreht, ............ sich der Kurs; wenn es nach rechts dreht, ............ sich der Kurs.",
+      "options": {
+        "A": "vergrößert, verkleinert",
+        "B": "bleibt konstant, vergrößert",
+        "C": "verkleinert, vergrößert",
+        "D": "bleibt konstant, bleibt konstant"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 52,
+      "text": "Was sind VFR (Sichtflugregeln) Bedingungen?",
+      "options": {
+        "A": "Unter 10.000 Fuß, Sicht 8 km, 1000 Fuß horizontal und 1500 Meter vertikal frei von Wolken",
+        "B": "Unter 5000 Fuß, Sicht 3 km, 1750 Fuß horizontal und 2000 Meter vertikal frei von Wolken",
+        "C": "Unter 10.000 Fuß, Sicht 5 km, 1500 Meter horizontal und 1000 Fuß vertikal frei von Wolken",
+        "D": "Unter 10.000 Fuß, Sicht 1500 Meter, 5 km horizontal und 1000 Fuß vertikal frei von Wolken"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 53,
+      "text": "Was sind CAVOK (Sicht und Wolkenuntergrenze OK) Bedingungen?",
+      "options": {
+        "A": "Sicht 20 km",
+        "B": "Keine Wolkenbildung über dem Flugplatz, Sicht 8 km",
+        "C": "Keine Wolkenbildung unter 5000 Fuß, Sicht 10 km, keine signifikanten Wetterphänomene in der Nähe des Flugplatzes",
+        "D": "Sicht 5 km, 1500 Meter horizontal, 1000 Fuß vertikal"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 54,
+      "text": "1 Meter entspricht ........... Fuß.",
+      "options": {
+        "A": "1.9",
+        "B": "2.872",
+        "C": "1842",
+        "D": "3.28"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 55,
+      "text": "1 Nautische Meile entspricht ........... Metern.",
+      "options": {
+        "A": "3.261",
+        "B": "1852",
+        "C": "3.8",
+        "D": "30"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 56,
+      "text": "Welche Instrumente sind mit dem statischen Port verbunden?",
+      "options": {
+        "A": "Fahrtmesser",
+        "B": "Höhenmesser",
+        "C": "Variometer",
+        "D": "Fahrtmesser, Höhenmesser, VSI"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 57,
+      "text": "Gemäß dem POH, wie viele Meilen und wie viele Stunden kann eine C172 in 8500 Fuß Höhe mit 75% Leistung und 53 Gallonen Treibstoff fliegen?",
+      "options": {
+        "A": "676 Meilen / 3 Stunden 45 Minuten",
+        "B": "400 Meilen / 6 Stunden 30 Minuten",
+        "C": "518 Meilen / 4 Stunden 26 Minuten",
+        "D": "500 Meilen / 5 Stunden 50 Minuten"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 58,
+      "text": "Beim Anlassen einer C172 sollten maximal ......... Versuche von ......... Sekunden Anlassen, gefolgt von ......... Sekunden Abkühlung angewendet werden.",
+      "options": {
+        "A": "5, 30, 40",
+        "B": "2, 5, 7",
+        "C": "3, 10, 20",
+        "D": "4, 15, 10"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 59,
+      "text": "Die Notfall-Transpondercodes sind ............ HIJACK ............ FUNKAUSFALL ............ NOTFALL.",
+      "options": {
+        "A": "7700-7500-7600",
+        "B": "7600-7700-7500",
+        "C": "6666-7200-7100",
+        "D": "7500-7600-7700"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 60,
+      "text": "Wie hoch ist die Startstrecke für eine C172 unter Standardbedingungen in Fuß?",
+      "options": {
+        "A": "560 ft",
+        "B": "1500 ft",
+        "C": "600 ft",
+        "D": "960 ft"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 61,
+      "text": "Wie hoch ist die Landestrecke für eine C172 unter Standardbedingungen in Fuß?",
+      "options": {
+        "A": "960 ft",
+        "B": "575 ft",
+        "C": "1300 ft",
+        "D": "200 ft"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 62,
+      "text": "Auf der Nordhalbkugel bewegt sich der Kompass bei Kurven nach Norden ............, und bei Kurven nach Süden ............. Der Ausrollbefehl sollte ............ Grad vor der Kurve nach Norden und ............ Grad nach der Kurve nach Süden gegeben werden.",
+      "options": {
+        "A": "Bleibt konstant, Bleibt konstant, 5, 10",
+        "B": "Schnell, Langsam, 15, 20",
+        "C": "Langsam, Schnell, 30, 20",
+        "D": "Langsam, Langsam, 10, 10"
+      },
+      "correct": "C"
+    }
+  ]
+}

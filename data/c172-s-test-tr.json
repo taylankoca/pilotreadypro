@@ -1,0 +1,627 @@
+{
+  "meta": {
+    "title": "C172S - Limitations & Procedures Test",
+    "aircraft": "C172S",
+    "language": "tr",
+    "question_count": 56,
+    "description": "Bu kaynak, bir Cessna 172S uçağına özel hazırlanmış bir bilgi testidir. Test, uçağın motor ve sistem limitleri gibi EGT, CHT, yağ sıcaklığı ve basıncı gibi gösterge değerleri hakkında sorular içermektedir. Ayrıca, uçuş performansı ile ilgili hızlar (Vx, Vy, Vfe, stall hızları, süzülme hızları), ağırlık ve denge limitleri ile acil durum prosedürleri gibi konularda da bilgi sorgulamaktadır. Havacılıkla ilgili diğer sorular arasında lastik basınçları, elektrik sistemi uyarıları ve kokpit gösterge aralıkları da bulunmaktadır. Genel olarak, bu test C172S model uçağın güvenli ve etkili kullanımı için gerekli temel teknik ve operasyonel bilgileri değerlendirmektedir."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "EGT Green arc değerleri nedir?",
+      "options": {
+        "A": "1250-1650 F",
+        "B": "200-500 F",
+        "C": "100-245 F",
+        "D": "50-90 F"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 2,
+      "text": "CHT Green arc değerleri nedir?",
+      "options": {
+        "A": "1250-1650 F",
+        "B": "200-500 F",
+        "C": "100-245 F",
+        "D": "50-90 F"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 3,
+      "text": "Oil Temperature Green arc değerleri nedir?",
+      "options": {
+        "A": "1250-1650 F",
+        "B": "200-500 F",
+        "C": "100-245 F",
+        "D": "50-90 F"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 4,
+      "text": "Oil pressure green arc değerleri nedir ?",
+      "options": {
+        "A": "1250-1650 Psi",
+        "B": "200-500 Psi",
+        "C": "100-245 Psi",
+        "D": "50-90 Psi"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 5,
+      "text": "Fuel pressure green arc değerleri nedir ?",
+      "options": {
+        "A": "0.2-0.6 Psi",
+        "B": "0.1-1.2 Psi",
+        "C": "0.5-0.8 Psi",
+        "D": "1.2-2.4 Psi"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 6,
+      "text": "LTAZ’da 11 pisti için bravo kavşağından itibaren koşu mesafe ….. metre dir",
+      "options": {
+        "A": "1680 m",
+        "B": "2480 m",
+        "C": "2280 m",
+        "D": "3000 m"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 7,
+      "text": "Normal kategoride cg forward ve aft limitleri nelerdir ?",
+      "options": {
+        "A": "41-47.3 inch",
+        "B": "40.3-42 inch",
+        "C": "39.2-40.5 inch",
+        "D": "37.5-40.5 inch"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 8,
+      "text": "Utility kategoride cg forward ve aft limitleri nelerdir ?",
+      "options": {
+        "A": "41-47.3 inch",
+        "B": "40.3-42 inch",
+        "C": "39.2-40.5 inch",
+        "D": "37.5-40.5 inch"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 9,
+      "text": "Ltaz pist genişliği nedir ?",
+      "options": {
+        "A": "30 m",
+        "B": "25 m",
+        "C": "45 m",
+        "D": "40 m"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 10,
+      "text": "C172 tipi uçağın full flaplı g limiti nedir ?",
+      "options": {
+        "A": "2.2",
+        "B": "2.5",
+        "C": "3",
+        "D": "3.7"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 11,
+      "text": "Vx sürati ?",
+      "options": {
+        "A": "67",
+        "B": "65",
+        "C": "62",
+        "D": "70"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 12,
+      "text": "Vy Sürati ?",
+      "options": {
+        "A": "75",
+        "B": "71",
+        "C": "74",
+        "D": "72"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 13,
+      "text": "10 derece flap için Vfe sürati kaçtır ?",
+      "options": {
+        "A": "85",
+        "B": "110",
+        "C": "95",
+        "D": "129"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 14,
+      "text": "20-30 derece flap için Vfe sürati kaçtır ?",
+      "options": {
+        "A": "85",
+        "B": "110",
+        "C": "95",
+        "D": "129"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 15,
+      "text": "En iyi süzülüş sürati kaçtır",
+      "options": {
+        "A": "62",
+        "B": "74",
+        "C": "68",
+        "D": "90"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 16,
+      "text": "10 flap ile yaklaşma sürati ….’ Dır",
+      "options": {
+        "A": "75-80",
+        "B": "70-75",
+        "C": "60-65",
+        "D": "65-70"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 17,
+      "text": "20 flap ile yaklaşma sürati ….’ Dır",
+      "options": {
+        "A": "75-80",
+        "B": "70-75",
+        "C": "60-65",
+        "D": "65-70"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 18,
+      "text": "30 flap ile yaklaşma sürati ….’ Dır",
+      "options": {
+        "A": "75-80",
+        "B": "70-75",
+        "C": "60-65",
+        "D": "65-70"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 19,
+      "text": "C172 tipi uçak için kullanılan yakıt tipi ?",
+      "options": {
+        "A": "jet a1",
+        "B": "avgaz 100ll",
+        "C": "mogaz",
+        "D": "motorin"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 20,
+      "text": "Burun tekeri lastik basıncı ne kadardır ?",
+      "options": {
+        "A": "38 psi",
+        "B": "36 psi",
+        "C": "40 psi",
+        "D": "45 psi"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 21,
+      "text": "Ana iniş takım lastik basıncı kaç psi dir ?",
+      "options": {
+        "A": "45 psi",
+        "B": "42 psi",
+        "C": "38 psi",
+        "D": "36 psi"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 22,
+      "text": "Magneto kontrolünde iki manyeto arasında izin verilen maksimum RPM farkı nedir?",
+      "options": {
+        "A": "25 RPM",
+        "B": "40 RPM",
+        "C": "50 RPM",
+        "D": "60 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 23,
+      "text": "Varyonun %10’unda düz uçuşa geçilmeye başlanmalıdır. 500 fpm tırmanışta bu değer kaç feet'tir?",
+      "options": {
+        "A": "25 ft",
+        "B": "50 ft",
+        "C": "75 ft",
+        "D": "100 ft"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 24,
+      "text": "Aileron defleksiyon açısı aşağıdaki gibidir:",
+      "options": {
+        "A": "Yukarı 20°, aşağı 15°",
+        "B": "Yukarı 25°, aşağı 15°",
+        "C": "Yukarı 20°, aşağı 10°",
+        "D": "Yukarı 30°, aşağı 15°"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 25,
+      "text": "Emergency inişte flap konfigürasyonu ne olmalıdır?",
+      "options": {
+        "A": "Flaps up",
+        "B": "Flaps 10°",
+        "C": "Flaps as required (full recommended)",
+        "D": "Flaps 20°"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 26,
+      "text": "10.000 ft irtifada en iyi tırmanma açısı (Vx) nedir?",
+      "options": {
+        "A": "62 kt",
+        "B": "65 kt",
+        "C": "67 kt",
+        "D": "68 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 27,
+      "text": "10.000 ft irtifada en iyi tırmanma oranı (Vy) nedir?",
+      "options": {
+        "A": "74 kt",
+        "B": "70 kt",
+        "C": "72 kt",
+        "D": "75 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 28,
+      "text": "HIGH VOLTS uyarısı hangi değerin üstünde olur?",
+      "options": {
+        "A": "30.5 V",
+        "B": "31 V",
+        "C": "31.75 V",
+        "D": "32 V"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 29,
+      "text": "Elektrik sistemi LOW VOLTS uyarısını ne zaman verir?",
+      "options": {
+        "A": "25.5 V altında",
+        "B": "26 V altında",
+        "C": "24.5 V altında",
+        "D": "23 V altında"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 30,
+      "text": "RPM göstergesinde değer kaç RPM’den itibaren kırmızı alana geçer?",
+      "options": {
+        "A": "2700",
+        "B": "2780",
+        "C": "2800",
+        "D": "2900"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 31,
+      "text": "Pitot heat sıcaklığı yaklaşık kaç dereceye ulaşır?",
+      "options": {
+        "A": "200 °C",
+        "B": "270 °C",
+        "C": "250 °C",
+        "D": "220 °C"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 32,
+      "text": "STBY Battery 20 V altına düştüğünde ne olur?",
+      "options": {
+        "A": "LOW FUEL uyarısı verir",
+        "B": "CO seviyesi artar",
+        "C": "STBY BATT uyarısı verir",
+        "D": "Uçuş kontrol sistemi devreden çıkar"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 33,
+      "text": "Süzülüş oranı (POH 3-26) nedir?",
+      "options": {
+        "A": "1 NM / 1000 ft",
+        "B": "1.7 NM / 1000 ft",
+        "C": "1.3 NM / 1000 ft",
+        "D": "2.0 NM / 1000 ft"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 34,
+      "text": "Short field iniş hızı nedir?",
+      "options": {
+        "A": "65 kt",
+        "B": "61 kt",
+        "C": "68 kt",
+        "D": "60 kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 35,
+      "text": "Short field kalkış hızı (flap 10°, 50 ft) nedir?",
+      "options": {
+        "A": "51 kt",
+        "B": "56 kt",
+        "C": "60 kt",
+        "D": "65 kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 36,
+      "text": "Uçağın maksimum kalkış ağırlığı (MTOM) nedir?",
+      "options": {
+        "A": "2200 lbs",
+        "B": "2550 lbs",
+        "C": "2580 lbs",
+        "D": "2750 lbs"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 37,
+      "text": "CO LVL HIGH uyarısı kaç PPM’de görünür?",
+      "options": {
+        "A": "25 PPM",
+        "B": "30 PPM",
+        "C": "40 PPM",
+        "D": "50 PPM"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 38,
+      "text": "Yakıt göstergesi ne zaman 0 galon (boş) gösterir?",
+      "options": {
+        "A": "1.0 galon",
+        "B": "2.0 galon",
+        "C": "1.5 galon",
+        "D": "0.5 galon"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 39,
+      "text": "Alternatör arızasında ilk yapılacak işlem nedir?",
+      "options": {
+        "A": "Uçuşu derhal durdurmak",
+        "B": "Avionics Bus 1’i kapatmak",
+        "C": "Alternatör devresini yeniden başlatmak",
+        "D": "Batarya devresini açmak"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 40,
+      "text": "Flap motorunun güç kaynağı nedir?",
+      "options": {
+        "A": "DC bus",
+        "B": "Avionics bus",
+        "C": "Battery bus",
+        "D": "Essential bus"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 41,
+      "text": "Batarya voltajı ve amper değeri nedir?",
+      "options": {
+        "A": "24 V, 12 Ah",
+        "B": "24 V, 24 Ah",
+        "C": "28 V, 12 Ah",
+        "D": "12 V, 24 Ah"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 42,
+      "text": "Alternatör kapasitesi nedir?",
+      "options": {
+        "A": "60 amp",
+        "B": "28 volt / 60 amp",
+        "C": "28 volt / 75 amp",
+        "D": "24 volt / 60 amp"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 43,
+      "text": "Yağ sıcaklığı maksimum limiti nedir?",
+      "options": {
+        "A": "245 °F",
+        "B": "225 °F",
+        "C": "200 °F",
+        "D": "240 °F"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 44,
+      "text": "Beyaz ark (flap operasyon aralığı) nedir?",
+      "options": {
+        "A": "40–85 kt",
+        "B": "40–110 kt",
+        "C": "42–91 kt",
+        "D": "35–85 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 45,
+      "text": "Yeşil ark (normal operasyon aralığı) nedir?",
+      "options": {
+        "A": "50–110 kt",
+        "B": "48–129 kt",
+        "C": "55–120 kt",
+        "D": "50–125 kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 46,
+      "text": "Kırmızı ark (red arc) hız aralığı nedir?",
+      "options": {
+        "A": "130–160 kt",
+        "B": "129–163 kt",
+        "C": "135–155 kt",
+        "D": "125–163 kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 47,
+      "text": "Never exceed speed (Vne) nedir?",
+      "options": {
+        "A": "155 kt",
+        "B": "160 kt",
+        "C": "163 kt",
+        "D": "170 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 48,
+      "text": "Maximum structural cruising speed (Vno) nedir?",
+      "options": {
+        "A": "129 kt",
+        "B": "135 kt",
+        "C": "120 kt",
+        "D": "140 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 49,
+      "text": "Stall uyarı sistemi kaç knot kala aktif olur?",
+      "options": {
+        "A": "1-2 kt",
+        "B": "3-4 kt",
+        "C": "5-10 kt",
+        "D": "10-15 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 50,
+      "text": "Maneuvering speed (Va) – 2550 lbs ağırlıkta nedir?",
+      "options": {
+        "A": "99 kt",
+        "B": "105 kt",
+        "C": "113 kt",
+        "D": "122 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 51,
+      "text": "Full flap (10°–30°) için maksimum flap hızı (Vfe) kaçtır?",
+      "options": {
+        "A": "85 kt",
+        "B": "100 kt",
+        "C": "110 kt",
+        "D": "91 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 52,
+      "text": "Maximum flap extended speed (Vfe) 10° flap için nedir?",
+      "options": {
+        "A": "85 kt",
+        "B": "90 kt",
+        "C": "110 kt",
+        "D": "100 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 53,
+      "text": "En iyi süzülüş hızı (best glide) nedir?",
+      "options": {
+        "A": "68 kt",
+        "B": "74 kt",
+        "C": "60 kt",
+        "D": "76 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 54,
+      "text": "En iyi tırmanma oranı hızı (Vy) nedir?",
+      "options": {
+        "A": "79 kt",
+        "B": "74 kt",
+        "C": "82 kt",
+        "D": "77 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 55,
+      "text": "En iyi tırmanma açısı hızı (Vx) nedir?",
+      "options": {
+        "A": "60 kt",
+        "B": "62 kt",
+        "C": "64 kt",
+        "D": "65 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 56,
+      "text": "Aşağıdaki hızlardan hangisi Cessna 172S’nin tam flap ile stall hızıdır?",
+      "options": {
+        "A": "53 kt",
+        "B": "48 kt",
+        "C": "61 kt",
+        "D": "56 kt"
+      },
+      "correct": "B"
+    }
+  ]
+}

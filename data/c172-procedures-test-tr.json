@@ -1,0 +1,693 @@
+{
+  "meta": {
+    "title": "C172 - Eğitim ve Emergency Prosedürleri Test",
+    "aircraft": "C172",
+    "language": "tr",
+    "question_count": 62,
+    "description": "Bu kaynak, bir Cessna 172 (C172) uçağı için uçuş ve acil durum prosedürlerini değerlendiren çoktan seçmeli bir sınav veya testten oluşmaktadır. Sorular, öğrenci pilotlar için rüzgar limitleri ve gerekli malzemeler gibi temel eğitim konularını kapsar. Ayrıca, motor çalıştırma sekansları, taksi manevraları ve manyeto kontrolleri gibi uçağın operasyonel yönlerine odaklanılır. Testte kalkış ve iniş hızları, flap ayarları ve seyrüsefer kuralları gibi önemli performans verileri de bulunmaktadır. Kaynak, motor arızaları, kanat ve kabin yangınları, buzlanma ve elektrik kesintileri gibi çeşitli acil durum senaryolarına ilişkin ayrıntılı checklist adımlarını da içermektedir. Son olarak, VFR şartları, CAVOK koşulları ve transponder kodları gibi genel havacılık bilgileri de sorular arasında yer almaktadır."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "İlk yalnız uçuş eğitim safhasında olan bir öğrencinin rüzgar limitleri nelerdir ?",
+      "options": {
+        "A": "Yan rüzgar 7 kt Baş rüzgar limiti 10 kt",
+        "B": "Yan rüzgar 5 kt Baş rüzgar limiti 12 kt",
+        "C": "Yan rüzgar 5 kt Baş rüzgar limiti 10 kt",
+        "D": "Yan rüzgar 15 kt Baş rüzgar limiti 25 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 2,
+      "text": "İlk yalnız sonrası Solo uçacak olan öğrencilerin rüzgar limitleri nelerdir ?",
+      "options": {
+        "A": "Yan rüzgar 7 kt Baş rüzgar limiti 14 kt",
+        "B": "Yan rüzgar 5 kt Baş rüzgar limiti 10 kt",
+        "C": "Yan rüzgar 9 kt Baş rüzgar limiti 13 kt",
+        "D": "Yan rüzgar 7 kt Baş rüzgar limiti 12 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 3,
+      "text": "İlk yalnız uçuş sonrası solo uçacak öğrencilerin yanında bulundurması gereken malzemeler nelerdir ?",
+      "options": {
+        "A": "Checklist,Logbook,Kalem",
+        "B": "Harita,Plotter,Kalem,Checklist,Lisanslar,Logbook",
+        "C": "Harita,Plotter,Kalem,Logbook,Lisanslar",
+        "D": "Harita,Checklist,Lisanslar"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 4,
+      "text": "Uçak çalıştırma esnasında uçağın başında ………………………. olduğu görülmeden kesinlikle motor çalıştırılmaz.",
+      "options": {
+        "A": "Uçuş öğretmeni",
+        "B": "Teknisyen",
+        "C": "Yangın Söndürücü",
+        "D": "Teknisyen ve yangın söndürücü"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 5,
+      "text": "Motor Çalıştırıldıktan sonra motor devri seri şekilde ……………… ayarlanır.",
+      "options": {
+        "A": "1500 RPM",
+        "B": "800 RPM",
+        "C": "1000 RPM",
+        "D": "1800 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 6,
+      "text": "Motor çalıştırıldıktan sonra yapılacak ilk iş …………. kontrol etmektir.",
+      "options": {
+        "A": "Tekerleri",
+        "B": "Yakıt Miktarını",
+        "C": "Yağ sıcaklığı",
+        "D": "Yağ Basıncı"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 7,
+      "text": "Uçakta motor çalıştırma sonrası ……….saniye içinde yağ basıncında artış olmazsa yeşil alana girmez ise motor hemen durdurulur.",
+      "options": {
+        "A": "30",
+        "B": "75",
+        "C": "90",
+        "D": "5"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 8,
+      "text": "Tuzköy Yaklaşma Frekansı ve Atis Frekansı nedir?",
+      "options": {
+        "A": "Yaklaşma 119.375, Atis 199.250",
+        "B": "Yaklaşma 119.250, Atis 119.375",
+        "C": "Yaklaşma 121.500, Atis 136.950",
+        "D": "Yaklaşma 119.250, Atis 136.950"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 9,
+      "text": "Taksi sırasında uçak frensiz ve frenli en fazla kaç derece açıyla döndürülür ?",
+      "options": {
+        "A": "Frenli 5 derece Frensiz 10 derece",
+        "B": "Frenli 8 derece Frensiz 30 derece",
+        "C": "Frenli 10 derece Frensiz 30 derece",
+        "D": "Frenli 30 derece Frensiz 10 derece"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 10,
+      "text": "Uçak durdurulduğunda motor gücü 1000-1200 RPM aralığında olmalıdır. Bunun birincil sebebi nedir ?",
+      "options": {
+        "A": "Yakıt Tasarrufu",
+        "B": "Yağ basıncı artırmak",
+        "C": "Yağ sıcaklığı düşürmek",
+        "D": "Alternatörün uçağın elektrik sistemlerini şarj etmesi ve motorun yağlanmasını sağlaması"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 11,
+      "text": "Uçağın ANA KUMANDALARI nelerdir ?",
+      "options": {
+        "A": "Gaz kolu, Fletner(Trim), Flap",
+        "B": "Gaz kolu, Flap , Aileron",
+        "C": "Gaz kolu, Aileron, Elevatör",
+        "D": "Rudder, Aileron , Elevatör"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 12,
+      "text": "Uçağın yardımcı kumandaları nelerdir?",
+      "options": {
+        "A": "Gaz kolu, Fletner(Trim) , Flap",
+        "B": "Rudder, Aileron , Elevatör",
+        "C": "Gaz kolu, Flap , Frenler",
+        "D": "Flap, Rudder, Gaz kolu"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 13,
+      "text": "Havadayken ya da yerdeyken gaz kolu tam olarak açılırsa uçağın burnu sola sapar gaz tam geri alındığında ise bu defa uçağın burnu sağa sapar bu etkiye nedir ?",
+      "options": {
+        "A": "G faktör",
+        "B": "Müzdevice (Slipstream)",
+        "C": "Adverse Yaw",
+        "D": "Stall"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 14,
+      "text": "C172S uçağı için manyeto kontrollerinde motor gücü kaç RPM ayarlanır ?",
+      "options": {
+        "A": "1700",
+        "B": "1800",
+        "C": "1500",
+        "D": "2000"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 15,
+      "text": "C172P uçağı için manyeto kontrollerinde motor gücü kaç RPM ayarlanır ?",
+      "options": {
+        "A": "1800",
+        "B": "1700",
+        "C": "2000",
+        "D": "1600"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 16,
+      "text": "SOP’e göre C172S uçağı için manyeto kontrollerinse tek manyetoda maksimum düşüş kaç RPM olmalıdır ve iki manyeto arasındaki fark en fazla kaç olmalıdır ?",
+      "options": {
+        "A": "Tek manyeto 150 RPM, Fark 30 RPM",
+        "B": "Tek manyeto 135 RPM, Fark 50 RPM",
+        "C": "Tek manyeto 175 RPM, Fark 50 RPM",
+        "D": "Tek manyeto 200 RPM, Fark 35 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 17,
+      "text": "C172S ve C172P için Rotate hızı kaçtır?",
+      "options": {
+        "A": "50 kt",
+        "B": "60 kt",
+        "C": "40 kt",
+        "D": "55 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 18,
+      "text": "SOP’e göre kalkış sonrası yer ( agl ) + ……..feette flaplar toplanır.",
+      "options": {
+        "A": "600 feet",
+        "B": "800 feet",
+        "C": "300 feet",
+        "D": "400 feet"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 19,
+      "text": "Her 9kt headwind için koşu mesafesi yüzde kaç kısalır ?",
+      "options": {
+        "A": "%5",
+        "B": "%15",
+        "C": "%7",
+        "D": "%10"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 20,
+      "text": "Her 2 kt tailwind koşu mesafesi yüzde kaç artırır ?",
+      "options": {
+        "A": "%10",
+        "B": "%5",
+        "C": "%15",
+        "D": "%7"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 21,
+      "text": "SOP’e göre C172 uçağı meydan turunda minimum kaç feette olmalıdır?",
+      "options": {
+        "A": "Yer (Agl) + 1500",
+        "B": "Yer (Agl) + 1000",
+        "C": "Yer (Agl) + 400",
+        "D": "Yer (Agl) + 700"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 22,
+      "text": "Mecburi iniş çalışmalarında SADECE öğretmenli uçuşlarda icra edilmeli ve ……..ft AGL ‘den daha alçak irtifaya kesinlikle inilmemeli Solo uçuşlarda Keskin dönüş ve stol gibi hava hareketleri ………….ft AGL’de btirilmiş olmalıdır.",
+      "options": {
+        "A": "750 ft -500 ft",
+        "B": "200 ft- 1000 ft",
+        "C": "500 ft- 1500 ft",
+        "D": "1000 ft - 2500 ft"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 23,
+      "text": "C172 10 derece Flaplı yaklaşma hızı nedir ?",
+      "options": {
+        "A": "85kt-90kt",
+        "B": "70kt-75kt",
+        "C": "75kt-80kt",
+        "D": "60kt-65kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 24,
+      "text": "C172 20 derece Flaplı yaklaşma hızı nedir ?",
+      "options": {
+        "A": "65kt-70kt",
+        "B": "60kt-65kt",
+        "C": "70kt-75kt",
+        "D": "80kt-85kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 25,
+      "text": "C172 30 derece Flaplı yaklaşma hızı nedir ?",
+      "options": {
+        "A": "60kt-65kt",
+        "B": "70kt-75kt",
+        "C": "65kt-70kt",
+        "D": "80kt-85kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 26,
+      "text": "C172 En iyi süzülüş hızı nedir ?",
+      "options": {
+        "A": "73 kt",
+        "B": "61 kt",
+        "C": "71 kt",
+        "D": "68 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 27,
+      "text": "Acil durum frekansı ve Acil durum transponder kodu nedir ?",
+      "options": {
+        "A": "119.250, 7500",
+        "B": "121.500, 7700",
+        "C": "119.375, 7600",
+        "D": "136.959, 7800"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 28,
+      "text": "C172 uçakları için düz uçuşta standart RPM değeri …………………….RPM düz uçuş süratı ………kt olmalıdır.",
+      "options": {
+        "A": "2100-2300 RPM 90kt",
+        "B": "1900-2000 RPM 80 kt",
+        "C": "1500-1700 RPM 80 kt",
+        "D": "2400-2500 RPM 95 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 29,
+      "text": "Keskin dönüş çalışmasında …….ft’ten fazla irtifa hatası yapılmamalı,dönüşe girişle çıkış arasında ……….. kt’tan fazla sürat hatası yapılmamalı,dönüşten çıkışta ………….. dereceden fazla baş hatası yapılmamalıdır.",
+      "options": {
+        "A": "200 ft,20kt,20 derece",
+        "B": "100 ft, 10 kt, 10 derece",
+        "C": "300 ft, 30kt, 30 derece",
+        "D": "150 ft, 15 kt, 15 derece"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 30,
+      "text": "Power On Stol (Gazlı Stol) çalışmasında motor devri………RPM, tırmanış açısı ……… derece, yatış açısı ………… derece, dalış açısı maksimum…………….. derecedir.",
+      "options": {
+        "A": "1500,15,20,10",
+        "B": "1700,20,0,10",
+        "C": "1300,30,10,10",
+        "D": "1800,10,0,15"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 31,
+      "text": "Yatışsız Yaklaşma stollerinde (Approach Stalls- Clean) motor devri………… RPM, tırmanış açısı ………….derece, yatış açısı ……………., dalış açısı maksimum ……………..derecedir.",
+      "options": {
+        "A": "idle RPM, 15, 0, 10",
+        "B": "idle RPM, 15, 20,10",
+        "C": "idle RPM, 10, 5, 10",
+        "D": "full RPM, 15, 0 , 10"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 32,
+      "text": "Yatışlı Yaklaşma stollerinde (Approach Stalls-Clean) motor devri………… RPM, tırmanış açısı ………….derece, yatış açısı ……………., dalış açısı maksimum ……………..derecedir.",
+      "options": {
+        "A": "idle RPM, 15, 0, 10",
+        "B": "idle RPM, 15, 20,10",
+        "C": "idle RPM, 10, 5, 10",
+        "D": "full RPM, 15, 0 , 10"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 33,
+      "text": "Seyrüsefer Aşamasında 5T kuralı sırasıyla nedir?",
+      "options": {
+        "A": "Talk,Time,Turn,Twist",
+        "B": "Time,Touch,Turn,Throttle,Talk",
+        "C": "Twist,Turn,Time,Throttle,Talk",
+        "D": "Turn,Time,Twist,Throttle,Talk"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 34,
+      "text": "C172 uçağında emergency checkliste göre kalkış koşusunda motor arızası yaşanırsa öncelikle ilk ne yapılmalıdır ?",
+      "options": {
+        "A": "Mixture Idle Cut Off",
+        "B": "Fuel Shutoff Valve Off",
+        "C": "Throttle idle,Brake apply as needed",
+        "D": "Wing Flap Retract"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 35,
+      "text": "C172 uçağında emergency checkliste göre kalkış koşusunda motor arızası yaşandığında gaz kolu geride frenlere basıldıktan sonra hangi sistemler kapatılmalı ?",
+      "options": {
+        "A": "Yağ Sistemi soğutulmalıdır.",
+        "B": "Sadece Ateşleme kapatılmalıdır.",
+        "C": "Elektrik sistemi ve ateşleme sistemi kapatılmalıdır.",
+        "D": "Flaplar toplanıp ilk yakıt sistemi kapatılmalı ardından ateşleme sistemi en son olarakta elektrik sistemi kapatılmalıdır."
+      },
+      "correct": "D"
+    },
+    {
+      "id": 36,
+      "text": "C172 uçağında emergency checkliste göre kanat yangını meydana gelirse ilk hangi sistemler kapatılmalıdır?",
+      "options": {
+        "A": "Elektrik Sistemi kapatılmalıdır.",
+        "B": "Yakıt Sistemi kapatılmalıdır.",
+        "C": "Kanat üzerindeki Işıklandırma sistemleri ve Pitot Heat kapatılmalıdır.",
+        "D": "Ateşleme ve Yakıt Sistemleri kapatılmadır."
+      },
+      "correct": "C"
+    },
+    {
+      "id": 37,
+      "text": "C172 uçağında emergency checkliste göre uçuş esnasında kanat yangını meydana gelmesi durumunda kanat üzerinde bulunan elektrik ile beslenen ekipmanlar kapatıldıktan sonra neden sideslip yapılmalıdır?",
+      "options": {
+        "A": "Daha çabuk iniş yapmak için",
+        "B": "Yakıtın daha çabuk bitmesi için",
+        "C": "Yangını daha rahat görebilmek için",
+        "D": "Yangının yakıt deposuna ve gövdeye gelmesini engellemek ayrıca görüşü azaltmaması için"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 38,
+      "text": "C172 uçağında emergency checkliste göre uçuş esnasında buzlanma ile karşılaşıldığında ilk ne yapılmalıdır?",
+      "options": {
+        "A": "Hemen iniş planlanmalıdır",
+        "B": "Bulutun içinden devam ederek çıkmayı  beklenmelidir.",
+        "C": "Pitot Heat açılarak geri dönülmeli veya irtifa değiştirilmelidir ardından cabin heat açılmalıdır.",
+        "D": "Kuleye hemen bilgi verilmeli."
+      },
+      "correct": "C"
+    },
+    {
+      "id": 39,
+      "text": "C172 uçağında emergency checkliste göre kabin yangını meydana gelmesi durumunda ilk hangi sistem kapatılmalıdır?",
+      "options": {
+        "A": "Ateşleme Sistemi",
+        "B": "Yakıt Sistemi",
+        "C": "Yağlama Sistemi",
+        "D": "Elektrik Sistemi"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 40,
+      "text": "C172 uçağında emergency checkliste göre kabin yangınında ilk yapılması gerekenler nelerdir ?",
+      "options": {
+        "A": "Mixture Idle Cut off, Fuel Shutoff Valve off",
+        "B": "Fire extinguisher Activate,Master Switch Off",
+        "C": "Master Switch Off, Vent/Cabin Air/Heat Off, Fire Extinguisher Activate",
+        "D": "Master Switch Off,Mixture Idle Cut Off"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 41,
+      "text": "Kalkış sonrası herhangi bir emergency yaşanması durumunda yer (agl) + ………..feetin altında geri dönüş planlanmaz.",
+      "options": {
+        "A": "400 feet",
+        "B": "1500 feet",
+        "C": "1000 feet",
+        "D": "2000 feet"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 42,
+      "text": "C172 uçağında emergency checkliste göre kalkış sonrası motor arızası yaşanması durumunda ilk airspeed tutulmalı bu hızlar nedir?",
+      "options": {
+        "A": "Flaps up 80kt, Flaps down 65kt",
+        "B": "Flaps up 65kt, Flaps down 60kt",
+        "C": "Flaps up 75kt, Flaps down 70kt",
+        "D": "Flaps up 70kt, Flaps down 65kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 43,
+      "text": "C172 uçağında emergency checkliste göre kalkış sonrası motor arızası yaşanması durumunda airspeed muhafaza edildikten sonra sırasıyla hangi sistemler kapatılmalıdır?",
+      "options": {
+        "A": "Elektrik,Yakıt,Ateşleme",
+        "B": "Yakıt,Ateşleme,Elektrik",
+        "C": "Ateşleme,Yakıt,Elektrik",
+        "D": "Frenleme,Yağlama,Isıtma"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 44,
+      "text": "C172 uçağında emergency checkliste göre motor gücü olmadan acil iniş durumunda iniş garantilendikten sonra tavsiye edilen flap derecesi nedir?",
+      "options": {
+        "A": "Flaps Up",
+        "B": "10 derece",
+        "C": "20 derece",
+        "D": "30 derece"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 45,
+      "text": "SOP’a göre C172 uçağında uçuş esnasında motor kaybı yaşanması durumunda yer (agl) + …………… feet altında motor çalıştırma tekrar denenmez.",
+      "options": {
+        "A": "1000 feet",
+        "B": "2000 feet",
+        "C": "400 feet",
+        "D": "1500 feet"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 46,
+      "text": "Uçuş esnasında hangi emergency yaşanması durumunda motor tekrar çalıştırılmaz?",
+      "options": {
+        "A": "High voltage",
+        "B": "Low voltage",
+        "C": "Electrical Fire",
+        "D": "Engine Fire"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 47,
+      "text": "C172 uçağında emergency checkliste göre motor yangınında memory items sırasıyla nedir?",
+      "options": {
+        "A": "Flaps retract,Master Switch off,Airspeed 100kt,Mixture Idle Cut Off",
+        "B": "Master Switch Off,İgnition Off,Airspeed 100kt,Fuel Pump Off",
+        "C": "Mixture Idle Cut Off,Fuel Shutoff Valve Off,Fuel Pump Off,Master Switch Off",
+        "D": "Master Switch Off,Cabin Head and Air Off,Airspeed 100kt,Force Landing Execute"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 48,
+      "text": "C172 uçağında emergency checkliste göre motor gücüyle birlikte acil iniş yapılmak istenirse airspeed ………… kt olmalı ………….derece flap açılarak iniş yapılacak bölgenin üzerinde uçulmalı daha sonra iniş yeri garantilendiğinde ……… derece flap açılmalı ve airspeed ………..kt olmalıdır.",
+      "options": {
+        "A": "75kt,10 derece,20 derece,70kt",
+        "B": "80kt,0 derece,10 derece,75kt",
+        "C": "60kt,20 derece,30 derece,53kt",
+        "D": "65kt,20 derece,30 derece,65kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 49,
+      "text": "C172 uçağında emergency checkliste göre uçuş esnasında elektrik yangını yaşanması durumunda memory items sırasıyla nelerdir?",
+      "options": {
+        "A": "Master Switch Off,Cabin Vents Closed,Fire Extinguisher Activate",
+        "B": "Fire Extinguisher Activate,Master Switch Off,Cabin Vents Open",
+        "C": "Mixture Idle Cut Off,Fuel Shutoff Off,Fuel Pump Off,İgnition Off",
+        "D": "Master Swtich Off,Cabin Vents Open,Fire Extinguisher Activate"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 50,
+      "text": "C172 uçağında emergency checkliste göre Low voltage uyarısı alındığında ne yapılmalıdır?",
+      "options": {
+        "A": "Radyolar kapatılır iniş yapılır",
+        "B": "Sigortalar kontrol edilir ardından radyolar kapatılır uçuşa devam edilir",
+        "C": "Radyolar kapatılır sigortalar kontrol edilir master switch kapatılıp açılır uyarı devam ediyorsa alternatör kapatılır ardından gerekli olmayan ekipmanlar kapatılır ve iniş planlanır",
+        "D": "Alternatör kapatılır ardından radyolar kapatılır kuleye bilgi verilir."
+      },
+      "correct": "C"
+    },
+    {
+      "id": 51,
+      "text": "Uçak sola döndüğünde Heading ………… sağa döndüğünde Heading …………..",
+      "options": {
+        "A": "Büyür, Küçülür",
+        "B": "Sabit Kalır,Büyür",
+        "C": "Küçülür,Büyür",
+        "D": "Sabit kalır,Sabit kalır"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 52,
+      "text": "VFR (Visual Flight Rules) şartlar nedir?",
+      "options": {
+        "A": "10.000 feet altında görüş 8 km, 1000 feet yatayda 1500 metre dikeyde bulutlardan uzak olunması gerekir",
+        "B": "5000 feet altında 3 km görüş, 1750 feet yatayda 2000 metre dikeyde bulutlardan uzak olunması gerekir",
+        "C": "10.000 feet altında görüş 5 km yatayda 1500 metre dikeyde 1000 feet bulutlardan uzak olunması gerekir",
+        "D": "10.000 feet altında görüş 1500 metre yatayda 5 km dikeyde 1000 feet bulutlardan uzak olunması gerekir"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 53,
+      "text": "CAVOK (Ceiling and Visibility OK) şartları nedir?",
+      "options": {
+        "A": "Görüş 20 km",
+        "B": "Meydan üstünde bulutlanma yok ,görüş 8 km",
+        "C": "5000 feet altında herhangi bir bulutlanma yok ,görüş 10 km ,meydan çevresi herhangi bir hava olayı yok",
+        "D": "Görüş 5 km, yatayda 1500 metre, dikeyde 1000 feet"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 54,
+      "text": "1 metre……….. feete eşittir.",
+      "options": {
+        "A": "1.9",
+        "B": "2.872",
+        "C": "1842",
+        "D": "3.28"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 55,
+      "text": "1 Nautical Mile……….. metreye eşittir.",
+      "options": {
+        "A": "3.261",
+        "B": "1852",
+        "C": "3.8",
+        "D": "30"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 56,
+      "text": "Static porta bağlı olan aletlerimiz nelerdir?",
+      "options": {
+        "A": "Vertical Speed",
+        "B": "Airspeed",
+        "C": "Altimetre",
+        "D": "Airspeed,Altimetre,VSı"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 57,
+      "text": "C172 uçağı Poh’e göre %75 Power ile 8500 feette 53 Galon yakıt ile kaç mil ve kaç saat uçar ?",
+      "options": {
+        "A": "676 mil / 3 saat 45 dakika",
+        "B": "400 mil / 6 saat 30 dakika",
+        "C": "518 mil / 4 saat 26 dakika",
+        "D": "500 mil / 5 saat 50 dakika"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 58,
+      "text": "C172 uçağında crank esnasında en fazla ………kere ……….saniye çalıştırma ………..saniye soğutma uygulanır.",
+      "options": {
+        "A": "5 , 30 , 40",
+        "B": "2 , 5 , 7",
+        "C": "3 , 10 , 20",
+        "D": "4 , 15 , 10"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 59,
+      "text": "Acil durum Transponder kodları sırasıyla ………….. HIJAK ………….. RADIO FAILURE ………….. EMERGENCY",
+      "options": {
+        "A": "7700-7500-7600",
+        "B": "7600-7700-7500",
+        "C": "6666-7200-7100",
+        "D": "7500-7600-7700"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 60,
+      "text": "C172 uçağı standart şartlarda kalkış mesafesi kaç feet ?",
+      "options": {
+        "A": "560 ft",
+        "B": "1500 ft",
+        "C": "600 ft",
+        "D": "960 ft"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 61,
+      "text": "C172 uçağı standart şartlarda iniş mesafesi kaç feet ?",
+      "options": {
+        "A": "960 ft",
+        "B": "575 ft",
+        "C": "1300 ft",
+        "D": "200 ft"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 62,
+      "text": "Kuzey Yarımkürede Pusula Kuzeye dönüşlerde…………, güneye dönüşlerde ………… hareket eder.Kuzeye dönüşlerde ………… derece kala güneye dönüşlerde …………derece geçe çıkış kumandası verilir.",
+      "options": {
+        "A": "Sabit kalır, Sabit kalır, 5 , 10",
+        "B": "Hızlı , Yavaş, 15, 20",
+        "C": "Yavaş, Hızlı, 30, 20",
+        "D": "Yavaş, Yavaş, 10, 10"
+      },
+      "correct": "C"
+    }
+  ]
+}

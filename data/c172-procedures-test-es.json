@@ -1,0 +1,693 @@
+{
+  "meta": {
+    "title": "C172 - Prueba de Procedimientos de Entrenamiento y Emergencia",
+    "aircraft": "C172",
+    "language": "es",
+    "question_count": 62,
+    "description": "Este recurso consiste en un examen o prueba de opción múltiple que evalúa los procedimientos de vuelo y de emergencia para una aeronave Cessna 172 (C172). Las preguntas cubren temas básicos de entrenamiento para pilotos estudiantes, como límites de viento y materiales requeridos. También se enfoca en los aspectos operativos de la aeronave, incluyendo secuencias de arranque del motor, maniobras de rodaje y verificaciones de magnetos. La prueba también incluye datos de rendimiento importantes como velocidades de despegue y aterrizaje, ajustes de flaps y reglas de navegación. El recurso también contiene pasos detallados de la lista de verificación para varios escenarios de emergencia, como fallas de motor, incendios en alas y cabina, formación de hielo y fallas de energía eléctrica. Finalmente, también se incluyen conocimientos generales de aviación, como condiciones VFR, condiciones CAVOK y códigos de transpondedor, entre las preguntas."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "¿Cuáles son los límites de viento para un estudiante en la fase inicial de entrenamiento de vuelo en solitario?",
+      "options": {
+        "A": "Viento cruzado 7 kt, límite de viento en contra 10 kt",
+        "B": "Viento cruzado 5 kt, límite de viento en contra 12 kt",
+        "C": "Viento cruzado 5 kt, límite de viento en contra 10 kt",
+        "D": "Viento cruzado 15 kt, límite de viento en contra 25 kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 2,
+      "text": "¿Cuáles son los límites de viento para los estudiantes que volarán en solitario después de su primer vuelo en solitario?",
+      "options": {
+        "A": "Viento cruzado 7 kt, límite de viento en contra 14 kt",
+        "B": "Viento cruzado 5 kt, límite de viento en contra 10 kt",
+        "C": "Viento cruzado 9 kt, límite de viento en contra 13 kt",
+        "D": "Viento cruzado 7 kt, límite de viento en contra 12 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 3,
+      "text": "¿Qué materiales deben llevar consigo los estudiantes que vuelan en solitario después de su primer vuelo en solitario?",
+      "options": {
+        "A": "Lista de verificación, Cuaderno de bitácora, Pluma",
+        "B": "Mapa, Plóter, Pluma, Lista de verificación, Licencias, Cuaderno de bitácora",
+        "C": "Mapa, Plóter, Pluma, Cuaderno de bitácora, Licencias",
+        "D": "Mapa, Lista de verificación, Licencias"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 4,
+      "text": "El motor no debe arrancarse bajo ninguna circunstancia sin ver que hay un .................. en la aeronave.",
+      "options": {
+        "A": "Instructor de vuelo",
+        "B": "Técnico",
+        "C": "Extintor de incendios",
+        "D": "Técnico y extintor de incendios"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 5,
+      "text": "Después de arrancar el motor, la velocidad del motor se ajusta rápidamente a ....................",
+      "options": {
+        "A": "1500 RPM",
+        "B": "800 RPM",
+        "C": "1000 RPM",
+        "D": "1800 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 6,
+      "text": "Lo primero que se debe hacer después de arrancar el motor es comprobar la .................",
+      "options": {
+        "A": "Ruedas",
+        "B": "Cantidad de combustible",
+        "C": "Temperatura del aceite",
+        "D": "Presión del aceite"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 7,
+      "text": "Si no hay un aumento en la presión del aceite dentro de los ........ segundos posteriores al arranque del motor, o si no entra en el rango verde, el motor se detiene inmediatamente.",
+      "options": {
+        "A": "30",
+        "B": "75",
+        "C": "90",
+        "D": "5"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 8,
+      "text": "¿Cuál es la Frecuencia de Aproximación de Tuzköy y la Frecuencia de Atis?",
+      "options": {
+        "A": "Aproximación 119.375, Atis 199.250",
+        "B": "Aproximación 119.250, Atis 119.375",
+        "C": "Aproximación 121.500, Atis 136.950",
+        "D": "Aproximación 119.250, Atis 136.950"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 9,
+      "text": "¿Cuál es el ángulo máximo en que se puede girar la aeronave durante el rodaje con y sin frenos?",
+      "options": {
+        "A": "Con frenos 5 grados, sin frenos 10 grados",
+        "B": "Con frenos 8 grados, sin frenos 30 grados",
+        "C": "Con frenos 10 grados, sin frenos 30 grados",
+        "D": "Con frenos 30 grados, sin frenos 10 grados"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 10,
+      "text": "Cuando la aeronave está detenida, la potencia del motor debe estar en el rango de 1000-1200 RPM. ¿Cuál es la razón principal de esto?",
+      "options": {
+        "A": "Ahorro de combustible",
+        "B": "Para aumentar la presión del aceite",
+        "C": "Para disminuir la temperatura del aceite",
+        "D": "Para que el alternador cargue los sistemas eléctricos de la aeronave y para asegurar la lubricación del motor"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 11,
+      "text": "¿Cuáles son los CONTROLES PRIMARIOS de la aeronave?",
+      "options": {
+        "A": "Acelerador, Compensador, Flap",
+        "B": "Acelerador, Flap, Alerón",
+        "C": "Acelerador, Alerón, Elevador",
+        "D": "Timón, Alerón, Elevador"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 12,
+      "text": "¿Cuáles son los controles secundarios de la aeronave?",
+      "options": {
+        "A": "Acelerador, Compensador, Flap",
+        "B": "Timón, Alerón, Elevador",
+        "C": "Acelerador, Flap, Frenos",
+        "D": "Flap, Timón, Acelerador"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 13,
+      "text": "Cuando el acelerador se abre completamente en el aire o en el suelo, la nariz de la aeronave guiña hacia la izquierda. Cuando el acelerador se retrae completamente, la nariz guiña hacia la derecha. ¿Cómo se llama este efecto?",
+      "options": {
+        "A": "Factor G",
+        "B": "Corriente de hélice",
+        "C": "Guiñada adversa",
+        "D": "Pérdida"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 14,
+      "text": "¿A qué RPM se ajusta la potencia del motor para las verificaciones de magnetos en una aeronave C172S?",
+      "options": {
+        "A": "1700",
+        "B": "1800",
+        "C": "1500",
+        "D": "2000"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 15,
+      "text": "¿A qué RPM se ajusta la potencia del motor para las verificaciones de magnetos en una aeronave C172P?",
+      "options": {
+        "A": "1800",
+        "B": "1700",
+        "C": "2000",
+        "D": "1600"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 16,
+      "text": "Según el SOP, para una aeronave C172S, ¿cuál es la caída máxima de RPM en un solo magneto y cuál es la diferencia máxima entre los dos magnetos?",
+      "options": {
+        "A": "Un solo magneto 150 RPM, Diferencia 30 RPM",
+        "B": "Un solo magneto 135 RPM, Diferencia 50 RPM",
+        "C": "Un solo magneto 175 RPM, Diferencia 50 RPM",
+        "D": "Un solo magneto 200 RPM, Diferencia 35 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 17,
+      "text": "¿Cuál es la velocidad de rotación para la C172S y C172P?",
+      "options": {
+        "A": "50 kt",
+        "B": "60 kt",
+        "C": "40 kt",
+        "D": "55 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 18,
+      "text": "Según el SOP, los flaps se retraen a ........ pies AGL después del despegue.",
+      "options": {
+        "A": "600 pies",
+        "B": "800 pies",
+        "C": "300 pies",
+        "D": "400 pies"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 19,
+      "text": "Por cada 9 kt de viento en contra, ¿en qué porcentaje disminuye la distancia de despegue?",
+      "options": {
+        "A": "5%",
+        "B": "15%",
+        "C": "7%",
+        "D": "10%"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 20,
+      "text": "Por cada 2 kt de viento de cola, ¿en qué porcentaje aumenta la distancia de despegue?",
+      "options": {
+        "A": "10%",
+        "B": "5%",
+        "C": "15%",
+        "D": "7%"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 21,
+      "text": "Según el SOP, ¿cuál es la altitud mínima para un C172 en el patrón de tráfico?",
+      "options": {
+        "A": "AGL + 1500",
+        "B": "AGL + 1000",
+        "C": "AGL + 400",
+        "D": "AGL + 700"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 22,
+      "text": "La práctica de aterrizaje forzoso SÓLO debe realizarse en vuelos duales y no debe descender por debajo de ........ pies AGL. En vuelos en solitario, maniobras como virajes cerrados y pérdidas deben completarse a ........ pies AGL.",
+      "options": {
+        "A": "750 pies - 500 pies",
+        "B": "200 pies - 1000 pies",
+        "C": "500 pies - 1500 pies",
+        "D": "1000 pies - 2500 pies"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 23,
+      "text": "¿Cuál es la velocidad de aproximación para un C172 con 10 grados de flaps?",
+      "options": {
+        "A": "85kt-90kt",
+        "B": "70kt-75kt",
+        "C": "75kt-80kt",
+        "D": "60kt-65kt"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 24,
+      "text": "¿Cuál es la velocidad de aproximación para un C172 con 20 grados de flaps?",
+      "options": {
+        "A": "65kt-70kt",
+        "B": "60kt-65kt",
+        "C": "70kt-75kt",
+        "D": "80kt-85kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 25,
+      "text": "¿Cuál es la velocidad de aproximación para un C172 con 30 grados de flaps?",
+      "options": {
+        "A": "60kt-65kt",
+        "B": "70kt-75kt",
+        "C": "65kt-70kt",
+        "D": "80kt-85kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 26,
+      "text": "¿Cuál es la mejor velocidad de planeo para un C172?",
+      "options": {
+        "A": "73 kt",
+        "B": "61 kt",
+        "C": "71 kt",
+        "D": "68 kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 27,
+      "text": "¿Cuál es la frecuencia de emergencia y el código de transpondedor de emergencia?",
+      "options": {
+        "A": "119.250, 7500",
+        "B": "121.500, 7700",
+        "C": "119.375, 7600",
+        "D": "136.959, 7800"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 28,
+      "text": "Para las aeronaves C172, el valor de RPM estándar en vuelo nivelado debe ser ................. RPM y la velocidad de vuelo nivelado debe ser .......kt.",
+      "options": {
+        "A": "2100-2300 RPM 90kt",
+        "B": "1900-2000 RPM 80 kt",
+        "C": "1500-1700 RPM 80 kt",
+        "D": "2400-2500 RPM 95 kt"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 29,
+      "text": "En una práctica de viraje cerrado, la desviación de altitud no debe exceder ...... pies, la desviación de velocidad entre la entrada y la salida no debe exceder ....... kt, y la desviación de rumbo al enderezar no debe exceder ............ grados.",
+      "options": {
+        "A": "200 pies, 20kt, 20 grados",
+        "B": "100 pies, 10 kt, 10 grados",
+        "C": "300 pies, 30kt, 30 grados",
+        "D": "150 pies, 15 kt, 15 grados"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 30,
+      "text": "En la práctica de pérdida con motor, la velocidad del motor es ........ RPM, el ángulo de ascenso es ......... grados, el ángulo de banqueo es ............ grados, y el ángulo máximo de picado es ................. grados.",
+      "options": {
+        "A": "1500, 15, 20, 10",
+        "B": "1700, 20, 0, 10",
+        "C": "1300, 30, 10, 10",
+        "D": "1800, 10, 0, 15"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 31,
+      "text": "En las pérdidas de aproximación (limpias, alas niveladas), la velocidad del motor es ............ RPM, el ángulo de ascenso es ............ grados, el ángulo de banqueo es ................., y el ángulo máximo de picado es ................... grados.",
+      "options": {
+        "A": "RPM al ralentí, 15, 0, 10",
+        "B": "RPM al ralentí, 15, 20, 10",
+        "C": "RPM al ralentí, 10, 5, 10",
+        "D": "RPM máximas, 15, 0, 10"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 32,
+      "text": "En una pérdida de aproximación en viraje (limpia), la velocidad del motor es ............ RPM, el ángulo de ascenso es ............ grados, el ángulo de banqueo es ................., y el ángulo máximo de picado es ................... grados.",
+      "options": {
+        "A": "RPM al ralentí, 15, 0, 10",
+        "B": "RPM al ralentí, 15, 20, 10",
+        "C": "RPM al ralentí, 10, 5, 10",
+        "D": "RPM máximas, 15, 0, 10"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 33,
+      "text": "¿Cuál es la regla de las 5T en orden durante la fase de navegación?",
+      "options": {
+        "A": "Hablar, Tiempo, Girar, Torcer",
+        "B": "Tiempo, Tocar, Girar, Acelerador, Hablar",
+        "C": "Torcer, Girar, Tiempo, Acelerador, Hablar",
+        "D": "Girar, Tiempo, Torcer, Acelerador, Hablar"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 34,
+      "text": "Según la lista de verificación de emergencia para un C172, ¿qué es lo primero que se debe hacer en caso de una falla de motor durante la carrera de despegue?",
+      "options": {
+        "A": "Mezcla en corte de ralentí",
+        "B": "Válvula de corte de combustible cerrada",
+        "C": "Acelerador al ralentí, aplicar frenos según sea necesario",
+        "D": "Retraer flaps de ala"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 35,
+      "text": "Según la lista de verificación de emergencia para un C172, después de retroceder el acelerador y aplicar los frenos durante una falla del motor en la carrera de despegue, ¿qué sistemas deben apagarse?",
+      "options": {
+        "A": "El sistema de aceite debe enfriarse.",
+        "B": "Solo se debe apagar el encendido.",
+        "C": "El sistema eléctrico y el sistema de encendido deben apagarse.",
+        "D": "Se deben retraer los flaps, luego apagar el sistema de combustible, seguido del sistema de encendido y finalmente el sistema eléctrico."
+      },
+      "correct": "D"
+    },
+    {
+      "id": 36,
+      "text": "Según la lista de verificación de emergencia para un C172, ¿qué sistemas deben apagarse primero en caso de un incendio en el ala?",
+      "options": {
+        "A": "El sistema eléctrico debe apagarse.",
+        "B": "El sistema de combustible debe apagarse.",
+        "C": "Los sistemas de iluminación en el ala y el calor del Pitot deben apagarse.",
+        "D": "Los sistemas de encendido y combustible deben apagarse."
+      },
+      "correct": "C"
+    },
+    {
+      "id": 37,
+      "text": "Según la lista de verificación de emergencia para un C172, en caso de un incendio en el ala durante el vuelo, ¿por qué se debe realizar un deslizamiento lateral después de apagar el equipo eléctrico en el ala?",
+      "options": {
+        "A": "Para aterrizar más rápidamente",
+        "B": "Para quedarse sin combustible más rápido",
+        "C": "Para ver el fuego más fácilmente",
+        "D": "Para evitar que el fuego llegue al tanque de combustible y al fuselaje, y también para no reducir la visibilidad"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 38,
+      "text": "Según la lista de verificación de emergencia del C172, ¿cuál es la primera acción a tomar cuando se encuentra hielo durante el vuelo?",
+      "options": {
+        "A": "Planificar un aterrizaje inmediato",
+        "B": "Continuar a través de la nube y esperar a salir",
+        "C": "Encender el calor del Pitot y dar la vuelta o cambiar de altitud, luego encender el calor de la cabina",
+        "D": "Informar a la torre inmediatamente"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 39,
+      "text": "Según la lista de verificación de emergencia del C172, ¿qué sistema debe apagarse primero en caso de un incendio en la cabina?",
+      "options": {
+        "A": "Sistema de encendido",
+        "B": "Sistema de combustible",
+        "C": "Sistema de lubricación",
+        "D": "Sistema eléctrico"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 40,
+      "text": "Según la lista de verificación de emergencia para un C172, ¿cuáles son los primeros pasos a seguir en caso de un incendio en la cabina?",
+      "options": {
+        "A": "Mezcla en corte de ralentí, válvula de corte de combustible cerrada",
+        "B": "Activar extintor, interruptor principal apagado",
+        "C": "Interruptor principal apagado, ventilaciones/aire de cabina/calor apagados, activar extintor",
+        "D": "Interruptor principal apagado, mezcla en corte de ralentí"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 41,
+      "text": "En caso de cualquier emergencia después del despegue, no se planea un regreso al campo por debajo de ........ pies AGL.",
+      "options": {
+        "A": "400 pies",
+        "B": "1500 pies",
+        "C": "1000 pies",
+        "D": "2000 pies"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 42,
+      "text": "Según la lista de verificación de emergencia para un C172, en caso de una falla de motor después del despegue, ¿cuáles son las velocidades iniciales a mantener?",
+      "options": {
+        "A": "Flaps arriba 80kt, flaps abajo 65kt",
+        "B": "Flaps arriba 65kt, flaps abajo 60kt",
+        "C": "Flaps arriba 75kt, flaps abajo 70kt",
+        "D": "Flaps arriba 70kt, flaps abajo 65kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 43,
+      "text": "Según la lista de verificación de emergencia del C172, en caso de falla del motor después del despegue, ¿en qué orden deben apagarse los sistemas después de mantener la velocidad?",
+      "options": {
+        "A": "Eléctrico, Combustible, Encendido",
+        "B": "Combustible, Encendido, Eléctrico",
+        "C": "Encendido, Combustible, Eléctrico",
+        "D": "Frenado, Lubricación, Calefacción"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 44,
+      "text": "Según la lista de verificación de emergencia del C172, ¿cuál es el ajuste de flap recomendado para un aterrizaje de emergencia sin motor una vez que el aterrizaje está asegurado?",
+      "options": {
+        "A": "Flaps arriba",
+        "B": "10 grados",
+        "C": "20 grados",
+        "D": "30 grados"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 45,
+      "text": "Según el SOP, en un C172, si ocurre una falla del motor durante el vuelo, no se intenta reiniciar el motor por debajo de ............. pies AGL.",
+      "options": {
+        "A": "1000 pies",
+        "B": "2000 pies",
+        "C": "400 pies",
+        "D": "1500 pies"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 46,
+      "text": "¿En qué emergencia durante el vuelo no se reinicia el motor?",
+      "options": {
+        "A": "Alto voltaje",
+        "B": "Bajo voltaje",
+        "C": "Incendio eléctrico",
+        "D": "Incendio del motor"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 47,
+      "text": "Según la lista de verificación de emergencia del C172, ¿cuáles son los elementos de memoria para un incendio de motor en orden?",
+      "options": {
+        "A": "Retraer flaps, interruptor principal apagado, velocidad 100kt, mezcla en corte de ralentí",
+        "B": "Interruptor principal apagado, encendido apagado, velocidad 100kt, bomba de combustible apagada",
+        "C": "Mezcla en corte de ralentí, válvula de corte de combustible apagada, bomba de combustible apagada, interruptor principal apagado",
+        "D": "Interruptor principal apagado, cabezal de cabina y aire apagado, velocidad 100kt, ejecutar aterrizaje forzoso"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 48,
+      "text": "Según la lista de verificación de emergencia del C172, si se va a realizar un aterrizaje de emergencia con potencia del motor, la velocidad debe ser ............ kt, sobrevolar el área de aterrizaje con ............ grados de flap, luego, cuando el aterrizaje esté asegurado, extender ............ grados de flap y la velocidad debe ser ...........kt.",
+      "options": {
+        "A": "75kt, 10 grados, 20 grados, 70kt",
+        "B": "80kt, 0 grados, 10 grados, 75kt",
+        "C": "60kt, 20 grados, 30 grados, 53kt",
+        "D": "65kt, 20 grados, 30 grados, 65kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 49,
+      "text": "Según la lista de verificación de emergencia del C172, ¿cuáles son los elementos de memoria en orden para un incendio eléctrico durante el vuelo?",
+      "options": {
+        "A": "Interruptor principal apagado, ventilaciones de cabina cerradas, activar extintor",
+        "B": "Activar extintor, interruptor principal apagado, ventilaciones de cabina abiertas",
+        "C": "Mezcla en corte de ralentí, corte de combustible apagado, bomba de combustible apagada, encendido apagado",
+        "D": "Interruptor principal apagado, ventilaciones de cabina abiertas, activar extintor"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 50,
+      "text": "Según la lista de verificación de emergencia del C172, ¿qué se debe hacer cuando se recibe una advertencia de bajo voltaje?",
+      "options": {
+        "A": "Apagar las radios y aterrizar",
+        "B": "Verificar los disyuntores, luego apagar las radios y continuar el vuelo",
+        "C": "Apagar las radios, verificar los disyuntores, ciclar el interruptor principal, si la advertencia persiste, apagar el alternador, luego apagar el equipo no esencial y planificar el aterrizaje",
+        "D": "Apagar el alternador, luego apagar las radios e informar a la torre"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 51,
+      "text": "Cuando la aeronave gira a la izquierda, el rumbo ............; cuando gira a la derecha, el rumbo .............",
+      "options": {
+        "A": "Aumenta, Disminuye",
+        "B": "Permanece constante, Aumenta",
+        "C": "Disminuye, Aumenta",
+        "D": "Permanece constante, Permanece constante"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 52,
+      "text": "¿Qué son las condiciones VFR (Reglas de Vuelo Visual)?",
+      "options": {
+        "A": "Por debajo de 10,000 pies, visibilidad 8 km, 1000 pies horizontalmente y 1500 metros verticalmente libre de nubes",
+        "B": "Por debajo de 5000 pies, visibilidad 3 km, 1750 pies horizontalmente y 2000 metros verticalmente libre de nubes",
+        "C": "Por debajo de 10,000 pies, visibilidad 5 km, 1500 metros horizontalmente y 1000 pies verticalmente libre de nubes",
+        "D": "Por debajo de 10,000 pies, visibilidad 1500 metros, 5 km horizontalmente y 1000 pies verticalmente libre de nubes"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 53,
+      "text": "¿Qué son las condiciones CAVOK (Techo y Visibilidad OK)?",
+      "options": {
+        "A": "Visibilidad 20 km",
+        "B": "Sin formación de nubes sobre el aeródromo, visibilidad 8 km",
+        "C": "Sin formación de nubes por debajo de 5000 pies, visibilidad 10 km, sin fenómenos meteorológicos significativos en las cercanías del aeródromo",
+        "D": "Visibilidad 5 km, 1500 metros horizontalmente, 1000 pies verticalmente"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 54,
+      "text": "1 metro equivale a ........... pies.",
+      "options": {
+        "A": "1.9",
+        "B": "2.872",
+        "C": "1842",
+        "D": "3.28"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 55,
+      "text": "1 Milla Náutica equivale a ........... metros.",
+      "options": {
+        "A": "3.261",
+        "B": "1852",
+        "C": "3.8",
+        "D": "30"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 56,
+      "text": "¿Cuáles son los instrumentos conectados al puerto estático?",
+      "options": {
+        "A": "Velocidad vertical",
+        "B": "Velocímetro",
+        "C": "Altímetro",
+        "D": "Velocímetro, Altímetro, VSI"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 57,
+      "text": "Según el POH, ¿cuántas millas y cuántas horas puede volar un C172 a 8500 pies con 75% de potencia y 53 galones de combustible?",
+      "options": {
+        "A": "676 millas / 3 horas 45 minutos",
+        "B": "400 millas / 6 horas 30 minutos",
+        "C": "518 millas / 4 horas 26 minutos",
+        "D": "500 millas / 5 horas 50 minutos"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 58,
+      "text": "Durante el arranque en un C172, se debe aplicar un máximo de ......... intentos de ......... segundos de arranque seguidos de ......... segundos de enfriamiento.",
+      "options": {
+        "A": "5, 30, 40",
+        "B": "2, 5, 7",
+        "C": "3, 10, 20",
+        "D": "4, 15, 10"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 59,
+      "text": "Los códigos de Transpondedor de emergencia son ............ SECUESTRO ............ FALLA DE RADIO ............ EMERGENCIA respectivamente.",
+      "options": {
+        "A": "7700-7500-7600",
+        "B": "7600-7700-7500",
+        "C": "6666-7200-7100",
+        "D": "7500-7600-7700"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 60,
+      "text": "¿Cuál es la distancia de despegue para un C172 en condiciones estándar en pies?",
+      "options": {
+        "A": "560 pies",
+        "B": "1500 pies",
+        "C": "600 pies",
+        "D": "960 pies"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 61,
+      "text": "¿Cuál es la distancia de aterrizaje para un C172 en condiciones estándar en pies?",
+      "options": {
+        "A": "960 pies",
+        "B": "575 pies",
+        "C": "1300 pies",
+        "D": "200 pies"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 62,
+      "text": "En el hemisferio norte, la brújula se mueve ............ durante los giros hacia el norte, y ............ durante los giros hacia el sur. La orden de enderezar debe darse ............ grados antes de girar hacia el norte y ............ grados después de girar hacia el sur.",
+      "options": {
+        "A": "Permanece constante, Permanece constante, 5, 10",
+        "B": "Rápido, Lento, 15, 20",
+        "C": "Lento, Rápido, 30, 20",
+        "D": "Lento, Lento, 10, 10"
+      },
+      "correct": "C"
+    }
+  ]
+}

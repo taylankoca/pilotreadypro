@@ -1,0 +1,814 @@
+{
+  "meta": {
+    "title": "C172 RG - Limitations & Procedures Test",
+    "aircraft": "C172 RG",
+    "language": "en",
+    "question_count": 73,
+    "description": "This resource is a knowledge test about the limitations and procedures of a Cessna 172 RG aircraft. It consists of 73 questions, querying technical details such as the aircraft's performance values, weight limits, fuel capacity, engine specifications, and procedures for various flight maneuvers. The questions include critical operational information like takeoff and landing speeds, stall speeds, oil and cylinder temperature limits. This test is designed to measure the knowledge of pilots or aircraft technicians about this specific aircraft model."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is the stall speed of the C172 RG aircraft with flaps up?",
+      "options": {
+        "A": "55 Kt",
+        "B": "53 Kt",
+        "C": "42 Kt",
+        "D": "51 Kt"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 2,
+      "text": "What is the stall speed of the C172 RG aircraft with flaps down?",
+      "options": {
+        "A": "55 Kt",
+        "B": "52 Kt",
+        "C": "42 Kt",
+        "D": "45 Kt"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 3,
+      "text": "What is the maximum ramp weight of the C172 RG aircraft?",
+      "options": {
+        "A": "2550 LBS",
+        "B": "2555 LBS",
+        "C": "2650 LBS",
+        "D": "2658 LBS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 4,
+      "text": "What is the service ceiling of the C172 RG aircraft?",
+      "options": {
+        "A": "15,000 FT",
+        "B": "14,000 FT",
+        "C": "14,700 FT",
+        "D": "16,800 FT"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 5,
+      "text": "What is the usable fuel quantity of the C172 RG aircraft?",
+      "options": {
+        "A": "60 Usg",
+        "B": "62 Usg",
+        "C": "64 Usg",
+        "D": "66 Usg"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 6,
+      "text": "What is the maximum propeller diameter on the C172 RG aircraft?",
+      "options": {
+        "A": "75 inches",
+        "B": "75.5 inches",
+        "C": "76 inches",
+        "D": "76.5 inches"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 7,
+      "text": "What is the total fuel capacity of the C172 RG aircraft?",
+      "options": {
+        "A": "60 Usg",
+        "B": "61 Usg",
+        "C": "63 Usg",
+        "D": "66 Usg"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 8,
+      "text": "What is the total oil capacity of the C172 RG aircraft?",
+      "options": {
+        "A": "7 Quarts",
+        "B": "7.5 Quarts",
+        "C": "8 Quarts",
+        "D": "9 Quarts"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 9,
+      "text": "What is the standard empty weight of the C172 RG aircraft?",
+      "options": {
+        "A": "1450 LBS",
+        "B": "1550 LBS",
+        "C": "1558 LBS",
+        "D": "1610 LBS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 10,
+      "text": "What is the 'VNE' speed of the C172 RG aircraft?",
+      "options": {
+        "A": "145 KIAS",
+        "B": "150 KIAS",
+        "C": "164 KIAS",
+        "D": "167 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 11,
+      "text": "What is the maneuvering speed of the C172 RG aircraft at 2250 pounds?",
+      "options": {
+        "A": "105 KIAS",
+        "B": "100 KIAS",
+        "C": "98 KIAS",
+        "D": "95 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 12,
+      "text": "What is the maximum speed for extending flaps to 30 degrees in the C172 RG aircraft?",
+      "options": {
+        "A": "100 KIAS",
+        "B": "90 KIAS",
+        "C": "85 KIAS",
+        "D": "80 KIAS"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 13,
+      "text": "What is the maximum speed for extending the landing gear in the C172 RG aircraft?",
+      "options": {
+        "A": "130 KIAS",
+        "B": "140 KIAS",
+        "C": "145 KIAS",
+        "D": "150 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 14,
+      "text": "What is the maximum cylinder head temperature for the C172 RG aircraft?",
+      "options": {
+        "A": "300 °F",
+        "B": "350 °F",
+        "C": "400 °F",
+        "D": "500 °F"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 15,
+      "text": "What is the maximum oil temperature level in the C172 RG aircraft?",
+      "options": {
+        "A": "200 °F",
+        "B": "245 °F",
+        "C": "265 °F",
+        "D": "275 °F"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 16,
+      "text": "What is the positive G limit of the C172 RG aircraft in the 'Flaps Up' position?",
+      "options": {
+        "A": "3.8",
+        "B": "3.9",
+        "C": "4.1",
+        "D": "4.3"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 17,
+      "text": "What is the G limit of the C172 RG aircraft in the 'Flaps Down' position?",
+      "options": {
+        "A": "1.7",
+        "B": "2.0",
+        "C": "2.4",
+        "D": "2.8"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 18,
+      "text": "What is the best glide speed of the C172 RG aircraft at 2250 LBS?",
+      "options": {
+        "A": "62 KIAS",
+        "B": "65 KIAS",
+        "C": "67 KIAS",
+        "D": "73 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 19,
+      "text": "What is the short field takeoff speed of the C172 RG aircraft?",
+      "options": {
+        "A": "50 KIAS",
+        "B": "55 KIAS",
+        "C": "63 KIAS",
+        "D": "65 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 20,
+      "text": "What is the required speed for a short field approach with 30 degrees of flaps in the C172 RG aircraft?",
+      "options": {
+        "A": "52 KIAS",
+        "B": "55 KIAS",
+        "C": "61 KIAS",
+        "D": "63 KIAS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 21,
+      "text": "What is the maximum crosswind limit for takeoff and landing in the C172 RG aircraft?",
+      "options": {
+        "A": "10 KT",
+        "B": "15 KT",
+        "C": "20 KT",
+        "D": "25 KT"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 22,
+      "text": "In the C172 RG aircraft, where do we extend the landing gear and perform the before landing checklist during the traffic pattern?",
+      "options": {
+        "A": "Beginning of downwind",
+        "B": "End of downwind",
+        "C": "Base leg",
+        "D": "Final approach"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 23,
+      "text": "What is the required RPM for an enroute climb in the C172 RG aircraft?",
+      "options": {
+        "A": "2300 RPM",
+        "B": "2400 RPM",
+        "C": "2500 RPM",
+        "D": "2700 RPM"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 24,
+      "text": "During cold weather operations in the C172 RG aircraft, below what temperature is external power connection expected?",
+      "options": {
+        "A": "-18",
+        "B": "-20",
+        "C": "-22",
+        "D": "-25"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 25,
+      "text": "What is the maximum degree of turn the C172 RG aircraft can make during taxi by braking?",
+      "options": {
+        "A": "15°",
+        "B": "20°",
+        "C": "30°",
+        "D": "40°"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 26,
+      "text": "What is the required RPM for level flight in the C172 RG aircraft?",
+      "options": {
+        "A": "2200 RPM",
+        "B": "2300 RPM",
+        "C": "2400 RPM",
+        "D": "2500 RPM"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 27,
+      "text": "What is the 'green arc' manifold pressure range for the C172 RG aircraft?",
+      "options": {
+        "A": "12 to 20",
+        "B": "15 to 25",
+        "C": "13 to 20",
+        "D": "10 to 20"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 28,
+      "text": "What is the maximum required fuel pressure for the C172 RG aircraft?",
+      "options": {
+        "A": "7 PSI",
+        "B": "8 PSI",
+        "C": "9 PSI",
+        "D": "10 PSI"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 29,
+      "text": "What is the engine oil viscosity used for all temperature ranges in the C172 RG aircraft?",
+      "options": {
+        "A": "10W-40",
+        "B": "20W-50",
+        "C": "20W-60",
+        "D": "25W-60"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 30,
+      "text": "How often is the oil changed and maintenance performed on the C172 RG aircraft?",
+      "options": {
+        "A": "25 hours",
+        "B": "30 hours",
+        "C": "50 hours",
+        "D": "100 hours"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 31,
+      "text": "What is the function of the COWL FLAP in the C172 RG aircraft?",
+      "options": {
+        "A": "To reduce speed",
+        "B": "To lower oil temperature",
+        "C": "To adjust cylinder head temperature",
+        "D": "To increase engine oil pressure"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 32,
+      "text": "What is the carburetor heat used for in the C172 RG aircraft?",
+      "options": {
+        "A": "To cool the engine",
+        "B": "To cool the exhaust gas temperature",
+        "C": "To ensure more efficient fuel combustion",
+        "D": "To prevent carburetor icing"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 33,
+      "text": "What is the rate of climb of the C172 RG aircraft at sea level?",
+      "options": {
+        "A": "800 FPM",
+        "B": "900 FPM",
+        "C": "1000 FPM",
+        "D": "1100 FPM"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 34,
+      "text": "What is the tire pressure for the main wheels on the fuselage of the C172 RG aircraft?",
+      "options": {
+        "A": "30-40 PSI",
+        "B": "35-40 PSI",
+        "C": "40-50 PSI",
+        "D": "45-50 PSI"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 35,
+      "text": "What is the tire pressure for the nose wheel of the C172 RG aircraft?",
+      "options": {
+        "A": "50-58 PSI",
+        "B": "60-68 PSI",
+        "C": "65-68 PSI",
+        "D": "65-75 PSI"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 36,
+      "text": "What is the recommended air maneuver to start with in the practice area in the C172 RG aircraft?",
+      "options": {
+        "A": "Power On Stall",
+        "B": "Slow Flight",
+        "C": "Landing Stall",
+        "D": "Steep Turn"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 37,
+      "text": "At what level should the propeller be during air maneuvers in the C172 RG aircraft?",
+      "options": {
+        "A": "2000 RPM",
+        "B": "Full forward",
+        "C": "2500 RPM",
+        "D": "2600 RPM"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 38,
+      "text": "After performing which air maneuver do we retract the landing gear in the C172 RG aircraft?",
+      "options": {
+        "A": "Power On Stall",
+        "B": "Steep Turn",
+        "C": "Landing Stall",
+        "D": "Approach Stall"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 39,
+      "text": "When should we retract the landing gear after takeoff in the C172 RG aircraft?",
+      "options": {
+        "A": "When positive rate of climb is observed",
+        "B": "When the end of the runway disappears",
+        "C": "After retracting the flaps",
+        "D": "After reaching traffic pattern altitude"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 40,
+      "text": "What is the maximum oil pressure value for the C172 RG aircraft?",
+      "options": {
+        "A": "100 PSI",
+        "B": "90 PSI",
+        "C": "80 PSI",
+        "D": "70 PSI"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 41,
+      "text": "How many drain points are there on the C172 RG aircraft?",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 42,
+      "text": "What is checked during the propeller pitch control check at 1800 RPM in the C172 RG aircraft?",
+      "options": {
+        "A": "Cylinder head temperature",
+        "B": "Oil temperature",
+        "C": "Oil pressure",
+        "D": "Ammeter"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 43,
+      "text": "In what position should the propeller pitch lever be before starting the engine in the C172 RG aircraft?",
+      "options": {
+        "A": "Full aft",
+        "B": "Full forward",
+        "C": "Half forward",
+        "D": "None"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 44,
+      "text": "What is the 'VY' speed of the C172 RG aircraft?",
+      "options": {
+        "A": "67 KIAS",
+        "B": "73 KIAS",
+        "C": "80 KIAS",
+        "D": "84 KIAS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 45,
+      "text": "What is the 'VX' speed of the C172 RG aircraft?",
+      "options": {
+        "A": "67 KIAS",
+        "B": "73 KIAS",
+        "C": "77 KIAS",
+        "D": "80 KIAS"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 46,
+      "text": "What should be done when executing a go-around procedure in the C172 RG aircraft?",
+      "options": {
+        "A": "Throttle full forward, retract flaps",
+        "B": "Move propeller lever full forward",
+        "C": "Set propeller lever to 2500 RPM",
+        "D": "Retract landing gear when throttle is full forward"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 47,
+      "text": "Which of the following is correct when practicing an emergency landing in the C172 RG aircraft?",
+      "options": {
+        "A": "Extend landing gear immediately after engine failure",
+        "B": "Extend flaps immediately after engine failure",
+        "C": "Extend flaps before landing gear once landing is assured",
+        "D": "Extend landing gear before flaps once landing is assured"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 48,
+      "text": "What is the speed range to be maintained when descending from level flight in the C172 RG aircraft?",
+      "options": {
+        "A": "80-85 KIAS",
+        "B": "85-90 KIAS",
+        "C": "90-95 KIAS",
+        "D": "95-100 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 49,
+      "text": "What is the expected speed to be reached before starting a steep turn in the C172 RG aircraft?",
+      "options": {
+        "A": "95 KIAS",
+        "B": "100 KIAS",
+        "C": "105 KIAS",
+        "D": "110 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 50,
+      "text": "To what value is the throttle set when starting a power-on stall practice in the C172 RG aircraft?",
+      "options": {
+        "A": "12 inHg",
+        "B": "15 inHg",
+        "C": "17 inHg",
+        "D": "19 inHg"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 51,
+      "text": "When are the landing gears retracted during a landing stall recovery in the C172 RG aircraft?",
+      "options": {
+        "A": "After applying full throttle during stall recovery",
+        "B": "After observing a positive rate of climb during stall recovery",
+        "C": "After retracting the flaps during stall recovery",
+        "D": "After passing airfield elevation +200 Feet during stall recovery"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 52,
+      "text": "What is the expected speed to be maintained while climbing after retracting the landing gear during a landing stall recovery in the C172 RG aircraft?",
+      "options": {
+        "A": "70 KIAS",
+        "B": "75 KIAS",
+        "C": "80 KIAS",
+        "D": "85 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 53,
+      "text": "What is the expected speed to be flown with 20 degrees of flaps during slow flight in the C172 RG aircraft?",
+      "options": {
+        "A": "60 KIAS",
+        "B": "65 KIAS",
+        "C": "75 KIAS",
+        "D": "80 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 54,
+      "text": "What is the endurance of the C172 RG aircraft with a full usable fuel level?",
+      "options": {
+        "A": "5 hours",
+        "B": "5.3 hours",
+        "C": "5.6 hours",
+        "D": "5.9 hours"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 55,
+      "text": "What is the usable baggage weight in the C172 RG aircraft?",
+      "options": {
+        "A": "100 LBS",
+        "B": "150 LBS",
+        "C": "200 LBS",
+        "D": "250 LBS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 56,
+      "text": "What is the 'VNO' speed of the C172 RG aircraft?",
+      "options": {
+        "A": "129 KIAS",
+        "B": "135 KIAS",
+        "C": "145 KIAS",
+        "D": "150 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 57,
+      "text": "What is the maneuvering speed of the C172 RG aircraft at 1850 pounds?",
+      "options": {
+        "A": "100 KIAS",
+        "B": "90 KIAS",
+        "C": "85 KIAS",
+        "D": "89 KIAS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 58,
+      "text": "What is the maneuvering speed of the C172 RG aircraft at 2650 pounds?",
+      "options": {
+        "A": "125 KIAS",
+        "B": "110 KIAS",
+        "C": "106 KIAS",
+        "D": "104 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 59,
+      "text": "What is the minimum required fuel pressure for the C172 RG?",
+      "options": {
+        "A": "0.2 PSI",
+        "B": "0.5 PSI",
+        "C": "0.7 PSI",
+        "D": "0.9 PSI"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 60,
+      "text": "What is the engine power of the C172 RG aircraft?",
+      "options": {
+        "A": "160 HP",
+        "B": "170 HP",
+        "C": "180 HP",
+        "D": "210 HP"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 61,
+      "text": "What is the minimum required cylinder head temperature in the C172 RG aircraft?",
+      "options": {
+        "A": "200°F",
+        "B": "250°F",
+        "C": "300°F",
+        "D": "350°F"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 62,
+      "text": "What is the minimum engine oil temperature in the C172 RG aircraft?",
+      "options": {
+        "A": "90°F",
+        "B": "100°F",
+        "C": "120°F",
+        "D": "130°F"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 63,
+      "text": "What is the minimum oil pressure limit in the C172 RG aircraft?",
+      "options": {
+        "A": "20 PSI",
+        "B": "25 PSI",
+        "C": "30 PSI",
+        "D": "35 PSI"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 64,
+      "text": "What is the maximum oil pressure limit in the C172 RG aircraft?",
+      "options": {
+        "A": "70 PSI",
+        "B": "80 PSI",
+        "C": "90 PSI",
+        "D": "100 PSI"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 65,
+      "text": "What should be the expected flap configuration for takeoff at maximum takeoff weight (2650 pounds) in the C172 RG aircraft?",
+      "options": {
+        "A": "Flaps up",
+        "B": "10 degrees",
+        "C": "20 degrees",
+        "D": "30 degrees"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 66,
+      "text": "Within the load factor limits of the C172 RG aircraft, what is the negative G limit in the 'Flaps Up' condition?",
+      "options": {
+        "A": "-1.42g",
+        "B": "-1.48g",
+        "C": "-1.49g",
+        "D": "-1.52g"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 67,
+      "text": "What should be the flap configuration for a short field takeoff in the C172 RG aircraft?",
+      "options": {
+        "A": "Flaps up",
+        "B": "10 degrees",
+        "C": "20 degrees",
+        "D": "30 degrees"
+      },
+      "correct": "A"
+    },
+    {
+      "id": 68,
+      "text": "What is the short field takeoff speed of the C172 RG aircraft?",
+      "options": {
+        "A": "60 KIAS",
+        "B": "61 KIAS",
+        "C": "62 KIAS",
+        "D": "63 KIAS"
+      },
+      "correct": "D"
+    },
+    {
+      "id": 69,
+      "text": "What is the 'Balked Landing' speed of the C172 RG aircraft?",
+      "options": {
+        "A": "50 KIAS",
+        "B": "55 KIAS",
+        "C": "60 KIAS",
+        "D": "65 KIAS"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 70,
+      "text": "What should be the flap configuration when performing a 'Balked Landing' in the C172 RG aircraft?",
+      "options": {
+        "A": "Flaps up",
+        "B": "10 degrees",
+        "C": "20 degrees",
+        "D": "30 degrees"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 71,
+      "text": "What is the required speed for a short field landing with 'Flaps UP' configuration in the C172 RG aircraft?",
+      "options": {
+        "A": "55-60 KIAS",
+        "B": "60-65 KIAS",
+        "C": "65-70 KIAS",
+        "D": "70-75 KIAS"
+      },
+      "correct": "C"
+    },
+    {
+      "id": 72,
+      "text": "What is the engine manufacturer and brand of the C172 RG aircraft?",
+      "options": {
+        "A": "Walter Mikron",
+        "B": "Avco Lycoming",
+        "C": "Allison V-1710",
+        "D": "Bristol Taurus"
+      },
+      "correct": "B"
+    },
+    {
+      "id": 73,
+      "text": "How many static discharges are there on the C172 RG aircraft?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "11"
+      },
+      "correct": "C"
+    }
+  ]
+}

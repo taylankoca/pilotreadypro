@@ -1,0 +1,16 @@
+{
+  "exams": [
+    {
+      "id": "c172-rg",
+      "fileBase": "c172-rg-test"
+    },
+    {
+      "id": "c172-s",
+      "fileBase": "c172-s-test"
+    },
+    {
+      "id": "c172-procedures",
+      "fileBase": "c172-procedures-test"
+    }
+  ]
+}
