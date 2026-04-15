@@ -62,11 +62,14 @@ export function QuizClient({
     finishedRef.current = true;
     setSubmitError(null);
 
+    /** API cevapları `question_key` veya attempt içi `question_no` ile eşleştirir; anahtar olarak stabil `question_key` kullan. */
     const answersMap: Record<string, string> = {};
     session.questionNos.forEach((qNo, i) => {
       const sel = answersRef.current[i];
-      answersMap[String(qNo)] =
+      const letter =
         sel === null || sel === undefined ? "" : optionLabels[sel] ?? "";
+      const key = session.questionKeys[i] ?? String(qNo);
+      answersMap[key] = letter;
     });
 
     const result = await finishExamAction({

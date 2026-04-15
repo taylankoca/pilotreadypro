@@ -53,8 +53,11 @@ const messages = {
     empty: "Henüz kayıtlı sınav yok.",
     finished: "Bitiş",
     score: "Sonuç",
-    retake: "Tekrar dene",
     questionsShort: "soru",
+    resultDetail: "Özet",
+    unanswered: "Yanıtsız",
+    passed: "Geçti",
+    notPassed: "Geçmedi",
   },
   quiz: {
     timer: "Kalan süre",

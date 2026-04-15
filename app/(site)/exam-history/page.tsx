@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { History } from "lucide-react";
+import { CheckCircle2, History, XCircle } from "lucide-react";
 import { redirect } from "next/navigation";
 
 import { fetchExamHistory } from "@/app/actions/exam-history-actions";
@@ -11,7 +11,6 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
-import { getQuizSlugByApiExamId } from "@/lib/quiz/exam-registry";
 
 function formatDate(iso: string | null | undefined): string {
   if (!iso) return "—";
@@ -88,42 +87,74 @@ export default async function ExamHistoryPage() {
         </Card>
       ) : (
         <div className="flex flex-col gap-4">
-          {items.map((item) => {
-            const slug = getQuizSlugByApiExamId(item.exam_id);
-            return (
-              <Card
-                key={String(item.attempt_id)}
-                className="prp-card-elevated border-border/70 ring-0"
-              >
-                <CardHeader className="space-y-1">
-                  <CardTitle className="font-heading text-lg">
-                    {item.exam_title ?? `Sınav #${item.exam_id}`}
-                  </CardTitle>
-                  <CardDescription>
-                    {dict.history.finished}: {formatDate(item.finished_at)}
-                  </CardDescription>
-                </CardHeader>
-                <CardFooter className="flex flex-wrap items-center justify-between gap-3 border-t border-border/60 bg-muted/15 pt-4">
-                  <span className="text-sm font-semibold tabular-nums text-foreground">
-                    {dict.history.score}: {formatScore(item)}
+          {items.map((item) => (
+            <Card
+              key={String(item.attempt_id)}
+              className="prp-card-elevated border-border/70 ring-0"
+            >
+              <CardHeader className="space-y-1">
+                <CardTitle className="font-heading text-lg">
+                  {item.exam_title ?? `Sınav #${item.exam_id}`}
+                </CardTitle>
+                <CardDescription>
+                  {dict.history.finished}: {formatDate(item.finished_at)}
+                </CardDescription>
+              </CardHeader>
+              <CardFooter className="border-t border-border/60 bg-muted/15 pt-5">
+                <div className="flex w-full flex-col gap-4 sm:flex-row sm:items-stretch sm:justify-between sm:gap-6">
+                  <div className="min-w-0 flex-1 space-y-3 rounded-2xl border border-border/70 bg-background/80 p-4 shadow-sm">
+                    <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                      {dict.history.resultDetail}
+                    </p>
+                    <p className="font-heading text-3xl font-bold tabular-nums tracking-tight text-foreground">
+                      {formatScore(item)}
+                    </p>
                     {typeof item.total_questions === "number" ? (
-                      <span className="ml-1 font-normal text-muted-foreground">
-                        ({item.total_questions} {dict.history.questionsShort})
-                      </span>
+                      <p className="text-sm text-muted-foreground">
+                        {item.total_questions} {dict.history.questionsShort}
+                      </p>
                     ) : null}
-                  </span>
-                  {slug ? (
-                    <Link
-                      href={`/quiz?quiz=${slug}`}
-                      className="inline-flex h-9 items-center justify-center rounded-lg bg-primary px-4 text-sm font-semibold text-primary-foreground shadow-sm ring-1 ring-primary/15 transition hover:bg-primary/92"
-                    >
-                      {dict.history.retake}
-                    </Link>
+                    {typeof item.correct_count === "number" &&
+                    typeof item.wrong_count === "number" ? (
+                      <p className="text-sm text-foreground">
+                        <span className="font-medium text-emerald-700 dark:text-emerald-400">
+                          {dict.quiz.correct}: {item.correct_count}
+                        </span>
+                        <span className="mx-2 text-muted-foreground">·</span>
+                        <span className="font-medium text-red-700 dark:text-red-400">
+                          {dict.quiz.incorrect}: {item.wrong_count}
+                        </span>
+                        {typeof item.unanswered_count === "number" &&
+                        item.unanswered_count > 0 ? (
+                          <>
+                            <span className="mx-2 text-muted-foreground">·</span>
+                            <span className="text-muted-foreground">
+                              {dict.history.unanswered}: {item.unanswered_count}
+                            </span>
+                          </>
+                        ) : null}
+                      </p>
+                    ) : null}
+                  </div>
+                  {item.passed === true ? (
+                    <div className="flex shrink-0 items-center justify-center sm:justify-end">
+                      <span className="inline-flex items-center gap-2 rounded-2xl border border-emerald-500/35 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-900 shadow-sm dark:border-emerald-500/30 dark:bg-emerald-950/50 dark:text-emerald-100">
+                        <CheckCircle2 className="size-5 shrink-0" aria-hidden />
+                        {dict.history.passed}
+                      </span>
+                    </div>
+                  ) : item.passed === false ? (
+                    <div className="flex shrink-0 items-center justify-center sm:justify-end">
+                      <span className="inline-flex items-center gap-2 rounded-2xl border border-amber-500/35 bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-950 shadow-sm dark:border-amber-500/30 dark:bg-amber-950/45 dark:text-amber-100">
+                        <XCircle className="size-5 shrink-0" aria-hidden />
+                        {dict.history.notPassed}
+                      </span>
+                    </div>
                   ) : null}
-                </CardFooter>
-              </Card>
-            );
-          })}
+                </div>
+              </CardFooter>
+            </Card>
+          ))}
         </div>
       )}
     </div>
