@@ -63,6 +63,11 @@ export type ExamHistoryListResponse = {
   total: number;
 };
 
+/** GET /me/exam-history/{attempt_id} — finish ile kayıtlı soru listesi (varsa). */
+export type ExamAttemptDetailResponse = ExamHistoryItem & {
+  questions?: ExamQuestionResult[] | null;
+};
+
 export type ExamFinishResponse = {
   attempt_id: number;
   exam_id: number;

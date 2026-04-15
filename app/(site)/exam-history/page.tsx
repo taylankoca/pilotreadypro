@@ -152,6 +152,14 @@ export default async function ExamHistoryPage() {
                     </div>
                   ) : null}
                 </div>
+                <div className="mt-4 flex w-full justify-end border-t border-border/50 pt-4">
+                  <Link
+                    href={`/exam-history/${item.attempt_id}`}
+                    className="inline-flex h-10 items-center justify-center rounded-xl bg-primary px-5 text-sm font-semibold text-primary-foreground shadow-sm ring-1 ring-primary/15 transition hover:bg-primary/92"
+                  >
+                    {dict.history.detailCta}
+                  </Link>
+                </div>
               </CardFooter>
             </Card>
           ))}

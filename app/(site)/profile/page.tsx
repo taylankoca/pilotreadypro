@@ -3,7 +3,6 @@ import { User } from "lucide-react";
 import { redirect } from "next/navigation";
 
 import { fetchProfile, updateProfileAction } from "@/app/actions/profile-actions";
-import { ApiFeaturesCard } from "@/components/account/api-features-card";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -49,7 +48,7 @@ export default async function ProfilePage({
         <p className="max-w-2xl text-muted-foreground">{dict.profile.subtitle}</p>
       </header>
 
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,28rem)_1fr] lg:items-start">
+      <div className="mx-auto max-w-lg">
         <Card className="prp-card-elevated border-border/70 ring-0">
           <div className="h-1.5 w-full bg-[linear-gradient(90deg,var(--primary)_0%,oklch(0.72_0.14_252)_100%)]" />
           <CardHeader className="space-y-1">
@@ -137,8 +136,6 @@ export default async function ProfilePage({
             </CardContent>
           </form>
         </Card>
-
-        <ApiFeaturesCard dict={dict} />
       </div>
     </div>
   );

@@ -58,6 +58,11 @@ const messages = {
     unanswered: "Yanıtsız",
     passed: "Geçti",
     notPassed: "Geçmedi",
+    detailCta: "Detayları gör",
+    detailTitle: "Deneme detayı",
+    backToList: "Geçmişe dön",
+    noStoredQuestions:
+      "Bu deneme için soru bazlı kayıt sunucuda yok veya henüz yüklenemedi.",
   },
   quiz: {
     timer: "Kalan süre",
@@ -124,68 +129,6 @@ const messages = {
     errorShort: "Yeni şifre en az 8 karakter olmalıdır.",
     errorMissing: "Tüm alanları doldurun.",
     backProfile: "Profile dön",
-  },
-  account: {
-    apiTitle: "Backend API uçları",
-    apiDescription:
-      "Bu uygulamanın bağlandığı REST servislerin özeti (OpenAPI ile uyumlu).",
-    apiColMethod: "Metot",
-    apiColPath: "Yol",
-    apiColDesc: "İşlev",
-    apiBaseNote:
-      "Base URL: ortam değişkeni NEXT_PUBLIC_API_BASE_URL veya https://api.pilotready.pro/api/v1",
-    endpoints: [
-      {
-        method: "POST",
-        path: "/auth/login",
-        desc: "E-posta ve şifre ile giriş; access token döner.",
-      },
-      {
-        method: "POST",
-        path: "/auth/logout",
-        desc: "Oturumu kapatır.",
-      },
-      {
-        method: "POST",
-        path: "/auth/forgot-password",
-        desc: "Şifre sıfırlama e-postası talebi.",
-      },
-      {
-        method: "POST",
-        path: "/auth/reset-password",
-        desc: "E-postadaki token ile yeni şifre belirleme.",
-      },
-      {
-        method: "PUT",
-        path: "/auth/password",
-        desc: "Oturum açıkken mevcut şifre ile yeni şifre (bu sayfa).",
-      },
-      {
-        method: "GET",
-        path: "/me",
-        desc: "Profil okuma (bu sayfa üst bilgi).",
-      },
-      {
-        method: "PATCH",
-        path: "/me",
-        desc: "Telefon ve ad soyad güncelleme (e-posta yok).",
-      },
-      {
-        method: "POST",
-        path: "/exams/{exam_id}/start",
-        desc: "Sınav oturumu başlatma; attempt ve soru seti.",
-      },
-      {
-        method: "POST",
-        path: "/exams/{exam_id}/finish",
-        desc: "Sınavı bitirme; cevaplar ve sonuç.",
-      },
-      {
-        method: "GET",
-        path: "/me/exam-history",
-        desc: "Tamamlanan sınav denemeleri listesi.",
-      },
-    ],
   },
 };
 

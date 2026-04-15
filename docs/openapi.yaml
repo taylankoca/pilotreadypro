@@ -12,6 +12,7 @@ info:
     - **Sınav Başlat:** `POST /exams/{exam_id}/start` — sınav havuzundan rastgele soru seçimi, `attempt` açılışı, attempt içi sıra (`question_no`) ve havuz sıra referansı (`source_question_no`) sabitleme.
     - **Sınav Bitir:** `POST /exams/{exam_id}/finish` — seçilen `attempt` üzerinden değerlendirme, özet + soru bazlı sonuçların `questions` alanına kalıcı kayıt.
     - **Geçmiş:** `GET /me/exam-history` — `attempts` (+ sınav başlığı için `exams` join).
+    - **Deneme detayı:** `GET /me/exam-history/{attempt_id}` — tekil attempt; `finish` ile kaydedilen soru bazlı `questions` (attempt kaydındaki JSON).
 
     Kimlik doğrulama: `Authorization: Bearer <access_token>`.
   version: 1.0.0
@@ -247,6 +248,41 @@ paths:
                 $ref: '#/components/schemas/ExamHistoryListResponse'
         '401':
           $ref: '#/components/responses/Error401'
+
+  /me/exam-history/{attempt_id}:
+    get:
+      tags: [Exams]
+      summary: Sınav denemesi detayı
+      description: |
+        `livstag_pilotreadyapi_attempts` içindeki tekil kayıt. `POST .../finish` sonrası
+        soru bazlı sonuçlar `attempts.questions` (JSON) alanına yazıldıysa `questions` dizisi dolu döner.
+        Yalnızca oturumdaki kullanıcıya ait `user_id` ile eşleşen denemeler okunabilir.
+      operationId: getExamAttemptDetail
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: attempt_id
+          in: path
+          required: true
+          description: `livstag_pilotreadyapi_attempts.id`
+          schema:
+            type: integer
+            minimum: 1
+      responses:
+        '200':
+          description: Deneme özeti ve soru bazlı sonuçlar
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExamAttemptDetailResponse'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '404':
+          description: Kayıt yok veya bu kullanıcıya ait değil
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorBody'
 
   /exams/{exam_id}/start:
     post:
@@ -571,6 +607,19 @@ components:
             $ref: '#/components/schemas/ExamHistoryItem'
         total:
           type: integer
+
+    ExamAttemptDetailResponse:
+      allOf:
+        - $ref: '#/components/schemas/ExamHistoryItem'
+        - type: object
+          description: |
+            Liste öğesi ile aynı özet alanlar; `questions` `ExamFinishResponse.questions`
+            ile aynı şema (attempt üzerinde kalıcı saklandıysa).
+          properties:
+            questions:
+              type: array
+              items:
+                $ref: '#/components/schemas/ExamQuestionResult'
 
     ErrorBody:
       type: object

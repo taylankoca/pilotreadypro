@@ -74,10 +74,11 @@ Her sınav bitişi bir satır; **geçmiş** bu tablodan okunur. Soru bazlı ayr�
 | `PATCH /me` | `email` güncellenmez; `phone`, `fullname` |
 | `POST /exams/{exam_id}/finish` | `livstag_pilotreadyapi_attempts` insert/update; sayılar ve `score` |
 | `GET /me/exam-history` | `attempts` + join `exams` (`title` vb.) |
+| `GET /me/exam-history/{attempt_id}` | Aynı `attempts` satırı + soru bazlı sonuçlar (`questions` JSON, backend’de tanımlıysa) |
 
 Şifre sıfırlama token tablosu bu migration’larda **yok**; October CMS eklentisi veya ek migration ile yönetilir.
 
-`POST .../finish` yanıtındaki soru bazlı liste (`questions[]`) istemciye hesaplanarak döner; **kalıcı saklama bu şemada tanımlı değildir**.
+`POST .../finish` ile hesaplanan soru bazlı liste (`questions[]`), üretim API’sinde attempt kaydına JSON olarak yazılıyorsa `GET /me/exam-history/{attempt_id}` ile tekrar okunur. Bu migration setinde `questions` sütunu yoksa backend ek alan veya JSON alanı ile genişletir; sözleşme için `openapi.yaml` esas alınır.
 
 ---
 
