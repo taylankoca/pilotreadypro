@@ -85,7 +85,8 @@ export default async function ExamAttemptDetailPage({
   }
   const detail = fetched.data;
 
-  const raw: RawExam | null = await fetchExamPool(detail.exam_id);
+  const pool = await fetchExamPool(detail.exam_id);
+  const raw: RawExam | null = pool.ok ? pool.raw : null;
 
   const rows = buildAttemptReviewRows(detail, raw);
   const percent = percentFromDetail(detail);
