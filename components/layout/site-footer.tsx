@@ -1,16 +1,9 @@
 import Link from "next/link";
 import { Plane } from "lucide-react";
 
-import type { Locale } from "@/lib/i18n/config";
-import type { MessageDictionary } from "@/messages/en";
+import type { MessageDictionary } from "@/messages/tr";
 
-export function SiteFooter({
-  locale,
-  dict,
-}: {
-  locale: Locale;
-  dict: MessageDictionary;
-}) {
+export function SiteFooter({ dict }: { dict: MessageDictionary }) {
   return (
     <footer className="border-t border-border/80 bg-[linear-gradient(180deg,oklch(0.97_0.012_250)_0%,oklch(0.955_0.014_250)_100%)]">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-6">
@@ -35,7 +28,7 @@ export function SiteFooter({
             </p>
           </div>
         </div>
-        <p className="text-xs tabular-nums text-muted-foreground" lang={locale}>
+        <p className="text-xs tabular-nums text-muted-foreground" lang="tr">
           © {new Date().getFullYear()} · {dict.footer.credit}
         </p>
       </div>

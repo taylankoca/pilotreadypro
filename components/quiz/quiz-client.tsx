@@ -4,6 +4,7 @@ import { Check, Clock, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import { finishExamAction } from "@/app/actions/exam-actions";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -12,12 +13,11 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import type { Locale } from "@/lib/i18n/config";
 import type {
   QuizResultsPayload,
   QuizSessionPayload,
 } from "@/lib/quiz/types";
-import type { MessageDictionary } from "@/messages/en";
+import type { MessageDictionary } from "@/messages/tr";
 import { cn } from "@/lib/utils";
 
 const STORAGE_KEY = "prp-quiz-results";
@@ -32,11 +32,9 @@ function formatTime(seconds: number) {
 }
 
 export function QuizClient({
-  locale,
   dict,
   session,
 }: {
-  locale: Locale;
   dict: MessageDictionary;
   session: QuizSessionPayload;
 }) {
@@ -47,6 +45,7 @@ export function QuizClient({
   const [correct, setCorrect] = useState(0);
   const [wrong, setWrong] = useState(0);
   const [remaining, setRemaining] = useState(QUIZ_SECONDS);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const answersRef = useRef<(number | null)[]>(
     session.questions.map(() => null),
   );
@@ -58,9 +57,29 @@ export function QuizClient({
     ((index + (answered ? 1 : 0)) / total) * 100,
   );
 
-  const finishQuiz = useCallback(() => {
+  const finishQuiz = useCallback(async () => {
     if (finishedRef.current) return;
     finishedRef.current = true;
+    setSubmitError(null);
+
+    const answersMap: Record<string, string> = {};
+    session.questionNos.forEach((qNo, i) => {
+      const sel = answersRef.current[i];
+      answersMap[String(qNo)] =
+        sel === null || sel === undefined ? "" : optionLabels[sel] ?? "";
+    });
+
+    const result = await finishExamAction({
+      apiExamId: session.apiExamId,
+      attemptId: session.attemptId,
+      answers: answersMap,
+    });
+
+    if (!result.ok) {
+      finishedRef.current = false;
+      setSubmitError(result.error);
+      return;
+    }
 
     const payload: QuizResultsPayload = {
       quizId: session.quizId,
@@ -71,6 +90,7 @@ export function QuizClient({
         selectedIndex: answersRef.current[i] ?? null,
       })),
       elapsedSeconds: QUIZ_SECONDS - remaining,
+      serverResult: result.data,
     };
 
     try {
@@ -78,8 +98,8 @@ export function QuizClient({
     } catch {
       // ignore
     }
-    router.push(`/${locale}/results`);
-  }, [locale, remaining, router, session]);
+    router.push("/results");
+  }, [remaining, router, session]);
 
   useEffect(() => {
     if (remaining <= 0) return;
@@ -91,7 +111,7 @@ export function QuizClient({
 
   useEffect(() => {
     if (remaining === 0) {
-      finishQuiz();
+      void finishQuiz();
     }
   }, [remaining, finishQuiz]);
 
@@ -109,7 +129,7 @@ export function QuizClient({
 
   const goNext = () => {
     if (index >= total - 1) {
-      finishQuiz();
+      void finishQuiz();
       return;
     }
     setIndex((i) => i + 1);
@@ -124,6 +144,11 @@ export function QuizClient({
       <p className="mb-4 text-center text-sm font-medium text-muted-foreground sm:text-left">
         {session.displayTitle}
       </p>
+      {submitError ? (
+        <p className="mb-4 rounded-lg border border-destructive/30 bg-destructive/10 px-3 py-2 text-sm text-destructive" role="alert">
+          {submitError}
+        </p>
+      ) : null}
       <div className="sticky top-16 z-30 -mx-4 mb-6 border-b border-border/80 bg-background/90 px-4 py-3 sm:-mx-6 sm:px-6">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div

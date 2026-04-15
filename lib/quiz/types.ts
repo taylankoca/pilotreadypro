@@ -1,3 +1,5 @@
+import type { ExamFinishResponse } from "@/lib/api/types";
+
 export type QuizQuestionSource = {
   id: string;
   question: string;
@@ -19,7 +21,14 @@ export type QuizQuestionSession = {
 };
 
 export type QuizSessionPayload = {
+  /** Manifest slug (örn. c172-rg) */
   quizId: string;
+  /** `POST /exams/{exam_id}/start` ile gelen sınav kimliği */
+  apiExamId: number;
+  attemptId: number;
+  /** Soru indeksi ile aynı uzunlukta attempt içi question_no */
+  questionNos: number[];
+  questionKeys: string[];
   displayTitle: string;
   questions: QuizQuestionSession[];
 };
@@ -35,4 +44,6 @@ export type QuizResultsPayload = {
   questions: QuizQuestionSession[];
   answers: QuizAnswer[];
   elapsedSeconds: number;
+  /** API `finish` yanıtı (varsa sonuç ekranı buna göre) */
+  serverResult?: ExamFinishResponse | null;
 };

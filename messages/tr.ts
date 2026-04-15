@@ -1,6 +1,4 @@
-import type { MessageDictionary } from "./en";
-
-const messages: MessageDictionary = {
+const messages = {
   meta: {
     title: "Pilot Ready Pro",
     description: "Pilot eğitimi değerlendirme platformu",
@@ -22,8 +20,11 @@ const messages: MessageDictionary = {
     featureReview: "Ayrıntılı inceleme",
   },
   auth: {
+    loginErrorInvalid: "E-posta veya şifre hatalı.",
+    loginErrorSession: "Oturum süresi doldu. Lütfen tekrar giriş yapın.",
+    loginErrorMissing: "E-posta ve şifre gerekli.",
     loginTitle: "Giriş yap",
-    loginSubtitle: "Tanıtım için simüle edilmiş giriş.",
+    loginSubtitle: "Pilot Ready Pro hesabınızla giriş yapın.",
     email: "E-posta",
     password: "Şifre",
     submit: "Devam",
@@ -84,4 +85,5 @@ const messages: MessageDictionary = {
   },
 };
 
+export type MessageDictionary = typeof messages;
 export default messages;

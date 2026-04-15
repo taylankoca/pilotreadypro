@@ -12,9 +12,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import type { Locale } from "@/lib/i18n/config";
 import type { QuizResultsPayload } from "@/lib/quiz/types";
-import type { MessageDictionary } from "@/messages/en";
+import type { MessageDictionary } from "@/messages/tr";
 import { cn } from "@/lib/utils";
 
 const STORAGE_KEY = "prp-quiz-results";
@@ -29,13 +28,7 @@ function feedbackForPercent(
   return dict.results.feedbackNeedsWork;
 }
 
-export function ResultsClient({
-  locale,
-  dict,
-}: {
-  locale: Locale;
-  dict: MessageDictionary;
-}) {
+export function ResultsClient({ dict }: { dict: MessageDictionary }) {
   const router = useRouter();
   const [data, setData] = useState<QuizResultsPayload | null | undefined>(
     undefined,
@@ -81,7 +74,7 @@ export function ResultsClient({
           <button
             type="button"
             className={cn(buttonVariants({ size: "default" }), "mt-6 rounded-xl")}
-            onClick={() => router.push(`/${locale}/dashboard`)}
+            onClick={() => router.push("/dashboard")}
           >
             {dict.nav.dashboard}
           </button>
@@ -90,12 +83,35 @@ export function ResultsClient({
     );
   }
 
-  const total = data.questions.length;
-  const correctCount = data.questions.filter((q, i) => {
-    const sel = data.answers[i]?.selectedIndex;
-    return sel === q.correctIndex;
-  }).length;
-  const percent = Math.round((correctCount / total) * 100);
+  const srv = data.serverResult;
+  const totalQ = srv?.total_questions ?? data.questions.length;
+
+  let correctCount: number;
+  let percent: number;
+
+  if (srv) {
+    correctCount = srv.correct_count;
+    if (
+      typeof srv.score === "number" &&
+      srv.score >= 0 &&
+      srv.score <= 100
+    ) {
+      percent = Math.round(srv.score);
+    } else {
+      percent =
+        totalQ > 0 ? Math.round((srv.correct_count / totalQ) * 100) : 0;
+    }
+  } else {
+    correctCount = data.questions.filter((q, i) => {
+      const sel = data.answers[i]?.selectedIndex;
+      return sel === q.correctIndex;
+    }).length;
+    percent =
+      data.questions.length > 0
+        ? Math.round((correctCount / data.questions.length) * 100)
+        : 0;
+  }
+
   const feedback = feedbackForPercent(dict, percent);
   const strong = percent >= 75;
 
@@ -131,7 +147,7 @@ export function ResultsClient({
             <p className="text-base text-muted-foreground">{feedback}</p>
             <div className="flex flex-wrap justify-center gap-3 sm:justify-start">
               <span className="inline-flex items-center gap-2 rounded-full border border-border/80 bg-muted/40 px-4 py-2 text-sm font-semibold tabular-nums text-foreground">
-                {dict.results.scoreLabel}: {correctCount}/{total}
+                {dict.results.scoreLabel}: {correctCount}/{totalQ}
               </span>
             </div>
           </div>
@@ -145,12 +161,19 @@ export function ResultsClient({
         <CardContent className="space-y-4 pt-6">
           {data.questions.map((q, i) => {
             const sel = data.answers[i]?.selectedIndex;
+            const srvRow = srv?.questions?.[i];
             const userText =
-              sel === null || sel === undefined
-                ? dict.results.unanswered
-                : q.options[sel] ?? "";
-            const correctText = q.options[q.correctIndex] ?? "";
-            const ok = sel === q.correctIndex;
+              srvRow?.user_answer !== undefined && srvRow.user_answer !== null
+                ? String(srvRow.user_answer)
+                : sel === null || sel === undefined
+                  ? dict.results.unanswered
+                  : q.options[sel] ?? "";
+            const correctText =
+              srvRow?.correct_answer !== undefined &&
+              srvRow.correct_answer !== null
+                ? String(srvRow.correct_answer)
+                : q.options[q.correctIndex] ?? "";
+            const ok = srvRow ? srvRow.is_correct : sel === q.correctIndex;
             return (
               <div
                 key={q.id}
@@ -208,7 +231,7 @@ export function ResultsClient({
 
       <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <Link
-          href={`/${locale}`}
+          href="/"
           className={cn(
             buttonVariants({ variant: "outline", size: "lg" }),
             "h-11 rounded-xl px-8 font-semibold",
@@ -217,7 +240,7 @@ export function ResultsClient({
           {dict.results.backHome}
         </Link>
         <Link
-          href={`/${locale}/quiz?quiz=${data.quizId}`}
+          href={`/quiz?quiz=${data.quizId}`}
           className={cn(
             buttonVariants({ size: "lg" }),
             "h-11 rounded-xl px-8 font-semibold shadow-sm",

@@ -1,0 +1,595 @@
+openapi: 3.0.3
+info:
+  title: Pilot Ready Pro — Backend API
+  description: |
+    **Base path:** `/api/v1`
+
+    Veri modeli `docs/` altındaki October migration’ları ile sınırlıdır:
+    `livstag_pilotreadyapi_users`, `livstag_pilotreadyapi_exams`, `livstag_pilotreadyapi_attempts`.
+
+    - **Kimlik:** e-posta + şifre ile giriş (users tablosunda `username` yok); çıkış; şifre unuttum / sıfırlama / ayarlardan şifre — token saklama tablosu bu migration setinde yok, October tarafında ele alınır.
+    - **Profil:** `GET/PATCH /me` — **e-posta güncellenmez**; `phone`, `full_name` (DB: `fullname`).
+    - **Sınav Başlat:** `POST /exams/{exam_id}/start` — sınav havuzundan rastgele soru seçimi, `attempt` açılışı, attempt içi sıra (`question_no`) ve havuz sıra referansı (`source_question_no`) sabitleme.
+    - **Sınav Bitir:** `POST /exams/{exam_id}/finish` — seçilen `attempt` üzerinden değerlendirme, özet + soru bazlı sonuçların `questions` alanına kalıcı kayıt.
+    - **Geçmiş:** `GET /me/exam-history` — `attempts` (+ sınav başlığı için `exams` join).
+
+    Kimlik doğrulama: `Authorization: Bearer <access_token>`.
+  version: 1.0.0
+
+servers:
+  - url: https://api.pilotready.pro/api/v1
+    description: Production
+  - url: http://localhost:8080/api/v1
+    description: Local
+
+tags:
+  - name: Auth
+    description: Giriş, çıkış, şifre akışları
+  - name: Profile
+    description: Profil okuma/güncelleme
+  - name: Exams
+    description: Sınav bitirme ve geçmiş
+
+paths:
+  /auth/login:
+    post:
+      tags: [Auth]
+      summary: Giriş
+      description: E-posta ve şifre ile oturum (`livstag_pilotreadyapi_users`).
+      operationId: login
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LoginRequest'
+      responses:
+        '200':
+          description: Oturum oluşturuldu
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        '401':
+          $ref: '#/components/responses/Error401'
+
+  /auth/logout:
+    post:
+      tags: [Auth]
+      summary: Çıkış
+      operationId: logout
+      security:
+        - bearerAuth: []
+      responses:
+        '204':
+          description: Çıkış tamamlandı
+        '401':
+          $ref: '#/components/responses/Error401'
+
+  /auth/forgot-password:
+    post:
+      tags: [Auth]
+      summary: Şifre unuttum
+      description: |
+        E-posta gönderimi / token üretimi bu migration tablolarında tanımlı değildir (October CMS veya ek migration).
+      operationId: forgotPassword
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ForgotPasswordRequest'
+      responses:
+        '202':
+          description: İstek kabul edildi
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ForgotPasswordResponse'
+
+  /auth/reset-password:
+    post:
+      tags: [Auth]
+      summary: Yeni şifre (e-postadaki link)
+      operationId: resetPasswordWithToken
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ResetPasswordRequest'
+      responses:
+        '204':
+          description: Şifre güncellendi (`users.password`)
+        '400':
+          description: Geçersiz veya süresi dolmuş token
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorBody'
+
+  /auth/password:
+    put:
+      tags: [Auth]
+      summary: Yeni şifre (ayarlar)
+      operationId: changePasswordInSettings
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChangePasswordRequest'
+      responses:
+        '204':
+          description: Şifre güncellendi
+        '401':
+          $ref: '#/components/responses/Error401'
+        '422':
+          description: Mevcut şifre hatalı
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorBody'
+
+  /me:
+    get:
+      tags: [Profile]
+      summary: Profil
+      operationId: getProfile
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Profil
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Profile'
+        '401':
+          $ref: '#/components/responses/Error401'
+
+    patch:
+      tags: [Profile]
+      summary: Profil güncelleme
+      description: |
+        **Güncellenebilir:** `phone`, `full_name` (→ DB `fullname`).  
+        **Güncellenemez:** `email`.
+      operationId: updateProfile
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProfileUpdate'
+      responses:
+        '200':
+          description: Güncellenmiş profil
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Profile'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '422':
+          $ref: '#/components/responses/Error422'
+
+  /exams/{exam_id}/finish:
+    post:
+      tags: [Exams]
+      summary: Sınavı bitir
+      description: |
+        `livstag_pilotreadyapi_attempts` için ilgili `attempt_id` kaydı güncellenir:
+        sayılar, `score`, `passed`, `finished_at`, `questions`.
+        Değerlendirme, start aşamasında seçilip `attempts.questions` içine alınan sabit soru seti üzerinden yapılır.
+      operationId: finishExam
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: '#/components/parameters/ExamIdPath'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ExamFinishRequest'
+      responses:
+        '200':
+          description: Sonuç özeti
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExamFinishResponse'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '422':
+          description: Payload hatası (`attempt_id` eksik, `answers` object değil vb.)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorBody'
+        '404':
+          description: Sınav bulunamadı veya attempt bulunamadı
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorBody'
+
+  /me/exam-history:
+    get:
+      tags: [Exams]
+      summary: Sınav geçmişi
+      description: `livstag_pilotreadyapi_attempts` (+ `exams.title`).
+      operationId: listExamHistory
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 20
+            maximum: 100
+        - name: offset
+          in: query
+          schema:
+            type: integer
+            default: 0
+      responses:
+        '200':
+          description: Geçmiş listesi
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExamHistoryListResponse'
+        '401':
+          $ref: '#/components/responses/Error401'
+
+  /exams/{exam_id}/start:
+    post:
+      tags: [Exams]
+      summary: Sınavı başlat
+      description: |
+        `livstag_pilotreadyapi_exams.data` içinden rastgele soru seti seçilir (varsayılan 20).
+        Yeni bir `livstag_pilotreadyapi_attempts` kaydı oluşturulur ve seçilen sorular
+        `question_no` (attempt içi sıra) ve `source_question_no` (exam havuzundaki sıra) ile
+        `attempts.questions` alanına JSON olarak kaydedilir.
+      operationId: startExam
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: '#/components/parameters/ExamIdPath'
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ExamStartRequest'
+      responses:
+        '200':
+          description: Başlatılan sınav oturumu
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExamStartResponse'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '404':
+          description: Sınav bulunamadı
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorBody'
+        '422':
+          description: Sınavda soru yok veya payload hatalı
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorBody'
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  parameters:
+    ExamIdPath:
+      name: exam_id
+      in: path
+      required: true
+      description: `livstag_pilotreadyapi_exams.id` (unsigned integer)
+      schema:
+        type: integer
+        minimum: 1
+        example: 1
+
+  schemas:
+    LoginRequest:
+      type: object
+      required: [email, password]
+      properties:
+        email:
+          type: string
+          format: email
+        password:
+          type: string
+          format: password
+
+    ForgotPasswordRequest:
+      type: object
+      required: [email]
+      properties:
+        email:
+          type: string
+          format: email
+
+    ForgotPasswordResponse:
+      type: object
+      properties:
+        message:
+          type: string
+          example: E-posta adresinize sıfırlama bağlantısı gönderildi.
+
+    ResetPasswordRequest:
+      type: object
+      required: [token, new_password]
+      properties:
+        token:
+          type: string
+        new_password:
+          type: string
+          format: password
+          minLength: 8
+
+    ChangePasswordRequest:
+      type: object
+      required: [current_password, new_password]
+      properties:
+        current_password:
+          type: string
+          format: password
+        new_password:
+          type: string
+          format: password
+          minLength: 8
+
+    AuthResponse:
+      type: object
+      properties:
+        access_token:
+          type: string
+        refresh_token:
+          type: string
+          nullable: true
+        token_type:
+          type: string
+          example: Bearer
+        expires_in:
+          type: integer
+        user:
+          $ref: '#/components/schemas/Profile'
+
+    Profile:
+      type: object
+      description: DB `livstag_pilotreadyapi_users` ile uyumlu (JSON alan adları)
+      properties:
+        id:
+          type: integer
+          description: users.id
+        email:
+          type: string
+          format: email
+          description: Salt okunur; PATCH ile değiştirilemez
+        full_name:
+          type: string
+          nullable: true
+          description: DB sütunu `fullname`
+        phone:
+          type: string
+          nullable: true
+
+    ProfileUpdate:
+      type: object
+      description: email yok; DB `phone`, `fullname` güncellenir
+      properties:
+        phone:
+          type: string
+          nullable: true
+        full_name:
+          type: string
+          nullable: true
+
+    ExamFinishRequest:
+      type: object
+      required: [attempt_id, answers]
+      properties:
+        attempt_id:
+          type: integer
+          minimum: 1
+          description: Start endpointinden dönen `attempt_id`
+        answers:
+          type: object
+          additionalProperties: true
+          description: Tercihen `question_no` (string/int) veya `question_key` → kullanıcı cevabı
+        started_at:
+          type: string
+          format: date-time
+          description: Opsiyonel geriye uyumluluk alanı; `started_at` start aşamasında set edilir
+
+    ExamStartRequest:
+      type: object
+      properties:
+        question_count:
+          type: integer
+          minimum: 1
+          maximum: 100
+          default: 20
+          description: Rastgele seçilecek soru adedi
+
+    ExamStartResponse:
+      type: object
+      required: [attempt_id, exam_id, started_at, total_questions, questions]
+      properties:
+        attempt_id:
+          type: integer
+        exam_id:
+          type: integer
+        started_at:
+          type: string
+          format: date-time
+        total_questions:
+          type: integer
+        questions:
+          type: array
+          items:
+            $ref: '#/components/schemas/ExamStartQuestion'
+
+    ExamStartQuestion:
+      type: object
+      properties:
+        question_no:
+          type: integer
+          description: Bu attempt içindeki sıra numarası
+        source_question_no:
+          type: integer
+          description: Soru havuzundaki (exam.data) orijinal sıra numarası
+        question_key:
+          type: string
+          description: Soru için stabil anahtar (varsa exam data key/id, yoksa üretilir)
+
+    ExamFinishResponse:
+      type: object
+      required:
+        - attempt_id
+        - exam_id
+        - correct_count
+        - wrong_count
+        - total_questions
+      properties:
+        attempt_id:
+          type: integer
+          description: `livstag_pilotreadyapi_attempts.id`
+        exam_id:
+          type: integer
+          description: `livstag_pilotreadyapi_exams.id`
+        correct_count:
+          type: integer
+        wrong_count:
+          type: integer
+        unanswered_count:
+          type: integer
+          nullable: true
+        total_questions:
+          type: integer
+        score:
+          type: integer
+          nullable: true
+          description: DB `attempts.score` (örn. yüzde veya puan)
+        passed:
+          type: boolean
+          nullable: true
+        started_at:
+          type: string
+          format: date-time
+          nullable: true
+        finished_at:
+          type: string
+          format: date-time
+          nullable: true
+        questions:
+          type: array
+          description: Yanıtla birlikte döner ve `attempts.questions` alanına JSON olarak kalıcı kaydedilir
+          items:
+            $ref: '#/components/schemas/ExamQuestionResult'
+
+    ExamQuestionResult:
+      type: object
+      properties:
+        question_no:
+          type: integer
+          description: Bu attempt içindeki sıra numarası
+        source_question_no:
+          type: integer
+          description: Soru havuzundaki (exam.data) orijinal sıra numarası
+        question_key:
+          type: string
+        is_correct:
+          type: boolean
+        correct_answer:
+          nullable: true
+        user_answer:
+          nullable: true
+
+    ExamHistoryItem:
+      type: object
+      properties:
+        attempt_id:
+          type: integer
+        exam_id:
+          type: integer
+        exam_title:
+          type: string
+          nullable: true
+        finished_at:
+          type: string
+          format: date-time
+          nullable: true
+        started_at:
+          type: string
+          format: date-time
+          nullable: true
+        correct_count:
+          type: integer
+          nullable: true
+        wrong_count:
+          type: integer
+          nullable: true
+        unanswered_count:
+          type: integer
+          nullable: true
+        total_questions:
+          type: integer
+          nullable: true
+        score:
+          type: integer
+          nullable: true
+        passed:
+          type: boolean
+          nullable: true
+
+    ExamHistoryListResponse:
+      type: object
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/ExamHistoryItem'
+        total:
+          type: integer
+
+    ErrorBody:
+      type: object
+      properties:
+        error:
+          type: string
+        code:
+          type: string
+
+  responses:
+    Error401:
+      description: Yetkisiz
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorBody'
+    Error422:
+      description: Doğrulama hatası
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorBody'

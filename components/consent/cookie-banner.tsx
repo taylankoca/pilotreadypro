@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Cookie } from "lucide-react";
 
-import type { MessageDictionary } from "@/messages/en";
+import type { MessageDictionary } from "@/messages/tr";
 import { Button } from "@/components/ui/button";
 
 const STORAGE_KEY = "prp-consent";
