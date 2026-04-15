@@ -12,6 +12,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { displayChoiceValue, mcqLettersEqual } from "@/lib/quiz/choice-normalize";
 import type { QuizResultsPayload } from "@/lib/quiz/types";
 import type { MessageDictionary } from "@/messages/tr";
 import { cn } from "@/lib/utils";
@@ -164,16 +165,18 @@ export function ResultsClient({ dict }: { dict: MessageDictionary }) {
             const srvRow = srv?.questions?.[i];
             const userText =
               srvRow?.user_answer !== undefined && srvRow.user_answer !== null
-                ? String(srvRow.user_answer)
+                ? displayChoiceValue(srvRow.user_answer)
                 : sel === null || sel === undefined
                   ? dict.results.unanswered
                   : q.options[sel] ?? "";
             const correctText =
               srvRow?.correct_answer !== undefined &&
               srvRow.correct_answer !== null
-                ? String(srvRow.correct_answer)
+                ? displayChoiceValue(srvRow.correct_answer)
                 : q.options[q.correctIndex] ?? "";
-            const ok = srvRow ? srvRow.is_correct : sel === q.correctIndex;
+            const ok = srvRow
+              ? mcqLettersEqual(srvRow.user_answer, srvRow.correct_answer)
+              : sel === q.correctIndex;
             return (
               <div
                 key={q.id}
