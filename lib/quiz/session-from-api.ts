@@ -1,5 +1,6 @@
 import type { ExamStartResponse } from "@/lib/api/types";
 import type { RawExam, RawExamQuestion } from "@/lib/quiz/raw-types";
+import { resolveRawExamQuestion } from "@/lib/quiz/pool-question";
 import type { QuizQuestionSession, QuizSessionPayload } from "@/lib/quiz/types";
 
 const ORDER = ["A", "B", "C", "D"] as const;
@@ -27,19 +28,20 @@ function rawQuestionToSession(
 export function buildSessionFromStart(
   start: ExamStartResponse,
   raw: RawExam,
-  quizSlug: string,
+  examIdTag: string,
 ): QuizSessionPayload {
   const sorted = [...start.questions].sort((a, b) => a.question_no - b.question_no);
   const questionNos: number[] = [];
   const questionKeys: string[] = [];
   const questions: QuizQuestionSession[] = [];
 
+  const pool = raw.questions;
+
   for (const row of sorted) {
-    const poolIdx = row.source_question_no - 1;
-    const rawQ = raw.questions[poolIdx];
+    const rawQ = resolveRawExamQuestion(pool, row);
     if (!rawQ) {
       throw new Error(
-        `Havuzda soru bulunamadı: source_question_no=${row.source_question_no}`,
+        `Havuzda soru bulunamadı: source_question_no=${row.source_question_no}, question_key=${row.question_key}, havuz=${pool.length}`,
       );
     }
     questionNos.push(row.question_no);
@@ -48,7 +50,7 @@ export function buildSessionFromStart(
   }
 
   return {
-    quizId: quizSlug,
+    quizId: examIdTag,
     apiExamId: start.exam_id,
     attemptId: start.attempt_id,
     questionNos,

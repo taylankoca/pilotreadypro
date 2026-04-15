@@ -8,16 +8,13 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { displayChoiceValue, mcqLettersEqual } from "@/lib/quiz/choice-normalize";
+import {
+  displayChoiceValue,
+  isExamQuestionCorrect,
+} from "@/lib/quiz/choice-normalize";
 import type { ExamHistoryReviewRow } from "@/lib/quiz/attempt-review-rows";
 import type { MessageDictionary } from "@/messages/tr";
 import { cn } from "@/lib/utils";
-
-function rowIsCorrect(row: ExamHistoryReviewRow): boolean {
-  const r = row.result;
-  if (typeof r.is_correct === "boolean") return r.is_correct;
-  return mcqLettersEqual(r.user_answer, r.correct_answer);
-}
 
 export function AttemptReviewClient({
   dict,
@@ -43,7 +40,7 @@ export function AttemptReviewClient({
         {rows.map((row) => {
           const q = row.question;
           const srvRow = row.result;
-          const ok = rowIsCorrect(row);
+          const ok = isExamQuestionCorrect(srvRow);
           const userText =
             srvRow.user_answer !== undefined && srvRow.user_answer !== null
               ? displayChoiceValue(srvRow.user_answer)
@@ -60,8 +57,8 @@ export function AttemptReviewClient({
               className={cn(
                 "rounded-2xl border p-4 text-sm shadow-sm",
                 ok
-                  ? "border-emerald-500/30 bg-emerald-50/60 dark:border-emerald-500/25 dark:bg-emerald-950/25"
-                  : "border-border/80 bg-card",
+                  ? "border-emerald-500/40 bg-emerald-50 dark:border-emerald-500/35 dark:bg-emerald-950/35"
+                  : "border-red-500/35 bg-red-50/90 dark:border-red-500/30 dark:bg-red-950/30",
               )}
             >
               <div className="flex gap-3">

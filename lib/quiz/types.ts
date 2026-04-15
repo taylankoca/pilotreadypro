@@ -21,7 +21,7 @@ export type QuizQuestionSession = {
 };
 
 export type QuizSessionPayload = {
-  /** Manifest slug (örn. c172-rg) */
+  /** `exam_id` string (sonuç / tekrar linki için) */
   quizId: string;
   /** `POST /exams/{exam_id}/start` ile gelen sınav kimliği */
   apiExamId: number;

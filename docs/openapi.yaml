@@ -178,6 +178,54 @@ paths:
         '422':
           $ref: '#/components/responses/Error422'
 
+  /exams:
+    get:
+      tags: [Exams]
+      summary: Sınav listesi
+      description: |
+        Yayınlanan sınavlar (`livstag_pilotreadyapi_exams`). Panelde kartlar ve `GET /exams/{exam_id}` ile havuz yüklemesi için.
+      operationId: listExams
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Kayıtlı sınav özetleri
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExamListResponse'
+        '401':
+          $ref: '#/components/responses/Error401'
+
+  /exams/{exam_id}:
+    get:
+      tags: [Exams]
+      summary: Sınav havuzu (data)
+      description: |
+        Tek sınav satırı: `title` ve `data` (sınav JSON — `meta`, `questions` vb.).
+        `data` veritabanında metin ise JSON string; ayrıştırılmış nesne de olabilir.
+        İstemci bu içerikle `POST .../start` öncesi yerel havuz eşlemesi yapar.
+      operationId: getExamById
+      security:
+        - bearerAuth: []
+      parameters:
+        - $ref: '#/components/parameters/ExamIdPath'
+      responses:
+        '200':
+          description: Sınav + havuz
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExamDetailResponse'
+        '401':
+          $ref: '#/components/responses/Error401'
+        '404':
+          description: Sınav bulunamadı
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorBody'
+
   /exams/{exam_id}/finish:
     post:
       tags: [Exams]
@@ -458,6 +506,39 @@ components:
           type: string
           format: date-time
           description: Opsiyonel geriye uyumluluk alanı; `started_at` start aşamasında set edilir
+
+    ExamListResponse:
+      type: object
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/ExamSummary'
+
+    ExamSummary:
+      type: object
+      properties:
+        id:
+          type: integer
+        title:
+          type: string
+        aircraft:
+          type: string
+          nullable: true
+
+    ExamDetailResponse:
+      type: object
+      properties:
+        id:
+          type: integer
+        title:
+          type: string
+          nullable: true
+        data:
+          description: Havuz JSON (meta + questions); DB’de metin veya nesne
+          oneOf:
+            - type: string
+            - type: object
 
     ExamStartRequest:
       type: object

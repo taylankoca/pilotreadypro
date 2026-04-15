@@ -45,7 +45,8 @@ export type ExamQuestionResult = {
   question_no?: number;
   source_question_no?: number;
   question_key?: string;
-  is_correct: boolean;
+  /** Çalışma zamanında API bazen 0/1 veya string dönebilir. */
+  is_correct?: boolean | number | string | null;
   /** Detay uçta metin ise büyük harf dönebilir (OpenAPI). */
   correct_answer?: unknown;
   user_answer?: unknown;

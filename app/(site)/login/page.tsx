@@ -31,7 +31,9 @@ export default async function LoginPage({
         ? dict.auth.loginErrorSession
         : sp.error === "missing"
           ? dict.auth.loginErrorMissing
-          : null;
+          : sp.error === "network"
+            ? dict.auth.loginErrorNetwork
+            : null;
 
   return (
     <div className="mx-auto flex max-w-md flex-col gap-8 px-4 py-14 sm:px-6">

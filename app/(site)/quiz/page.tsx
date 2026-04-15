@@ -2,35 +2,36 @@ import Link from "next/link";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 
+import { fetchExamPool } from "@/app/actions/exam-catalog-actions";
 import { QuizClient } from "@/components/quiz/quiz-client";
 import { getApiBaseUrl } from "@/lib/api/env";
 import type { ExamStartResponse } from "@/lib/api/types";
 import { ACCESS_TOKEN_COOKIE } from "@/lib/auth/cookies";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
-import { loadRawExam } from "@/lib/quiz/exam-imports";
-import { getDefaultQuizId, getExamEntry } from "@/lib/quiz/exam-registry";
 import { buildSessionFromStart } from "@/lib/quiz/session-from-api";
 
 export default async function QuizPage({
   searchParams,
 }: {
-  searchParams: Promise<{ quiz?: string }>;
+  searchParams: Promise<{ exam?: string; quiz?: string }>;
 }) {
   const dict = await getDictionary();
   const sp = await searchParams;
-  const quizSlug = sp.quiz ?? getDefaultQuizId();
-  const entry = getExamEntry(quizSlug);
-  if (!entry) {
+  const examParam = sp.exam ?? sp.quiz;
+  const examId = Number(examParam);
+  if (!Number.isFinite(examId) || examId < 1) {
     redirect("/dashboard");
   }
 
   const jar = await cookies();
   const token = jar.get(ACCESS_TOKEN_COOKIE)?.value;
   if (!token) {
-    redirect(`/login?callbackUrl=${encodeURIComponent(`/quiz?quiz=${quizSlug}`)}`);
+    redirect(
+      `/login?callbackUrl=${encodeURIComponent(`/quiz?exam=${examId}`)}`,
+    );
   }
 
-  const startRes = await fetch(`${getApiBaseUrl()}/exams/${entry.apiExamId}/start`, {
+  const startRes = await fetch(`${getApiBaseUrl()}/exams/${examId}/start`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -42,7 +43,9 @@ export default async function QuizPage({
 
   if (startRes.status === 401) {
     jar.delete(ACCESS_TOKEN_COOKIE);
-    redirect(`/login?error=session&callbackUrl=${encodeURIComponent(`/quiz?quiz=${quizSlug}`)}`);
+    redirect(
+      `/login?error=session&callbackUrl=${encodeURIComponent(`/quiz?exam=${examId}`)}`,
+    );
   }
 
   if (!startRes.ok) {
@@ -62,10 +65,27 @@ export default async function QuizPage({
   }
 
   const start = (await startRes.json()) as ExamStartResponse;
-  const raw = await loadRawExam(entry.fileBase);
+  const raw = await fetchExamPool(examId);
+
+  if (!raw) {
+    return (
+      <div className="mx-auto max-w-lg space-y-6 px-4 py-16 text-center">
+        <p className="text-muted-foreground">
+          Sınav havuzu yüklenemedi (GET /exams/{examId}). Oturumunuz geçerli mi kontrol edin.
+        </p>
+        <Link
+          href="/dashboard"
+          className="inline-flex rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
+        >
+          {dict.nav.dashboard}
+        </Link>
+      </div>
+    );
+  }
+
   let session;
   try {
-    session = buildSessionFromStart(start, raw, entry.id);
+    session = buildSessionFromStart(start, raw, String(examId));
   } catch {
     return (
       <div className="mx-auto max-w-lg space-y-6 px-4 py-16 text-center">

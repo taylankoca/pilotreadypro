@@ -30,3 +30,86 @@ export function mcqLettersEqual(a: unknown, b: unknown): boolean {
   }
   return x.toLowerCase() === y.toLowerCase();
 }
+
+const ORDER = ["A", "B", "C", "D"] as const;
+
+/** Metnin başındaki şık harfi (A–D); yoksa null. */
+export function extractChoiceLetter(value: unknown): string | null {
+  const s = String(value ?? "").trim();
+  if (s.length === 0) return null;
+  const first = s.charAt(0);
+  if (/^[a-dA-D]$/u.test(first)) return first.toUpperCase();
+  return null;
+}
+
+/**
+ * Aynı şık için olası harfler (API eski kayıtlarda 0–3 indeks, 1–4 veya "A" karışabiliyor).
+ */
+function choiceLettersFromValue(value: unknown): Set<string> {
+  const out = new Set<string>();
+  const L = extractChoiceLetter(value);
+  if (L) out.add(L);
+
+  if (typeof value === "number" && Number.isFinite(value)) {
+    const n = Math.trunc(value);
+    if (n >= 0 && n <= 3) out.add(ORDER[n]);
+    if (n >= 1 && n <= 4) out.add(ORDER[n - 1]);
+  }
+
+  if (typeof value === "string") {
+    const t = value.trim();
+    if (/^[0-3]$/u.test(t)) out.add(ORDER[Number(t)]);
+    if (t === "4") out.add("D");
+  }
+
+  return out;
+}
+
+/**
+ * PHP / esnek JSON: `is_correct` bazen boolean değil 0/1 veya "true"/"false" string.
+ * Not: `is_correct` için gelen `"0"` false demektir; cevap alanı `"0"` ile karışmaz (ayrı alan).
+ */
+export function coerceIsCorrectFlag(value: unknown): boolean | null {
+  if (value === true || value === 1) return true;
+  if (value === false || value === 0) return false;
+  if (typeof value === "string") {
+    const s = value.trim().toLowerCase();
+    if (s === "true" || s === "1") return true;
+    if (s === "false" || s === "0") return false;
+  }
+  return null;
+}
+
+/**
+ * Kullanıcı / doğru cevap harf, tam şık metni, 0–3 veya 1–4 indeks karışık olabilir.
+ */
+export function compareExamAnswers(user: unknown, correct: unknown): boolean {
+  const su = choiceLettersFromValue(user);
+  const sc = choiceLettersFromValue(correct);
+  if (su.size > 0 && sc.size > 0) {
+    for (const x of su) {
+      if (sc.has(x)) return true;
+    }
+    return false;
+  }
+  if (String(user ?? "").trim() === "" && correct !== undefined && correct !== null) {
+    return false;
+  }
+  return mcqLettersEqual(user, correct);
+}
+
+/**
+ * Eski kayıtlarda `is_correct` bazen hatalı; `false` ise şık karşılaştırmasına güvenilir.
+ * `true` ise sunucu onayını koru.
+ */
+export function isExamQuestionCorrect(row: {
+  is_correct?: unknown;
+  user_answer?: unknown;
+  correct_answer?: unknown;
+}): boolean {
+  const byCompare = compareExamAnswers(row.user_answer, row.correct_answer);
+  const byFlag = coerceIsCorrectFlag(row.is_correct);
+  if (byFlag === true) return true;
+  if (byFlag === false) return byCompare;
+  return byCompare;
+}

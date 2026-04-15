@@ -1,4 +1,4 @@
-import { mcqLettersEqual } from "@/lib/quiz/choice-normalize";
+import { isExamQuestionCorrect } from "@/lib/quiz/choice-normalize";
 import type { QuizResultsPayload } from "@/lib/quiz/types";
 
 /**
@@ -19,15 +19,8 @@ export function countCorrectFromResultsPayload(
     const sel = data.answers[i]?.selectedIndex;
     const srvRow = srv?.questions?.[i];
 
-    const hasServerPair =
-      srvRow &&
-      srvRow.user_answer !== undefined &&
-      srvRow.user_answer !== null &&
-      srvRow.correct_answer !== undefined &&
-      srvRow.correct_answer !== null;
-
-    const ok = hasServerPair
-      ? mcqLettersEqual(srvRow.user_answer, srvRow.correct_answer)
+    const ok = srvRow
+      ? isExamQuestionCorrect(srvRow)
       : sel === q.correctIndex;
 
     if (ok) correct++;

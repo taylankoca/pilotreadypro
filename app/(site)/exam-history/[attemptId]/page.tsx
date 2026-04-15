@@ -2,12 +2,10 @@ import Link from "next/link";
 import { ArrowLeft, Award } from "lucide-react";
 import { redirect } from "next/navigation";
 
+import { fetchExamPool } from "@/app/actions/exam-catalog-actions";
 import { fetchExamAttemptDetail } from "@/app/actions/exam-history-actions";
 import { AttemptReviewClient } from "@/components/exam-history/attempt-review-client";
-import { buttonVariants } from "@/components/ui/button";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
-import { loadRawExam } from "@/lib/quiz/exam-imports";
-import { getExamEntry, getQuizSlugByApiExamId } from "@/lib/quiz/exam-registry";
 import { buildAttemptReviewRows } from "@/lib/quiz/attempt-review-rows";
 import type { RawExam } from "@/lib/quiz/raw-types";
 import { cn } from "@/lib/utils";
@@ -87,18 +85,7 @@ export default async function ExamAttemptDetailPage({
   }
   const detail = fetched.data;
 
-  const slug = getQuizSlugByApiExamId(detail.exam_id);
-  let raw: RawExam | null = null;
-  if (slug) {
-    const entry = getExamEntry(slug);
-    if (entry) {
-      try {
-        raw = await loadRawExam(entry.fileBase);
-      } catch {
-        raw = null;
-      }
-    }
-  }
+  const raw: RawExam | null = await fetchExamPool(detail.exam_id);
 
   const rows = buildAttemptReviewRows(detail, raw);
   const percent = percentFromDetail(detail);
@@ -163,18 +150,15 @@ export default async function ExamAttemptDetailPage({
         <Link
           href="/exam-history"
           className={cn(
-            buttonVariants({ variant: "outline", size: "lg" }),
-            "h-11 rounded-xl px-8 font-semibold",
+            "inline-flex h-11 shrink-0 items-center justify-center rounded-xl border border-border bg-background px-8 text-sm font-semibold text-foreground transition-colors hover:bg-muted",
+            "dark:border-input dark:bg-input/30 dark:hover:bg-input/50",
           )}
         >
           {dict.history.backToList}
         </Link>
         <Link
           href="/dashboard"
-          className={cn(
-            buttonVariants({ size: "lg" }),
-            "h-11 rounded-xl px-8 font-semibold shadow-sm",
-          )}
+          className="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-primary px-8 text-sm font-semibold text-primary-foreground shadow-sm ring-1 ring-primary/15 transition-colors hover:bg-primary/92"
         >
           {dict.nav.dashboard}
         </Link>

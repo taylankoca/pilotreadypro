@@ -25,6 +25,8 @@ const messages = {
     loginErrorInvalid: "E-posta veya şifre hatalı.",
     loginErrorSession: "Oturum süresi doldu. Lütfen tekrar giriş yapın.",
     loginErrorMissing: "E-posta ve şifre gerekli.",
+    loginErrorNetwork:
+      "Sunucuya bağlanılamadı. API adresini (NEXT_PUBLIC_API_BASE_URL) ve ağı kontrol edin.",
     loginTitle: "Giriş yap",
     loginSubtitle: "Pilot Ready Pro hesabınızla giriş yapın.",
     email: "E-posta",

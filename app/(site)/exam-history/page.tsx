@@ -116,22 +116,26 @@ export default async function ExamHistoryPage() {
                     ) : null}
                     {typeof item.correct_count === "number" &&
                     typeof item.wrong_count === "number" ? (
-                      <p className="text-sm text-foreground">
-                        <span className="font-medium text-emerald-700 dark:text-emerald-400">
+                      <p className="flex flex-wrap items-center gap-2 text-sm">
+                        <span className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/30 bg-emerald-500/12 px-2.5 py-1 font-semibold text-emerald-900 dark:border-emerald-500/35 dark:bg-emerald-500/15 dark:text-emerald-100">
+                          <CheckCircle2
+                            className="size-4 shrink-0 text-emerald-600 dark:text-emerald-400"
+                            aria-hidden
+                          />
                           {dict.quiz.correct}: {item.correct_count}
                         </span>
-                        <span className="mx-2 text-muted-foreground">·</span>
-                        <span className="font-medium text-red-700 dark:text-red-400">
+                        <span className="inline-flex items-center gap-1.5 rounded-lg border border-red-500/30 bg-red-500/12 px-2.5 py-1 font-semibold text-red-900 dark:border-red-500/35 dark:bg-red-500/15 dark:text-red-100">
+                          <XCircle
+                            className="size-4 shrink-0 text-red-600 dark:text-red-400"
+                            aria-hidden
+                          />
                           {dict.quiz.incorrect}: {item.wrong_count}
                         </span>
                         {typeof item.unanswered_count === "number" &&
                         item.unanswered_count > 0 ? (
-                          <>
-                            <span className="mx-2 text-muted-foreground">·</span>
-                            <span className="text-muted-foreground">
-                              {dict.history.unanswered}: {item.unanswered_count}
-                            </span>
-                          </>
+                          <span className="inline-flex items-center rounded-lg border border-border/80 bg-muted/50 px-2.5 py-1 text-muted-foreground">
+                            {dict.history.unanswered}: {item.unanswered_count}
+                          </span>
                         ) : null}
                       </p>
                     ) : null}

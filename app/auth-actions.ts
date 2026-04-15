@@ -3,7 +3,6 @@
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 
-import type { AuthResponse } from "@/lib/api/types";
 import { getApiBaseUrl } from "@/lib/api/env";
 import { ACCESS_TOKEN_COOKIE, REFRESH_TOKEN_COOKIE } from "@/lib/auth/cookies";
 
@@ -19,11 +18,50 @@ function safeCallback(callbackUrl: string | null): string {
   }
 }
 
-function cookieMaxAgeSeconds(body: AuthResponse): number {
-  if (typeof body.expires_in === "number" && body.expires_in > 0) {
-    return body.expires_in;
+function cookieMaxAgeSeconds(expiresIn?: number): number {
+  if (typeof expiresIn === "number" && expiresIn > 0) {
+    return expiresIn;
   }
   return 60 * 60 * 24 * 7;
+}
+
+/** Laravel / farklı sarmalayıcılar: düz veya `data` içinde token. */
+function extractAuthTokens(body: unknown): {
+  accessToken: string | null;
+  refreshToken: string | null;
+  expiresIn?: number;
+} {
+  if (!body || typeof body !== "object") {
+    return { accessToken: null, refreshToken: null };
+  }
+  const b = body as Record<string, unknown>;
+  const nested =
+    b.data != null && typeof b.data === "object"
+      ? (b.data as Record<string, unknown>)
+      : null;
+  const src = nested ?? b;
+
+  const pickStr = (obj: Record<string, unknown>, ...keys: string[]): string | null => {
+    for (const k of keys) {
+      const v = obj[k];
+      if (typeof v === "string" && v.length > 0) return v;
+    }
+    return null;
+  };
+
+  const accessToken =
+    pickStr(src, "access_token", "accessToken", "token") ??
+    (typeof b.access_token === "string" ? b.access_token : null) ??
+    (typeof b.token === "string" ? b.token : null);
+
+  const refreshToken =
+    pickStr(src, "refresh_token", "refreshToken") ??
+    pickStr(b, "refresh_token", "refreshToken");
+
+  const ex = src.expires_in ?? src.expiresIn ?? b.expires_in;
+  const expiresIn = typeof ex === "number" ? ex : undefined;
+
+  return { accessToken, refreshToken, expiresIn };
 }
 
 export async function loginAction(formData: FormData) {
@@ -39,11 +77,21 @@ export async function loginAction(formData: FormData) {
     );
   }
 
-  const res = await fetch(`${getApiBaseUrl()}/auth/login`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify({ email, password }),
-  });
+  let res: Response;
+  try {
+    res = await fetch(`${getApiBaseUrl()}/auth/login`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({ email, password }),
+    });
+  } catch {
+    redirect(
+      `/login?error=network&callbackUrl=${encodeURIComponent(callbackUrl)}`,
+    );
+  }
 
   if (!res.ok) {
     redirect(
@@ -51,17 +99,26 @@ export async function loginAction(formData: FormData) {
     );
   }
 
-  const body = (await res.json()) as AuthResponse;
-  if (!body.access_token) {
+  let json: unknown;
+  try {
+    json = await res.json();
+  } catch {
     redirect(
       `/login?error=invalid&callbackUrl=${encodeURIComponent(callbackUrl)}`,
     );
   }
 
-  const maxAge = cookieMaxAgeSeconds(body);
+  const { accessToken, refreshToken, expiresIn } = extractAuthTokens(json);
+  if (!accessToken) {
+    redirect(
+      `/login?error=invalid&callbackUrl=${encodeURIComponent(callbackUrl)}`,
+    );
+  }
+
+  const maxAge = cookieMaxAgeSeconds(expiresIn);
   const secure = process.env.NODE_ENV === "production";
 
-  jar.set(ACCESS_TOKEN_COOKIE, body.access_token, {
+  jar.set(ACCESS_TOKEN_COOKIE, accessToken, {
     httpOnly: true,
     path: "/",
     sameSite: "lax",
@@ -69,8 +126,8 @@ export async function loginAction(formData: FormData) {
     secure,
   });
 
-  if (body.refresh_token) {
-    jar.set(REFRESH_TOKEN_COOKIE, body.refresh_token, {
+  if (refreshToken) {
+    jar.set(REFRESH_TOKEN_COOKIE, refreshToken, {
       httpOnly: true,
       path: "/",
       sameSite: "lax",

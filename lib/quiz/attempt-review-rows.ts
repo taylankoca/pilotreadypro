@@ -1,4 +1,5 @@
 import type { ExamAttemptDetailResponse, ExamQuestionResult } from "@/lib/api/types";
+import { resolveRawExamQuestion } from "@/lib/quiz/pool-question";
 import type { RawExam } from "@/lib/quiz/raw-types";
 import type { QuizQuestionSession } from "@/lib/quiz/types";
 
@@ -75,10 +76,9 @@ export function buildAttemptReviewRows(
       return { question: fromApi, result: row };
     }
 
-    const poolIdx =
-      row.source_question_no != null ? row.source_question_no - 1 : -1;
-    const rawQ =
-      raw && poolIdx >= 0 ? raw.questions[poolIdx] : undefined;
+    const rawQ = raw
+      ? resolveRawExamQuestion(raw.questions, row)
+      : undefined;
     if (rawQ) {
       const options = ORDER.map((k) => rawQ.options[k]);
       const letter = rawQ.correct.trim().toUpperCase().charAt(0);

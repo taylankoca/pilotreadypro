@@ -12,7 +12,10 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { displayChoiceValue, mcqLettersEqual } from "@/lib/quiz/choice-normalize";
+import {
+  displayChoiceValue,
+  isExamQuestionCorrect,
+} from "@/lib/quiz/choice-normalize";
 import { countCorrectFromResultsPayload } from "@/lib/quiz/score-from-payload";
 import type { QuizResultsPayload } from "@/lib/quiz/types";
 import type { MessageDictionary } from "@/messages/tr";
@@ -153,7 +156,7 @@ export function ResultsClient({ dict }: { dict: MessageDictionary }) {
                 ? displayChoiceValue(srvRow.correct_answer)
                 : q.options[q.correctIndex] ?? "";
             const ok = srvRow
-              ? mcqLettersEqual(srvRow.user_answer, srvRow.correct_answer)
+              ? isExamQuestionCorrect(srvRow)
               : sel === q.correctIndex;
             return (
               <div
@@ -161,8 +164,8 @@ export function ResultsClient({ dict }: { dict: MessageDictionary }) {
                 className={cn(
                   "rounded-2xl border p-4 text-sm shadow-sm",
                   ok
-                    ? "border-emerald-500/30 bg-emerald-50/60 dark:border-emerald-500/25 dark:bg-emerald-950/25"
-                    : "border-border/80 bg-card",
+                    ? "border-emerald-500/40 bg-emerald-50 dark:border-emerald-500/35 dark:bg-emerald-950/35"
+                    : "border-red-500/35 bg-red-50/90 dark:border-red-500/30 dark:bg-red-950/30",
                 )}
               >
                 <div className="flex gap-3">
@@ -221,7 +224,7 @@ export function ResultsClient({ dict }: { dict: MessageDictionary }) {
           {dict.results.backHome}
         </Link>
         <Link
-          href={`/quiz?quiz=${data.quizId}`}
+          href={`/quiz?exam=${data.quizId}`}
           className={cn(
             buttonVariants({ size: "lg" }),
             "h-11 rounded-xl px-8 font-semibold shadow-sm",
