@@ -207,7 +207,7 @@ paths:
         '401':
           $ref: '#/components/responses/Error401'
         '422':
-          description: Payload hatası (`attempt_id` eksik, `answers` object değil vb.)
+          description: Payload hatası (`attempt_id` eksik, `answers` object değil vb.) veya deneme zaten bitmiş (`code`=`already_finished`)
           content:
             application/json:
               schema:
@@ -256,6 +256,8 @@ paths:
       description: |
         `livstag_pilotreadyapi_attempts` içindeki tekil kayıt. `POST .../finish` sonrası
         soru bazlı sonuçlar `attempts.questions` (JSON) alanına yazıldıysa `questions` dizisi dolu döner.
+        Bitmiş denemede her öğede `question` alanı, `source_question_no` ile aynı `exam_id` altındaki
+        `exams.data` havuzundaki sorunun tam kopyasıdır (seçenekler ve doğru cevap dahil); `correct_answer` metin ise büyük harf döner.
         Yalnızca oturumdaki kullanıcıya ait `user_id` ile eşleşen denemeler okunabilir.
       operationId: getExamAttemptDetail
       security:
@@ -558,8 +560,17 @@ components:
           type: boolean
         correct_answer:
           nullable: true
+          description: Metin ise deneme detayında büyük harf (`GET /me/exam-history/{attempt_id}` bitmiş deneme)
         user_answer:
           nullable: true
+        question:
+          type: object
+          additionalProperties: true
+          nullable: true
+          description: |
+            Yalnızca `GET /me/exam-history/{attempt_id}` yanıtında ve deneme bitmişse dolu:
+            `exams.data` havuzundaki ilgili soru nesnesi (seçenekler, metin, doğru cevap alanları vb.).
+            Deneme devam ederken gönderilmez (cevap sızıntısı önlenir).
 
     ExamHistoryItem:
       type: object

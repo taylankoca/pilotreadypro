@@ -42,8 +42,14 @@ export async function finishExamAction(
   if (!res.ok) {
     let msg = `Sunucu hatası (${res.status})`;
     try {
-      const j = (await res.json()) as { error?: string; message?: string };
-      if (j.error) msg = j.error;
+      const j = (await res.json()) as {
+        error?: string;
+        message?: string;
+        code?: string;
+      };
+      if (j.code === "already_finished") {
+        msg = "Bu sınav denemesi zaten tamamlanmış.";
+      } else if (j.error) msg = j.error;
       else if (j.message) msg = String(j.message);
     } catch {
       /* ignore */

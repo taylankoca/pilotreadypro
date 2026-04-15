@@ -35,13 +35,21 @@ export type ExamStartResponse = {
   questions: ExamStartQuestion[];
 };
 
+/**
+ * `GET /me/exam-history/{attempt_id}` bitmiş denemede: `exams.data` havuzundaki sorunun kopyası.
+ * `POST .../finish` yanıtında genelde gönderilmez (cevap sızıntısı önlenir).
+ */
+export type ExamQuestionEmbedded = Record<string, unknown>;
+
 export type ExamQuestionResult = {
   question_no?: number;
   source_question_no?: number;
   question_key?: string;
   is_correct: boolean;
+  /** Detay uçta metin ise büyük harf dönebilir (OpenAPI). */
   correct_answer?: unknown;
   user_answer?: unknown;
+  question?: ExamQuestionEmbedded | null;
 };
 
 export type ExamHistoryItem = {
