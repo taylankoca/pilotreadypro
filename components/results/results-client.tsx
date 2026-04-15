@@ -13,6 +13,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { displayChoiceValue, mcqLettersEqual } from "@/lib/quiz/choice-normalize";
+import { countCorrectFromResultsPayload } from "@/lib/quiz/score-from-payload";
 import type { QuizResultsPayload } from "@/lib/quiz/types";
 import type { MessageDictionary } from "@/messages/tr";
 import { cn } from "@/lib/utils";
@@ -85,33 +86,10 @@ export function ResultsClient({ dict }: { dict: MessageDictionary }) {
   }
 
   const srv = data.serverResult;
-  const totalQ = srv?.total_questions ?? data.questions.length;
-
-  let correctCount: number;
-  let percent: number;
-
-  if (srv) {
-    correctCount = srv.correct_count;
-    if (
-      typeof srv.score === "number" &&
-      srv.score >= 0 &&
-      srv.score <= 100
-    ) {
-      percent = Math.round(srv.score);
-    } else {
-      percent =
-        totalQ > 0 ? Math.round((srv.correct_count / totalQ) * 100) : 0;
-    }
-  } else {
-    correctCount = data.questions.filter((q, i) => {
-      const sel = data.answers[i]?.selectedIndex;
-      return sel === q.correctIndex;
-    }).length;
-    percent =
-      data.questions.length > 0
-        ? Math.round((correctCount / data.questions.length) * 100)
-        : 0;
-  }
+  const { correct: correctCount, total: totalQ } =
+    countCorrectFromResultsPayload(data);
+  const percent =
+    totalQ > 0 ? Math.round((correctCount / totalQ) * 100) : 0;
 
   const feedback = feedbackForPercent(dict, percent);
   const strong = percent >= 75;

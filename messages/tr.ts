@@ -6,6 +6,8 @@ const messages = {
   nav: {
     home: "Ana sayfa",
     dashboard: "Panel",
+    history: "Geçmiş",
+    profile: "Profil",
     login: "Giriş yap",
     logout: "Çıkış",
   },
@@ -43,6 +45,16 @@ const messages = {
     minutes: "20 dk",
     questions: "20 soru",
     needLogin: "Eğitim paneline erişmek için giriş yapın.",
+    viewHistory: "Sınav geçmişi",
+  },
+  history: {
+    title: "Sınav geçmişi",
+    subtitle: "Sunucuda kayıtlı tamamlanan sınav denemeleri.",
+    empty: "Henüz kayıtlı sınav yok.",
+    finished: "Bitiş",
+    score: "Sonuç",
+    retake: "Tekrar dene",
+    questionsShort: "soru",
   },
   quiz: {
     timer: "Kalan süre",
@@ -82,6 +94,95 @@ const messages = {
     credit: "Pilot Ready Pro",
     by: "—",
     author: "Taylan Koca",
+  },
+  profile: {
+    title: "Profil",
+    subtitle: "Hesap bilgilerinizi görüntüleyin ve güncelleyin.",
+    email: "E-posta",
+    emailHint: "E-posta adresi buradan değiştirilemez.",
+    fullName: "Ad soyad",
+    phone: "Telefon",
+    save: "Kaydet",
+    saved: "Profil güncellendi.",
+    updateError: "Güncelleme başarısız. Alanları kontrol edin.",
+    emptyError: "En az bir alan doldurun.",
+    linkPassword: "Şifre değiştir",
+  },
+  passwordPage: {
+    title: "Şifre değiştir",
+    subtitle: "Mevcut şifrenizi ve yeni şifrenizi girin.",
+    current: "Mevcut şifre",
+    new: "Yeni şifre",
+    confirm: "Yeni şifre (tekrar)",
+    submit: "Şifreyi güncelle",
+    ok: "Şifreniz güncellendi.",
+    errorInvalid: "Mevcut şifre hatalı veya istek geçersiz.",
+    errorMismatch: "Yeni şifreler eşleşmiyor.",
+    errorShort: "Yeni şifre en az 8 karakter olmalıdır.",
+    errorMissing: "Tüm alanları doldurun.",
+    backProfile: "Profile dön",
+  },
+  account: {
+    apiTitle: "Backend API uçları",
+    apiDescription:
+      "Bu uygulamanın bağlandığı REST servislerin özeti (OpenAPI ile uyumlu).",
+    apiColMethod: "Metot",
+    apiColPath: "Yol",
+    apiColDesc: "İşlev",
+    apiBaseNote:
+      "Base URL: ortam değişkeni NEXT_PUBLIC_API_BASE_URL veya https://api.pilotready.pro/api/v1",
+    endpoints: [
+      {
+        method: "POST",
+        path: "/auth/login",
+        desc: "E-posta ve şifre ile giriş; access token döner.",
+      },
+      {
+        method: "POST",
+        path: "/auth/logout",
+        desc: "Oturumu kapatır.",
+      },
+      {
+        method: "POST",
+        path: "/auth/forgot-password",
+        desc: "Şifre sıfırlama e-postası talebi.",
+      },
+      {
+        method: "POST",
+        path: "/auth/reset-password",
+        desc: "E-postadaki token ile yeni şifre belirleme.",
+      },
+      {
+        method: "PUT",
+        path: "/auth/password",
+        desc: "Oturum açıkken mevcut şifre ile yeni şifre (bu sayfa).",
+      },
+      {
+        method: "GET",
+        path: "/me",
+        desc: "Profil okuma (bu sayfa üst bilgi).",
+      },
+      {
+        method: "PATCH",
+        path: "/me",
+        desc: "Telefon ve ad soyad güncelleme (e-posta yok).",
+      },
+      {
+        method: "POST",
+        path: "/exams/{exam_id}/start",
+        desc: "Sınav oturumu başlatma; attempt ve soru seti.",
+      },
+      {
+        method: "POST",
+        path: "/exams/{exam_id}/finish",
+        desc: "Sınavı bitirme; cevaplar ve sonuç.",
+      },
+      {
+        method: "GET",
+        path: "/me/exam-history",
+        desc: "Tamamlanan sınav denemeleri listesi.",
+      },
+    ],
   },
 };
 

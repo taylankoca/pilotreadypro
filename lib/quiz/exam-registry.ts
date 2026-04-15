@@ -29,3 +29,8 @@ export function getDefaultQuizId(): string {
 export function isKnownQuizId(quizId: string): boolean {
   return asEntries().some((e) => e.id === quizId);
 }
+
+/** API `exam_id` → manifest slug (sınav geçmişi linkleri için). */
+export function getQuizSlugByApiExamId(apiExamId: number): string | undefined {
+  return asEntries().find((e) => e.apiExamId === apiExamId)?.id;
+}

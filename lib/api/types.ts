@@ -15,6 +15,12 @@ export type Profile = {
   phone?: string | null;
 };
 
+/** PATCH /me — e-posta yok */
+export type ProfileUpdate = {
+  full_name?: string | null;
+  phone?: string | null;
+};
+
 export type ExamStartQuestion = {
   question_no: number;
   source_question_no: number;
@@ -36,6 +42,25 @@ export type ExamQuestionResult = {
   is_correct: boolean;
   correct_answer?: unknown;
   user_answer?: unknown;
+};
+
+export type ExamHistoryItem = {
+  attempt_id: number;
+  exam_id: number;
+  exam_title?: string | null;
+  finished_at?: string | null;
+  started_at?: string | null;
+  correct_count?: number | null;
+  wrong_count?: number | null;
+  unanswered_count?: number | null;
+  total_questions?: number | null;
+  score?: number | null;
+  passed?: boolean | null;
+};
+
+export type ExamHistoryListResponse = {
+  items: ExamHistoryItem[];
+  total: number;
 };
 
 export type ExamFinishResponse = {

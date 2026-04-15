@@ -36,6 +36,14 @@ export default async function DashboardPage() {
           {dict.dashboard.title}
         </h1>
         <p className="max-w-2xl text-muted-foreground">{dict.dashboard.subtitle}</p>
+        <p>
+          <Link
+            href="/exam-history"
+            className="text-sm font-medium text-primary underline-offset-4 hover:underline"
+          >
+            {dict.dashboard.viewHistory}
+          </Link>
+        </p>
       </header>
 
       <div className="flex w-full flex-col gap-6">

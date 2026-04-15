@@ -32,12 +32,26 @@ export async function SiteHeader({
             {dict.nav.home}
           </Link>
           {authed ? (
-            <Link
-              href="/dashboard"
-              className="rounded-lg px-3 py-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-            >
-              {dict.nav.dashboard}
-            </Link>
+            <>
+              <Link
+                href="/dashboard"
+                className="rounded-lg px-3 py-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              >
+                {dict.nav.dashboard}
+              </Link>
+              <Link
+                href="/exam-history"
+                className="rounded-lg px-3 py-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              >
+                {dict.nav.history}
+              </Link>
+              <Link
+                href="/profile"
+                className="rounded-lg px-3 py-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              >
+                {dict.nav.profile}
+              </Link>
+            </>
           ) : null}
         </nav>
         <div className="flex flex-wrap items-center justify-end gap-2 sm:min-w-[120px] sm:justify-end sm:gap-3">

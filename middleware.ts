@@ -3,7 +3,14 @@ import { NextResponse } from "next/server";
 
 import { ACCESS_TOKEN_COOKIE } from "@/lib/auth/cookies";
 
-const protectedPrefixes = ["/dashboard", "/quiz", "/results"];
+const protectedPrefixes = [
+  "/dashboard",
+  "/quiz",
+  "/results",
+  "/exam-history",
+  "/profile",
+  "/settings",
+];
 
 function isProtectedPath(pathname: string): boolean {
   return protectedPrefixes.some(
