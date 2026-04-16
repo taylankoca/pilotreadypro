@@ -9,7 +9,8 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
-  displayChoiceValue,
+  formatResultAnswerFromCorrectIndex,
+  formatResultAnswerLine,
   isExamQuestionCorrect,
 } from "@/lib/quiz/choice-normalize";
 import type { ExamHistoryReviewRow } from "@/lib/quiz/attempt-review-rows";
@@ -41,16 +42,20 @@ export function AttemptReviewClient({
           const q = row.question;
           const srvRow = row.result;
           const ok = isExamQuestionCorrect(srvRow);
-          const userText =
-            srvRow.user_answer !== undefined && srvRow.user_answer !== null
-              ? displayChoiceValue(srvRow.user_answer)
-              : dict.results.unanswered;
-          const correctText =
-            srvRow.correct_answer !== undefined && srvRow.correct_answer !== null
-              ? displayChoiceValue(srvRow.correct_answer)
-              : q.options.length > 0
-                ? q.options[q.correctIndex] ?? ""
-                : "";
+          const hasUserApi =
+            srvRow.user_answer !== undefined &&
+            srvRow.user_answer !== null &&
+            String(srvRow.user_answer).trim() !== "";
+          const userText = hasUserApi
+            ? formatResultAnswerLine(srvRow.user_answer, q.options)
+            : dict.results.unanswered;
+          const hasCorrectApi =
+            srvRow.correct_answer !== undefined &&
+            srvRow.correct_answer !== null &&
+            String(srvRow.correct_answer).trim() !== "";
+          const correctText = hasCorrectApi
+            ? formatResultAnswerLine(srvRow.correct_answer, q.options)
+            : formatResultAnswerFromCorrectIndex(q.correctIndex, q.options);
           return (
             <div
               key={`${q.id}-${srvRow.question_no ?? ""}`}

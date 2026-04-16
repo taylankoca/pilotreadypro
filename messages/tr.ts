@@ -103,7 +103,7 @@ const messages = {
   footer: {
     credit: "Pilot Ready Pro",
     by: "—",
-    author: "Taylan Koca",
+    author: "livstag",
   },
   profile: {
     title: "Profil",

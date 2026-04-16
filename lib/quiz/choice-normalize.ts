@@ -43,6 +43,87 @@ export function extractChoiceLetter(value: unknown): string | null {
 }
 
 /**
+ * Sonuç / geçmiş ekranında hem şık harfi hem tam metin (örn. `A) …`).
+ * `value`: API’den harf, indeks veya şık metni; `options` oturum sırasıyla A–D metinleri.
+ */
+export function formatResultAnswerLine(
+  value: unknown,
+  options: readonly string[],
+): string {
+  if (!options.length) return displayChoiceValue(value);
+
+  const letter = extractChoiceLetter(value);
+  if (letter) {
+    const idx = ORDER.indexOf(letter as (typeof ORDER)[number]);
+    if (idx >= 0 && idx < options.length) {
+      const body = options[idx]?.trim();
+      if (body) return `${letter}) ${body}`;
+    }
+  }
+
+  if (typeof value === "number" && Number.isFinite(value)) {
+    const n = Math.trunc(value);
+    let idx: number | null = null;
+    if (n >= 0 && n <= 3) idx = n;
+    else if (n >= 1 && n <= 4) idx = n - 1;
+    if (idx !== null && idx >= 0 && idx < options.length) {
+      const L = ORDER[idx];
+      const body = options[idx]?.trim();
+      if (body) return `${L}) ${body}`;
+    }
+  }
+
+  const t = String(value ?? "").trim();
+  if (/^[0-3]$/u.test(t)) {
+    const idx = Number(t);
+    const L = ORDER[idx];
+    const body = options[idx]?.trim();
+    if (body) return `${L}) ${body}`;
+  }
+  if (t === "4") {
+    const idx = 3;
+    const L = ORDER[idx];
+    const body = options[idx]?.trim();
+    if (body) return `${L}) ${body}`;
+  }
+
+  if (t.length > 1) {
+    const optIdx = options.findIndex((o) => o.trim() === t);
+    if (optIdx >= 0) {
+      const L = ORDER[optIdx];
+      return `${L}) ${options[optIdx]}`;
+    }
+  }
+
+  return displayChoiceValue(value);
+}
+
+/** Oturumdaki seçilen şık indeksi (0–3) → `A) …` gösterimi. */
+export function formatResultAnswerFromSelectedIndex(
+  selectedIndex: number,
+  options: readonly string[],
+): string {
+  if (
+    !Number.isFinite(selectedIndex) ||
+    selectedIndex < 0 ||
+    selectedIndex >= options.length
+  ) {
+    return "";
+  }
+  return formatResultAnswerLine(ORDER[selectedIndex], options);
+}
+
+/** Yerel `correctIndex` ile doğru şık satırı. */
+export function formatResultAnswerFromCorrectIndex(
+  correctIndex: number,
+  options: readonly string[],
+): string {
+  if (!options.length) return "";
+  const idx = Math.max(0, Math.min(options.length - 1, correctIndex));
+  return formatResultAnswerLine(ORDER[idx], options);
+}
+
+/**
  * Aynı şık için olası harfler (API eski kayıtlarda 0–3 indeks, 1–4 veya "A" karışabiliyor).
  */
 function choiceLettersFromValue(value: unknown): Set<string> {

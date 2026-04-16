@@ -168,7 +168,7 @@ function materializeQuestionRows(rows: unknown[]): RawExamQuestion[] | null {
   for (const row of rows) {
     i += 1;
     const q = normalizeQuestionRow(row, i);
-    if (!q) return null;
+    if (!q) continue;
     out.push(q);
   }
   return out.length > 0 ? out : null;

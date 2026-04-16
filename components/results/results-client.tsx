@@ -13,7 +13,9 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
-  displayChoiceValue,
+  formatResultAnswerFromCorrectIndex,
+  formatResultAnswerFromSelectedIndex,
+  formatResultAnswerLine,
   isExamQuestionCorrect,
 } from "@/lib/quiz/choice-normalize";
 import { countCorrectFromResultsPayload } from "@/lib/quiz/score-from-payload";
@@ -144,17 +146,22 @@ export function ResultsClient({ dict }: { dict: MessageDictionary }) {
           {data.questions.map((q, i) => {
             const sel = data.answers[i]?.selectedIndex;
             const srvRow = srv?.questions?.[i];
-            const userText =
-              srvRow?.user_answer !== undefined && srvRow.user_answer !== null
-                ? displayChoiceValue(srvRow.user_answer)
-                : sel === null || sel === undefined
-                  ? dict.results.unanswered
-                  : q.options[sel] ?? "";
-            const correctText =
+            const hasUserApi =
+              srvRow?.user_answer !== undefined &&
+              srvRow.user_answer !== null &&
+              String(srvRow.user_answer).trim() !== "";
+            const userText = hasUserApi
+              ? formatResultAnswerLine(srvRow.user_answer, q.options)
+              : sel === null || sel === undefined
+                ? dict.results.unanswered
+                : formatResultAnswerFromSelectedIndex(sel, q.options);
+            const hasCorrectApi =
               srvRow?.correct_answer !== undefined &&
-              srvRow.correct_answer !== null
-                ? displayChoiceValue(srvRow.correct_answer)
-                : q.options[q.correctIndex] ?? "";
+              srvRow.correct_answer !== null &&
+              String(srvRow.correct_answer).trim() !== "";
+            const correctText = hasCorrectApi
+              ? formatResultAnswerLine(srvRow.correct_answer, q.options)
+              : formatResultAnswerFromCorrectIndex(q.correctIndex, q.options);
             const ok = srvRow
               ? isExamQuestionCorrect(srvRow)
               : sel === q.correctIndex;
