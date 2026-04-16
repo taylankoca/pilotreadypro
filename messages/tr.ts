@@ -12,14 +12,17 @@ const messages = {
     logout: "Çıkış",
   },
   home: {
-    heroTitle: "Daha akıllı çalışın. Güvenle geçin.",
+    heroTitle: "Uçuş öncesi brifing için güvenilir sınav akışı.",
     heroSubtitle:
-      "Anında geri bildirim ve zamanlı oturumlarla uçuş hattı için pratik odaklı değerlendirmeler.",
+      "Pilot adaylarının uçuşa çıkmadan önce SOP, emniyet, acil durum ve operasyon bilgisini standart bir akışla kontrol edin; eksik konuları sortie öncesinde görün.",
     ctaLogin: "Giriş yap",
     ctaDashboard: "Panele git",
     featureTimed: "20 dakikalık zamanlı sınavlar",
     featureRandom: "Rastgele sorular",
     featureReview: "Ayrıntılı inceleme",
+    operationsTitle: "Uçuş okulu kullanım senaryosu",
+    operationsBody:
+      "Bu yazılım, uçuş okullarında eğitmen ve öğrenci için uçuş öncesi hazırlığı ölçmek üzere tasarlanmıştır. Öğrenciler uçuş öncesinde kısa ve odaklı sınavlarla kritik prosedürleri tekrar eder; eğitmen tarafı ise deneme geçmişinden hangi başlıklarda tekrar gerektiğini hızlıca görür. Böylece brifing süresi daha verimli kullanılır, standardizasyon artar ve uçuşa çıkmadan önce minimum bilgi seviyesinin doğrulanması kolaylaşır.",
   },
   auth: {
     loginErrorInvalid: "E-posta veya şifre hatalı.",

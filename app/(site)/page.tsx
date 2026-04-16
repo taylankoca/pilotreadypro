@@ -81,10 +81,10 @@ export default async function HomePage() {
 
         <div className="mx-auto mt-12 max-w-3xl rounded-2xl border border-dashed border-border/80 bg-muted/30 p-6 text-center sm:p-8">
           <p className="font-heading text-lg font-semibold text-foreground">
-            {dict.dashboard.title}
+            {dict.home.operationsTitle}
           </p>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-            {dict.dashboard.subtitle}
+            {dict.home.operationsBody}
           </p>
         </div>
       </section>

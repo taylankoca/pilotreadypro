@@ -25,14 +25,14 @@ export async function SiteHeader({
           <span className="truncate leading-tight">{dict.meta.title}</span>
         </Link>
         <nav className="flex flex-wrap items-center justify-center gap-1 text-sm sm:flex-1 sm:justify-center">
-          <Link
-            href="/"
-            className="rounded-lg px-3 py-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-          >
-            {dict.nav.home}
-          </Link>
           {authed ? (
             <>
+              <Link
+                href="/"
+                className="rounded-lg px-3 py-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              >
+                {dict.nav.home}
+              </Link>
               <Link
                 href="/dashboard"
                 className="rounded-lg px-3 py-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
