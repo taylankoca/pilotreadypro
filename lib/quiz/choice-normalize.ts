@@ -123,6 +123,41 @@ export function formatResultAnswerFromCorrectIndex(
   return formatResultAnswerLine(ORDER[idx], options);
 }
 
+/** API cevabını (harf/sayı/metin) seçenek indeksine (0-3) çevirir. */
+export function choiceIndexFromValue(
+  value: unknown,
+  options: readonly string[],
+): number | null {
+  const letter = extractChoiceLetter(value);
+  if (letter) {
+    const idx = ORDER.indexOf(letter as (typeof ORDER)[number]);
+    if (idx >= 0 && idx < options.length) return idx;
+  }
+
+  if (typeof value === "number" && Number.isFinite(value)) {
+    const n = Math.trunc(value);
+    if (n >= 0 && n < options.length) return n;
+    if (n >= 1 && n <= options.length) return n - 1;
+  }
+
+  const t = String(value ?? "").trim();
+  if (/^[0-3]$/u.test(t)) {
+    const idx = Number(t);
+    if (idx < options.length) return idx;
+  }
+  if (/^[1-4]$/u.test(t)) {
+    const idx = Number(t) - 1;
+    if (idx >= 0 && idx < options.length) return idx;
+  }
+
+  if (t.length > 1) {
+    const idx = options.findIndex((o) => o.trim() === t);
+    if (idx >= 0) return idx;
+  }
+
+  return null;
+}
+
 /**
  * Aynı şık için olası harfler (API eski kayıtlarda 0–3 indeks, 1–4 veya "A" karışabiliyor).
  */

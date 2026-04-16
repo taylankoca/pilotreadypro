@@ -18,14 +18,6 @@ export function resolveRawExamQuestion(
     const nt = Math.trunc(n);
     const byId = pool.find((q) => q.id === nt);
     if (byId) return byId;
-
-    const i1 = nt - 1;
-    if (i1 >= 0 && i1 < pool.length && pool[i1]) {
-      return pool[i1];
-    }
-    if (nt >= 0 && nt < pool.length && pool[nt]) {
-      return pool[nt];
-    }
   }
 
   if (key) {

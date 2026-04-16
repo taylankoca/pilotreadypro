@@ -9,6 +9,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
+  choiceIndexFromValue,
   formatResultAnswerFromCorrectIndex,
   formatResultAnswerLine,
   isExamQuestionCorrect,
@@ -56,6 +57,12 @@ export function AttemptReviewClient({
           const correctText = hasCorrectApi
             ? formatResultAnswerLine(srvRow.correct_answer, q.options)
             : formatResultAnswerFromCorrectIndex(q.correctIndex, q.options);
+          const userIdx = hasUserApi
+            ? choiceIndexFromValue(srvRow.user_answer, q.options)
+            : null;
+          const correctIdx = hasCorrectApi
+            ? choiceIndexFromValue(srvRow.correct_answer, q.options)
+            : q.correctIndex;
           return (
             <div
               key={`${q.id}-${srvRow.question_no ?? ""}`}
@@ -103,6 +110,28 @@ export function AttemptReviewClient({
                       </dd>
                     </div>
                   </dl>
+                  <ul className="space-y-2 rounded-xl border border-border/60 bg-background/60 p-3 text-sm">
+                    {q.options.map((opt, optIdx) => {
+                      const L = ["A", "B", "C", "D"][optIdx] ?? String(optIdx + 1);
+                      const isUser = userIdx === optIdx;
+                      const isCorrect = correctIdx === optIdx;
+                      return (
+                        <li
+                          key={`${q.id}-opt-${optIdx}`}
+                          className={cn(
+                            "rounded-lg px-2 py-1.5",
+                            isCorrect && "bg-emerald-100/80 font-medium text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-100",
+                            isUser &&
+                              !isCorrect &&
+                              "bg-red-100/80 font-medium text-red-900 dark:bg-red-900/40 dark:text-red-100",
+                          )}
+                        >
+                          <span className="mr-2 font-semibold">{L})</span>
+                          {opt}
+                        </li>
+                      );
+                    })}
+                  </ul>
                 </div>
               </div>
             </div>
